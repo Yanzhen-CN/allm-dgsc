@@ -1,0 +1,26 @@
+{
+  "registered": "2026-12-03T07:21:15.317914-05:00",
+  "scope": "CPU-only follow-up to previously measured invalid shuffled controls. Candidate preparation for a future model test. No alteration to the submitted scientific panel.",
+  "cases": {
+    "clip_low": {
+      "equivalent": "    if 0 > y:\n        y = 0\n",
+      "wrong_operand_order": "    if 0 < y:\n        y = 0\n",
+      "wrong_comparison": "    if y > 0:\n        y = 0\n"
+    },
+    "clip_high": {
+      "equivalent": "    if limit < y:\n        y = limit\n",
+      "wrong_operand_order": "    if limit > y:\n        y = limit\n",
+      "wrong_comparison": "    if y < limit:\n        y = limit\n"
+    }
+  },
+  "criteria": {
+    "same_block_length": true,
+    "same_filler_and_suffix": true,
+    "same_changed_row_count": true,
+    "max_relative_norm_error": 0.05,
+    "equivalent_passes_all_examples": true,
+    "wrong_fails_at_least_one": true
+  },
+  "readout": "Compare every fixed candidate against the intact shifted block, using the same original scaffold as baseline. Tokenize and round-trip decoded code, count block and changed slots, distinguish identical token multisets and report actual perturbation norm difference. If widths differ report incompatible layout without resizing. Grade each of three fixed examples separately with the repository isolated function harness. Save each candidate regardless of qualification and reuse no results as model responses.",
+  "parent_lookup_sha256": "e9758eb91fd3e2173bfa98bd10e30e84886ca4c42899d25b6b17316e5a9780a9"
+}

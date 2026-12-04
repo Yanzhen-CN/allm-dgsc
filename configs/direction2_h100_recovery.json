@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "prior_collection_identity_sha256": "b6292e9eb379d26a4ad596e7d9c2e53e2083c9b034e52cbbb1c87c18e9c8ee64",
+  "recovery_items": [
+    "t2_quote_full",
+    "t2_return_full"
+  ],
+  "target_gpu_name_pattern": "^NVIDIA H100(?: |$)",
+  "minimum_gpu_mib": 75000,
+  "source_sha256": "b415c812e7a0914b2a629d4537d11939eb222230af46e17cd36f19f3fdadcd30",
+  "hardware_policy": "Separate H100 sessions retain their own baselines and full identities. Preserve all verified R6000 artifacts; do not claim cross-hardware numerical parity.",
+  "authorization": "User requested a healthy GPU alternative for recovery of only the two unfinished full-dose configurations, with unchanged experimental settings and all loading, generation and scientific gates."
+}

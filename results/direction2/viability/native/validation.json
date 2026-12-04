@@ -1,0 +1,88 @@
+{
+  "when": "2026-12-02T20:11:49.089491-05:00",
+  "same_result_from_fresh_scratch_analysis": true,
+  "validated_pair_sha256": "afba64173719a00fcc04909c37b86f12ba6658f390b416b7668ca91d5a3da189",
+  "validated_primary": {
+    "primary_1": {
+      "quote": "skipped",
+      "lexical": "skipped"
+    },
+    "primary_2": {
+      "quote": "skipped",
+      "lexical": "skipped"
+    }
+  },
+  "within_probe": {
+    "right": {
+      "gates": {
+        "noop_full_state_and_trace_equal": true,
+        "repeated_shift_full_state_and_trace_equal": true,
+        "only_two_sc_rows_edited": true,
+        "canvas_rng_done_step_cache_unchanged_by_edits": true
+      },
+      "restored": {
+        "restored_base_state": true,
+        "restored_cache_identity": true,
+        "restored_base_trace": true
+      },
+      "stops": {
+        "baseline": 6,
+        "noop": 6,
+        "forward": 6,
+        "reverse": 6,
+        "repeat_forward": 6
+      },
+      "control_exports": {
+        "baseline_vs_noop": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        },
+        "forward_vs_repeat_forward": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        }
+      }
+    },
+    "left": {
+      "gates": {
+        "noop_full_state_and_trace_equal": true,
+        "repeated_shift_full_state_and_trace_equal": true,
+        "only_two_sc_rows_edited": true,
+        "canvas_rng_done_step_cache_unchanged_by_edits": true
+      },
+      "restored": {
+        "restored_base_state": true,
+        "restored_cache_identity": true,
+        "restored_base_trace": true
+      },
+      "stops": {
+        "baseline": 6,
+        "noop": 6,
+        "forward": 6,
+        "reverse": 6,
+        "repeat_forward": 6
+      },
+      "control_exports": {
+        "baseline_vs_noop": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        },
+        "forward_vs_repeat_forward": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        }
+      }
+    }
+  },
+  "sham": "2dc1656a9a726b2397f1e7fa32d73cbd7bb5eef0d45290d63a5435baec506737",
+  "native_summary": "a6fcea9edfbaac8b0981dc09d73bd077bb2cf858f3a63227abd7fc1d2a46272e",
+  "source": "0b1823ee38ff9420ff1442d8c25a7e9f5e8dfcd52f475ee091685bde22ac6e62"
+}

@@ -1,0 +1,2 @@
+JobID|JobName|State|Start|End|Elapsed|ExitCode|NodeList|MaxRSS|AllocTRES
+14245019|direction2-constructs|DEADLINE|None|2026-12-04T01:15:29|00:00:00|1:0|None assigned||

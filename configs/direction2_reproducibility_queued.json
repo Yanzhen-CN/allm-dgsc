@@ -1,0 +1,19 @@
+{
+  "protocol": "direction2-fixed-h100-baseline-repro-v1",
+  "pilot_config": "configs/direction2_pilot.json",
+  "reference_loading": "outputs/direction2-recovery-h100-14048218/loading/loading_validation.json",
+  "original_source_files": "outputs/direction2-repro-20261201-110848/original_source_files.json",
+  "launcher": "scripts/direction2_reproducibility_queued.sbatch",
+  "processes": 3,
+  "optional_order_check": true,
+  "breakpoint": 2,
+  "horizon": 5,
+  "source": 42,
+  "target": 43,
+  "tokens": [12234, 2060, 642, 107],
+  "maximum_nonzero_interventions": 0,
+  "worker_admission_seconds": 1800,
+  "walltime_mode": "allocation",
+  "analysis_reserve_seconds": 180,
+  "scope": "User authorized waiting in queue and unattended execution. No queue-age cancellation. One H100 allocation, original model/batch/seed/native stopping, three sequential fresh primary processes and optional observation-order A/B/A. Runtime limited by actual scheduler end time; reserve three minutes for CPU reporting."
+}

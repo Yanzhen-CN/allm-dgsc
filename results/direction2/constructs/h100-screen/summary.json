@@ -1,0 +1,499 @@
+{
+  "study": "retrospective untreated H100 MBPP464",
+  "unique_prompts": 1,
+  "processes": 3,
+  "protocol_sha256": "b76306c4af58382ed9f403320e54d4614cba203b328a913f2981a4891f42cbd8",
+  "script_sha256": "1cccd31f2d08936bbf78f7f95e16b21cf68b88725b1df32c1d15872f3628462c",
+  "reports": [
+    {
+      "process": 1,
+      "attempt": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_1/attempts/1796221273316378554-3334515",
+      "active_steps": 24,
+      "native_end": "adaptive",
+      "first_sampled_anywhere": null,
+      "first_emitted_anywhere": null,
+      "first_fully_accepted_anywhere": null,
+      "first_aligned_current": null,
+      "first_fully_accepted_in_current_function": null,
+      "terminal_registered_span": null,
+      "first_accepted_at_terminal_span": null,
+      "terminal_reason": "registered top-level if absent or ambiguous",
+      "terminal_function": "def check_value(dictionary, target):\n    \"\"\"\n    Checks if all values in a dictionary match the specified target value.\n    \"\"\"\n    return all((value == target for value in dictionary.values()))",
+      "terminal_decoded_canvas": "thought\nीय<channel|>```python\ndef check_value(dictionary, target):\n    \"\"\"\n    Checks if all values in a dictionary match the specified target value.\n    \"\"\"\n    # Get all values from the dictionary and check if they are all equal to the target\n    return all(value == target for value in dictionary.values())\n\n# Testing the provided cases\nif __name__ == \"__main__\":\n    assert check_value({'Cierra Vega': 12, 'Alden Cantrell': 12, 'Kierra Gentry': 12, 'Pierre Cox': 12}, 10) == False\n    assert check_value({'Cierra Vega': 12, 'Alden Cantrell': 12, 'Kierra Gentry': 12, 'Pierre Cox': 12}, 12) == True\n    assert check_value({'Cierra Vega': 12, 'Alden Cantrell': 12, 'Kierra Gentry': 12, 'Pierre Cox': 12}, 5) == False\n    print(\"All tests passed!\")\n```\n<|channel>thought\n<channel|>```python\ndef check_value(dictionary",
+      "eligible_steps": [],
+      "first_eligible": null,
+      "geometry": null,
+      "ineligible_reason_counts": {
+        "terminal registered top-level if absent or ambiguous": 15,
+        "native focus stopped": 9
+      },
+      "frozen_decisions": [
+        {
+          "step": 9,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 10,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 11,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 12,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 13,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 14,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 15,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 16,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 17,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 18,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 19,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 20,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 21,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 22,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 23,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 24,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 25,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 26,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 27,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 28,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 29,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 30,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 31,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 32,
+          "eligible": false,
+          "reason": "native focus stopped"
+        }
+      ]
+    },
+    {
+      "process": 2,
+      "attempt": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_2/attempts/1796222350219135219-3347236",
+      "active_steps": 29,
+      "native_end": "adaptive",
+      "first_sampled_anywhere": null,
+      "first_emitted_anywhere": null,
+      "first_fully_accepted_anywhere": null,
+      "first_aligned_current": null,
+      "first_fully_accepted_in_current_function": null,
+      "terminal_registered_span": null,
+      "first_accepted_at_terminal_span": null,
+      "terminal_reason": "registered top-level if absent or ambiguous",
+      "terminal_function": "def check_value(dictionary, target):\n    \"\"\"\n    Checks if all values in a dictionary match the specified target value.\n    \"\"\"\n    return all((value == target for value in dictionary.values()))",
+      "terminal_decoded_canvas": "thought\n<unused3631><channel|>```python\ndef check_value(dictionary, target):\n    \"\"\"\n    Checks if all values in a dictionary match the specified target value.\n    \"\"\"\n    # Get all values from the dictionary and check if they are all equal to the target\n    return all(value == target for value in dictionary.values())\n\n# Testing the provided cases\nif __name__ == \"__main__\":\n    assert check_value({'Cierra Vega': 12, 'Alden Cantrell': 12, 'Kierra Gentry': 12, 'Pierre Cox': 12}, 10) == False\n    assert check_value({'Cierra Vega': 12, 'Alden Cantrell': 12, 'Kierra Gentry': 12, 'Pierre Cox': 12}, 12) == True\n    assert check_value({'Cierra Vega': 12, 'Alden Cantrell': 12, 'Kierra Gentry': 12, 'Pierre Cox': 12}, 5) == False\n    print(\"All tests passed!\")\n```\n<|channel>thought\n<channel|>```python\ndef check_value(dictionary",
+      "eligible_steps": [],
+      "first_eligible": null,
+      "geometry": null,
+      "ineligible_reason_counts": {
+        "terminal registered top-level if absent or ambiguous": 20,
+        "native focus stopped": 4
+      },
+      "frozen_decisions": [
+        {
+          "step": 9,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 10,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 11,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 12,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 13,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 14,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 15,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 16,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 17,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 18,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 19,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 20,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 21,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 22,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 23,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 24,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 25,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 26,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 27,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 28,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 29,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 30,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 31,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 32,
+          "eligible": false,
+          "reason": "native focus stopped"
+        }
+      ]
+    },
+    {
+      "process": 3,
+      "attempt": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_3/attempts/1796223378079100630-3359559",
+      "active_steps": 29,
+      "native_end": "adaptive",
+      "first_sampled_anywhere": null,
+      "first_emitted_anywhere": null,
+      "first_fully_accepted_anywhere": null,
+      "first_aligned_current": null,
+      "first_fully_accepted_in_current_function": null,
+      "terminal_registered_span": null,
+      "first_accepted_at_terminal_span": null,
+      "terminal_reason": "registered top-level if absent or ambiguous",
+      "terminal_function": "def check_value(dictionary, target):\n    \"\"\"\n    Checks if all values in a dictionary match the specified target value.\n    \"\"\"\n    return all((value == target for value in dictionary.values()))",
+      "terminal_decoded_canvas": "thought\n<unused3631><channel|>```python\ndef check_value(dictionary, target):\n    \"\"\"\n    Checks if all values in a dictionary match the specified target value.\n    \"\"\"\n    # Get all values from the dictionary and check if they are all equal to the target\n    return all(value == target for value in dictionary.values())\n\n# Testing the provided cases\nif __name__ == \"__main__\":\n    assert check_value({'Cierra Vega': 12, 'Alden Cantrell': 12, 'Kierra Gentry': 12, 'Pierre Cox': 12}, 10) == False\n    assert check_value({'Cierra Vega': 12, 'Alden Cantrell': 12, 'Kierra Gentry': 12, 'Pierre Cox': 12}, 12) == True\n    assert check_value({'Cierra Vega': 12, 'Alden Cantrell': 12, 'Kierra Gentry': 12, 'Pierre Cox': 12}, 5) == False\n    print(\"All tests passed!\")\n```\n<|channel>thought\n<channel|>```python\ndef check_value(dictionary",
+      "eligible_steps": [],
+      "first_eligible": null,
+      "geometry": null,
+      "ineligible_reason_counts": {
+        "terminal registered top-level if absent or ambiguous": 20,
+        "native focus stopped": 4
+      },
+      "frozen_decisions": [
+        {
+          "step": 9,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 10,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 11,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 12,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 13,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 14,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 15,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 16,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 17,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 18,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 19,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 20,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 21,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 22,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 23,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 24,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 25,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 26,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 27,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 28,
+          "eligible": false,
+          "reason": "terminal registered top-level if absent or ambiguous",
+          "start": null
+        },
+        {
+          "step": 29,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 30,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 31,
+          "eligible": false,
+          "reason": "native focus stopped"
+        },
+        {
+          "step": 32,
+          "eligible": false,
+          "reason": "native focus stopped"
+        }
+      ]
+    }
+  ]
+}

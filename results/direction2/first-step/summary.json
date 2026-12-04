@@ -1,0 +1,3873 @@
+{
+  "created_utc": "2026-12-02T06:54:49.814609+00:00",
+  "status": "complete",
+  "source_sha256": "fee7dba29134775ed3e90ba2ba3c68fd50ad666c18b058acaf5756d59169af2a",
+  "collection_exit_code": 0,
+  "signal": "none",
+  "processes": {
+    "process_1": {
+      "status": "passed",
+      "raw_status": "passed",
+      "artifact_hashes_verified": true,
+      "early_controls": {
+        "status": "passed",
+        "branches": {
+          "baseline": {
+            "completed_step": 2,
+            "focus_stopped": false,
+            "stop_reason": "diagnostic_horizon",
+            "requested_completed_step": 2,
+            "actual_event_count": 2
+          },
+          "instrumented": {
+            "completed_step": 2,
+            "focus_stopped": false,
+            "stop_reason": "diagnostic_horizon",
+            "requested_completed_step": 2,
+            "actual_event_count": 2
+          },
+          "repeat_baseline": {
+            "completed_step": 2,
+            "focus_stopped": false,
+            "stop_reason": "diagnostic_horizon",
+            "requested_completed_step": 2,
+            "actual_event_count": 2
+          }
+        },
+        "checks": {
+          "early_baseline_matches_native": true,
+          "step2_matches_original_mbpp_gate": true,
+          "instrumented_equals_baseline": true,
+          "repeat_baseline_equals_baseline": true
+        },
+        "capture_steps": [
+          0,
+          1,
+          2
+        ],
+        "nonzero_interventions": 0,
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "compiler_inspection": "captured"
+    },
+    "process_2": {
+      "status": "passed",
+      "raw_status": "passed",
+      "artifact_hashes_verified": true,
+      "early_controls": {
+        "status": "passed",
+        "branches": {
+          "baseline": {
+            "completed_step": 2,
+            "focus_stopped": false,
+            "stop_reason": "diagnostic_horizon",
+            "requested_completed_step": 2,
+            "actual_event_count": 2
+          },
+          "instrumented": {
+            "completed_step": 2,
+            "focus_stopped": false,
+            "stop_reason": "diagnostic_horizon",
+            "requested_completed_step": 2,
+            "actual_event_count": 2
+          },
+          "repeat_baseline": {
+            "completed_step": 2,
+            "focus_stopped": false,
+            "stop_reason": "diagnostic_horizon",
+            "requested_completed_step": 2,
+            "actual_event_count": 2
+          }
+        },
+        "checks": {
+          "early_baseline_matches_native": true,
+          "step2_matches_original_mbpp_gate": true,
+          "instrumented_equals_baseline": true,
+          "repeat_baseline_equals_baseline": true
+        },
+        "capture_steps": [
+          0,
+          1,
+          2
+        ],
+        "nonzero_interventions": 0,
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "compiler_inspection": "captured"
+    },
+    "process_3": {
+      "status": "passed",
+      "raw_status": "passed",
+      "artifact_hashes_verified": true,
+      "early_controls": {
+        "status": "passed",
+        "branches": {
+          "baseline": {
+            "completed_step": 2,
+            "focus_stopped": false,
+            "stop_reason": "diagnostic_horizon",
+            "requested_completed_step": 2,
+            "actual_event_count": 2
+          },
+          "instrumented": {
+            "completed_step": 2,
+            "focus_stopped": false,
+            "stop_reason": "diagnostic_horizon",
+            "requested_completed_step": 2,
+            "actual_event_count": 2
+          },
+          "repeat_baseline": {
+            "completed_step": 2,
+            "focus_stopped": false,
+            "stop_reason": "diagnostic_horizon",
+            "requested_completed_step": 2,
+            "actual_event_count": 2
+          }
+        },
+        "checks": {
+          "early_baseline_matches_native": true,
+          "step2_matches_original_mbpp_gate": true,
+          "instrumented_equals_baseline": true,
+          "repeat_baseline_equals_baseline": true
+        },
+        "capture_steps": [
+          0,
+          1,
+          2
+        ],
+        "nonzero_interventions": 0,
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "compiler_inspection": "captured"
+    }
+  },
+  "pairs": [
+    {
+      "first": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-first-step-20261201-221330/job-14224524/process_1",
+      "second": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-first-step-20261201-221330/job-14224524/process_2",
+      "input_differences": [],
+      "weight_differences": [],
+      "steps": [
+        {
+          "completed_step": 0,
+          "status": "compared",
+          "equal": false,
+          "changed": {
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ]
+          }
+        },
+        {
+          "completed_step": 1,
+          "status": "compared",
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['canvas']/sha256",
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['accepted']/sha256",
+              "/leaves/[0]['after']/sha256",
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256"
+            ],
+            "recorder": [
+              "/leaves/['final_canvas'][2]/sha256"
+            ]
+          }
+        },
+        {
+          "completed_step": 2,
+          "status": "compared",
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['canvas']/sha256",
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['accepted']/sha256",
+              "/leaves/[0]['after']/sha256",
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256",
+              "/leaves/[1]['accepted']/sha256",
+              "/leaves/[1]['after']/sha256",
+              "/leaves/[1]['before']/sha256",
+              "/leaves/[1]['entropy']/sha256",
+              "/leaves/[1]['sampled']/sha256",
+              "/leaves/[1]['top_ids']/sha256",
+              "/leaves/[1]['top_logits']/sha256",
+              "/leaves/[1]['top_probs']/sha256"
+            ],
+            "recorder": [
+              "/leaves/['final_canvas'][2]/sha256",
+              "/leaves/['final_canvas'][3]/sha256"
+            ]
+          }
+        }
+      ],
+      "rows": [
+        {
+          "completed_step": 1,
+          "batch": 0,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 0,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 0,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 1,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 239312,
+          "max_absolute_delta": 2.75,
+          "mean_absolute_delta": 0.38928831552766496
+        },
+        {
+          "completed_step": 1,
+          "batch": 1,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 240564,
+          "max_absolute_delta": 2.7322998046875,
+          "mean_absolute_delta": 0.40875488843266794
+        },
+        {
+          "completed_step": 1,
+          "batch": 1,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 241925,
+          "max_absolute_delta": 2.75,
+          "mean_absolute_delta": 0.43308056917157955
+        },
+        {
+          "completed_step": 1,
+          "batch": 2,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 258789,
+          "max_absolute_delta": 4.96875,
+          "mean_absolute_delta": 0.7789775329706572
+        },
+        {
+          "completed_step": 1,
+          "batch": 2,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 260862,
+          "max_absolute_delta": 11.875,
+          "mean_absolute_delta": 2.4501897946147437
+        },
+        {
+          "completed_step": 1,
+          "batch": 2,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 260626,
+          "max_absolute_delta": 11.8125,
+          "mean_absolute_delta": 2.0579979999370153
+        },
+        {
+          "completed_step": 1,
+          "batch": 3,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 3,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 3,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 0,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 0,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 0,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 1,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 257591,
+          "max_absolute_delta": 10.421875,
+          "mean_absolute_delta": 1.6124901166929249
+        },
+        {
+          "completed_step": 2,
+          "batch": 1,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 254240,
+          "max_absolute_delta": 6.625,
+          "mean_absolute_delta": 0.9533352895450662
+        },
+        {
+          "completed_step": 2,
+          "batch": 1,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 254607,
+          "max_absolute_delta": 5.875,
+          "mean_absolute_delta": 0.9996046575579385
+        },
+        {
+          "completed_step": 2,
+          "batch": 2,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 261522,
+          "max_absolute_delta": 13.375,
+          "mean_absolute_delta": 3.1461439620180442
+        },
+        {
+          "completed_step": 2,
+          "batch": 2,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 261037,
+          "max_absolute_delta": 14.328125,
+          "mean_absolute_delta": 2.288819007547289
+        },
+        {
+          "completed_step": 2,
+          "batch": 2,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 260854,
+          "max_absolute_delta": 11.25,
+          "mean_absolute_delta": 1.9978722319360713
+        },
+        {
+          "completed_step": 2,
+          "batch": 3,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 166400,
+          "max_absolute_delta": 0.5625,
+          "mean_absolute_delta": 0.07372197906443034
+        },
+        {
+          "completed_step": 2,
+          "batch": 3,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 178758,
+          "max_absolute_delta": 0.625,
+          "mean_absolute_delta": 0.09167593810434482
+        },
+        {
+          "completed_step": 2,
+          "batch": 3,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 161319,
+          "max_absolute_delta": 0.5625,
+          "mean_absolute_delta": 0.07506219283095561
+        }
+      ],
+      "early_events": {
+        "equal": false,
+        "compared_fields": [
+          "accepted",
+          "active",
+          "after",
+          "before",
+          "canvas",
+          "current",
+          "entropy",
+          "position_offsets",
+          "sampled",
+          "stop",
+          "target",
+          "top_ids",
+          "top_logits",
+          "top_probs"
+        ],
+        "common_steps": [
+          1,
+          2
+        ],
+        "differences": [
+          {
+            "completed_step": 1,
+            "field": "accepted",
+            "equal": false,
+            "unequal": 2,
+            "first_indices": [
+              [
+                2,
+                18
+              ],
+              [
+                2,
+                20
+              ]
+            ]
+          },
+          {
+            "completed_step": 1,
+            "field": "after",
+            "equal": false,
+            "unequal": 2,
+            "first_indices": [
+              [
+                2,
+                18
+              ],
+              [
+                2,
+                20
+              ]
+            ],
+            "max_absolute_delta": 214553.0
+          },
+          {
+            "completed_step": 1,
+            "field": "entropy",
+            "equal": false,
+            "unequal": 512,
+            "first_indices": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            "max_absolute_delta": 0.7483854293823242
+          },
+          {
+            "completed_step": 1,
+            "field": "sampled",
+            "equal": false,
+            "unequal": 67,
+            "first_indices": [
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                27
+              ],
+              [
+                1,
+                31
+              ],
+              [
+                1,
+                36
+              ],
+              [
+                1,
+                37
+              ],
+              [
+                1,
+                47
+              ],
+              [
+                1,
+                54
+              ],
+              [
+                1,
+                59
+              ],
+              [
+                1,
+                99
+              ],
+              [
+                1,
+                121
+              ],
+              [
+                1,
+                125
+              ],
+              [
+                1,
+                131
+              ]
+            ],
+            "max_absolute_delta": 236777.0
+          },
+          {
+            "completed_step": 1,
+            "field": "top_ids",
+            "equal": false,
+            "unequal": 5523,
+            "first_indices": [
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ],
+              [
+                1,
+                0,
+                12
+              ],
+              [
+                1,
+                0,
+                13
+              ],
+              [
+                1,
+                0,
+                14
+              ],
+              [
+                1,
+                0,
+                15
+              ],
+              [
+                1,
+                1,
+                8
+              ],
+              [
+                1,
+                1,
+                9
+              ]
+            ],
+            "max_absolute_delta": 237265.0
+          },
+          {
+            "completed_step": 1,
+            "field": "top_logits",
+            "equal": false,
+            "unequal": 4404,
+            "first_indices": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ],
+              [
+                1,
+                0,
+                12
+              ],
+              [
+                1,
+                0,
+                13
+              ],
+              [
+                1,
+                0,
+                14
+              ]
+            ],
+            "max_absolute_delta": 3.125
+          },
+          {
+            "completed_step": 1,
+            "field": "top_probs",
+            "equal": false,
+            "unequal": 8191,
+            "first_indices": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ]
+            ],
+            "max_absolute_delta": 0.23460549116134644
+          },
+          {
+            "completed_step": 2,
+            "field": "accepted",
+            "equal": false,
+            "unequal": 3,
+            "first_indices": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                40
+              ],
+              [
+                3,
+                140
+              ]
+            ]
+          },
+          {
+            "completed_step": 2,
+            "field": "after",
+            "equal": false,
+            "unequal": 3,
+            "first_indices": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                40
+              ],
+              [
+                3,
+                140
+              ]
+            ],
+            "max_absolute_delta": 225941.0
+          },
+          {
+            "completed_step": 2,
+            "field": "before",
+            "equal": false,
+            "unequal": 2,
+            "first_indices": [
+              [
+                2,
+                18
+              ],
+              [
+                2,
+                20
+              ]
+            ],
+            "max_absolute_delta": 214553.0
+          },
+          {
+            "completed_step": 2,
+            "field": "entropy",
+            "equal": false,
+            "unequal": 768,
+            "first_indices": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            "max_absolute_delta": 2.185073032975197
+          },
+          {
+            "completed_step": 2,
+            "field": "sampled",
+            "equal": false,
+            "unequal": 161,
+            "first_indices": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1,
+                12
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                1,
+                15
+              ],
+              [
+                1,
+                18
+              ],
+              [
+                1,
+                23
+              ],
+              [
+                1,
+                26
+              ],
+              [
+                1,
+                34
+              ],
+              [
+                1,
+                41
+              ]
+            ],
+            "max_absolute_delta": 236809.0
+          },
+          {
+            "completed_step": 2,
+            "field": "top_ids",
+            "equal": false,
+            "unequal": 8285,
+            "first_indices": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ],
+              [
+                1,
+                0,
+                12
+              ],
+              [
+                1,
+                0,
+                13
+              ],
+              [
+                1,
+                0,
+                14
+              ],
+              [
+                1,
+                0,
+                15
+              ]
+            ],
+            "max_absolute_delta": 239196.0
+          },
+          {
+            "completed_step": 2,
+            "field": "top_logits",
+            "equal": false,
+            "unequal": 7555,
+            "first_indices": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ]
+            ],
+            "max_absolute_delta": 7.875
+          },
+          {
+            "completed_step": 2,
+            "field": "top_probs",
+            "equal": false,
+            "unequal": 12285,
+            "first_indices": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ]
+            ],
+            "max_absolute_delta": 0.8358230441808701
+          }
+        ],
+        "first_difference": {
+          "completed_step": 1,
+          "field": "accepted",
+          "equal": false,
+          "unequal": 2,
+          "first_indices": [
+            [
+              2,
+              18
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "first_discrete_difference": {
+          "completed_step": 1,
+          "field": "accepted",
+          "equal": false,
+          "unequal": 2,
+          "first_indices": [
+            [
+              2,
+              18
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "only_first_steps": [],
+        "only_second_steps": []
+      },
+      "earliest_saved_divergence": "post_prefill",
+      "compiler_comparison": {
+        "compilation_settings.json": {
+          "equal": true,
+          "changed_paths": [],
+          "caveat": "Post-collection IR text equality/difference is not proof of executed binary equality or a causal explanation."
+        },
+        "compiler/compilation.json": {
+          "equal": false,
+          "changed_paths": [
+            "/optimized_hlo/gzip_sha256",
+            "/optimized_hlo/uncompressed_bytes",
+            "/optimized_hlo/uncompressed_sha256",
+            "/stablehlo/gzip_sha256"
+          ],
+          "caveat": "Post-collection IR text equality/difference is not proof of executed binary equality or a causal explanation."
+        }
+      }
+    },
+    {
+      "first": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-first-step-20261201-221330/job-14224524/process_1",
+      "second": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-first-step-20261201-221330/job-14224524/process_3",
+      "input_differences": [],
+      "weight_differences": [],
+      "steps": [
+        {
+          "completed_step": 0,
+          "status": "compared",
+          "equal": true,
+          "changed": {}
+        },
+        {
+          "completed_step": 1,
+          "status": "compared",
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256"
+            ]
+          }
+        },
+        {
+          "completed_step": 2,
+          "status": "compared",
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['canvas']/sha256",
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256",
+              "/leaves/[1]['accepted']/sha256",
+              "/leaves/[1]['after']/sha256",
+              "/leaves/[1]['entropy']/sha256",
+              "/leaves/[1]['sampled']/sha256",
+              "/leaves/[1]['top_ids']/sha256",
+              "/leaves/[1]['top_logits']/sha256",
+              "/leaves/[1]['top_probs']/sha256"
+            ],
+            "recorder": [
+              "/leaves/['final_canvas'][3]/sha256"
+            ]
+          }
+        }
+      ],
+      "rows": [
+        {
+          "completed_step": 1,
+          "batch": 0,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 0,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 0,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 1,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 216432,
+          "max_absolute_delta": 1.23828125,
+          "mean_absolute_delta": 0.1785211540700402
+        },
+        {
+          "completed_step": 1,
+          "batch": 1,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 216757,
+          "max_absolute_delta": 1.125,
+          "mean_absolute_delta": 0.18490824625223468
+        },
+        {
+          "completed_step": 1,
+          "batch": 1,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 225306,
+          "max_absolute_delta": 1.46875,
+          "mean_absolute_delta": 0.23509925830876455
+        },
+        {
+          "completed_step": 1,
+          "batch": 2,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 2,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 2,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 3,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 3,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 3,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 0,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 0,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 0,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 1,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 258777,
+          "max_absolute_delta": 11.4375,
+          "mean_absolute_delta": 1.9390339274229973
+        },
+        {
+          "completed_step": 2,
+          "batch": 1,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 256184,
+          "max_absolute_delta": 7.5625,
+          "mean_absolute_delta": 1.2127743079181528
+        },
+        {
+          "completed_step": 2,
+          "batch": 1,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 254874,
+          "max_absolute_delta": 6.7109375,
+          "mean_absolute_delta": 1.050768237797456
+        },
+        {
+          "completed_step": 2,
+          "batch": 2,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 2,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 2,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 3,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 166400,
+          "max_absolute_delta": 0.5625,
+          "mean_absolute_delta": 0.07372197906443034
+        },
+        {
+          "completed_step": 2,
+          "batch": 3,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 178758,
+          "max_absolute_delta": 0.625,
+          "mean_absolute_delta": 0.09167593810434482
+        },
+        {
+          "completed_step": 2,
+          "batch": 3,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 161319,
+          "max_absolute_delta": 0.5625,
+          "mean_absolute_delta": 0.07506219283095561
+        }
+      ],
+      "early_events": {
+        "equal": false,
+        "compared_fields": [
+          "accepted",
+          "active",
+          "after",
+          "before",
+          "canvas",
+          "current",
+          "entropy",
+          "position_offsets",
+          "sampled",
+          "stop",
+          "target",
+          "top_ids",
+          "top_logits",
+          "top_probs"
+        ],
+        "common_steps": [
+          1,
+          2
+        ],
+        "differences": [
+          {
+            "completed_step": 1,
+            "field": "entropy",
+            "equal": false,
+            "unequal": 256,
+            "first_indices": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            "max_absolute_delta": 0.18068838119506836
+          },
+          {
+            "completed_step": 1,
+            "field": "sampled",
+            "equal": false,
+            "unequal": 13,
+            "first_indices": [
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                16
+              ],
+              [
+                1,
+                33
+              ],
+              [
+                1,
+                53
+              ],
+              [
+                1,
+                121
+              ],
+              [
+                1,
+                151
+              ],
+              [
+                1,
+                162
+              ],
+              [
+                1,
+                180
+              ],
+              [
+                1,
+                188
+              ],
+              [
+                1,
+                202
+              ],
+              [
+                1,
+                220
+              ],
+              [
+                1,
+                226
+              ]
+            ],
+            "max_absolute_delta": 236769.0
+          },
+          {
+            "completed_step": 1,
+            "field": "top_ids",
+            "equal": false,
+            "unequal": 1869,
+            "first_indices": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                12
+              ],
+              [
+                1,
+                0,
+                13
+              ],
+              [
+                1,
+                0,
+                14
+              ],
+              [
+                1,
+                0,
+                15
+              ],
+              [
+                1,
+                1,
+                8
+              ],
+              [
+                1,
+                1,
+                9
+              ]
+            ],
+            "max_absolute_delta": 236779.0
+          },
+          {
+            "completed_step": 1,
+            "field": "top_logits",
+            "equal": false,
+            "unequal": 1430,
+            "first_indices": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ],
+              [
+                1,
+                0,
+                12
+              ],
+              [
+                1,
+                0,
+                15
+              ]
+            ],
+            "max_absolute_delta": 0.875
+          },
+          {
+            "completed_step": 1,
+            "field": "top_probs",
+            "equal": false,
+            "unequal": 4096,
+            "first_indices": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ]
+            ],
+            "max_absolute_delta": 0.052474603056907654
+          },
+          {
+            "completed_step": 2,
+            "field": "accepted",
+            "equal": false,
+            "unequal": 1,
+            "first_indices": [
+              [
+                3,
+                140
+              ]
+            ]
+          },
+          {
+            "completed_step": 2,
+            "field": "after",
+            "equal": false,
+            "unequal": 1,
+            "first_indices": [
+              [
+                3,
+                140
+              ]
+            ],
+            "max_absolute_delta": 225941.0
+          },
+          {
+            "completed_step": 2,
+            "field": "entropy",
+            "equal": false,
+            "unequal": 512,
+            "first_indices": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            "max_absolute_delta": 0.9662542343139648
+          },
+          {
+            "completed_step": 2,
+            "field": "sampled",
+            "equal": false,
+            "unequal": 62,
+            "first_indices": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1,
+                13
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                1,
+                15
+              ],
+              [
+                1,
+                18
+              ],
+              [
+                1,
+                19
+              ],
+              [
+                1,
+                21
+              ],
+              [
+                1,
+                23
+              ]
+            ],
+            "max_absolute_delta": 236854.0
+          },
+          {
+            "completed_step": 2,
+            "field": "top_ids",
+            "equal": false,
+            "unequal": 5031,
+            "first_indices": [
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ],
+              [
+                1,
+                0,
+                13
+              ],
+              [
+                1,
+                0,
+                14
+              ],
+              [
+                1,
+                0,
+                15
+              ],
+              [
+                1,
+                1,
+                2
+              ],
+              [
+                1,
+                1,
+                3
+              ]
+            ],
+            "max_absolute_delta": 239196.0
+          },
+          {
+            "completed_step": 2,
+            "field": "top_logits",
+            "equal": false,
+            "unequal": 3639,
+            "first_indices": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ],
+              [
+                1,
+                0,
+                12
+              ]
+            ],
+            "max_absolute_delta": 2.25
+          },
+          {
+            "completed_step": 2,
+            "field": "top_probs",
+            "equal": false,
+            "unequal": 8192,
+            "first_indices": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ]
+            ],
+            "max_absolute_delta": 0.21415549516677856
+          }
+        ],
+        "first_difference": {
+          "completed_step": 1,
+          "field": "entropy",
+          "equal": false,
+          "unequal": 256,
+          "first_indices": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              11
+            ]
+          ],
+          "max_absolute_delta": 0.18068838119506836
+        },
+        "first_discrete_difference": {
+          "completed_step": 1,
+          "field": "sampled",
+          "equal": false,
+          "unequal": 13,
+          "first_indices": [
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              16
+            ],
+            [
+              1,
+              33
+            ],
+            [
+              1,
+              53
+            ],
+            [
+              1,
+              121
+            ],
+            [
+              1,
+              151
+            ],
+            [
+              1,
+              162
+            ],
+            [
+              1,
+              180
+            ],
+            [
+              1,
+              188
+            ],
+            [
+              1,
+              202
+            ],
+            [
+              1,
+              220
+            ],
+            [
+              1,
+              226
+            ]
+          ],
+          "max_absolute_delta": 236769.0
+        },
+        "only_first_steps": [],
+        "only_second_steps": []
+      },
+      "earliest_saved_divergence": "native_step_1",
+      "compiler_comparison": {
+        "compilation_settings.json": {
+          "equal": true,
+          "changed_paths": [],
+          "caveat": "Post-collection IR text equality/difference is not proof of executed binary equality or a causal explanation."
+        },
+        "compiler/compilation.json": {
+          "equal": false,
+          "changed_paths": [
+            "/optimized_hlo/gzip_sha256",
+            "/optimized_hlo/uncompressed_bytes",
+            "/optimized_hlo/uncompressed_sha256",
+            "/stablehlo/gzip_sha256"
+          ],
+          "caveat": "Post-collection IR text equality/difference is not proof of executed binary equality or a causal explanation."
+        }
+      }
+    },
+    {
+      "first": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-first-step-20261201-221330/job-14224524/process_2",
+      "second": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-first-step-20261201-221330/job-14224524/process_3",
+      "input_differences": [],
+      "weight_differences": [],
+      "steps": [
+        {
+          "completed_step": 0,
+          "status": "compared",
+          "equal": false,
+          "changed": {
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ]
+          }
+        },
+        {
+          "completed_step": 1,
+          "status": "compared",
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['canvas']/sha256",
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['accepted']/sha256",
+              "/leaves/[0]['after']/sha256",
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256"
+            ],
+            "recorder": [
+              "/leaves/['final_canvas'][2]/sha256"
+            ]
+          }
+        },
+        {
+          "completed_step": 2,
+          "status": "compared",
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['canvas']/sha256",
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['accepted']/sha256",
+              "/leaves/[0]['after']/sha256",
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256",
+              "/leaves/[1]['accepted']/sha256",
+              "/leaves/[1]['after']/sha256",
+              "/leaves/[1]['before']/sha256",
+              "/leaves/[1]['entropy']/sha256",
+              "/leaves/[1]['sampled']/sha256",
+              "/leaves/[1]['top_ids']/sha256",
+              "/leaves/[1]['top_logits']/sha256",
+              "/leaves/[1]['top_probs']/sha256"
+            ],
+            "recorder": [
+              "/leaves/['final_canvas'][2]/sha256"
+            ]
+          }
+        }
+      ],
+      "rows": [
+        {
+          "completed_step": 1,
+          "batch": 0,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 0,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 0,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 1,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 241752,
+          "max_absolute_delta": 2.8125,
+          "mean_absolute_delta": 0.41610174050583737
+        },
+        {
+          "completed_step": 1,
+          "batch": 1,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 238209,
+          "max_absolute_delta": 2.5234375,
+          "mean_absolute_delta": 0.3635547862832027
+        },
+        {
+          "completed_step": 1,
+          "batch": 1,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 240554,
+          "max_absolute_delta": 2.59375,
+          "mean_absolute_delta": 0.4040724323131144
+        },
+        {
+          "completed_step": 1,
+          "batch": 2,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 258789,
+          "max_absolute_delta": 4.96875,
+          "mean_absolute_delta": 0.7789775329706572
+        },
+        {
+          "completed_step": 1,
+          "batch": 2,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 260862,
+          "max_absolute_delta": 11.875,
+          "mean_absolute_delta": 2.4501897946147437
+        },
+        {
+          "completed_step": 1,
+          "batch": 2,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 260626,
+          "max_absolute_delta": 11.8125,
+          "mean_absolute_delta": 2.0579979999370153
+        },
+        {
+          "completed_step": 1,
+          "batch": 3,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 3,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 1,
+          "batch": 3,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 0,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 0,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 0,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 1,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 256462,
+          "max_absolute_delta": 6.34375,
+          "mean_absolute_delta": 1.1742018698023458
+        },
+        {
+          "completed_step": 2,
+          "batch": 1,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 256287,
+          "max_absolute_delta": 8.90625,
+          "mean_absolute_delta": 1.235441139426257
+        },
+        {
+          "completed_step": 2,
+          "batch": 1,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 254055,
+          "max_absolute_delta": 6.125,
+          "mean_absolute_delta": 0.9513227404240752
+        },
+        {
+          "completed_step": 2,
+          "batch": 2,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 261522,
+          "max_absolute_delta": 13.375,
+          "mean_absolute_delta": 3.1461439620180442
+        },
+        {
+          "completed_step": 2,
+          "batch": 2,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 261037,
+          "max_absolute_delta": 14.328125,
+          "mean_absolute_delta": 2.288819007547289
+        },
+        {
+          "completed_step": 2,
+          "batch": 2,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 260854,
+          "max_absolute_delta": 11.25,
+          "mean_absolute_delta": 1.9978722319360713
+        },
+        {
+          "completed_step": 2,
+          "batch": 3,
+          "position": 20,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 3,
+          "position": 42,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        },
+        {
+          "completed_step": 2,
+          "batch": 3,
+          "position": 43,
+          "vocabulary_size": 262144,
+          "finite_pairs": 262144,
+          "finite_mask_differences": 0,
+          "unequal_finite": 0,
+          "max_absolute_delta": 0.0,
+          "mean_absolute_delta": 0.0
+        }
+      ],
+      "early_events": {
+        "equal": false,
+        "compared_fields": [
+          "accepted",
+          "active",
+          "after",
+          "before",
+          "canvas",
+          "current",
+          "entropy",
+          "position_offsets",
+          "sampled",
+          "stop",
+          "target",
+          "top_ids",
+          "top_logits",
+          "top_probs"
+        ],
+        "common_steps": [
+          1,
+          2
+        ],
+        "differences": [
+          {
+            "completed_step": 1,
+            "field": "accepted",
+            "equal": false,
+            "unequal": 2,
+            "first_indices": [
+              [
+                2,
+                18
+              ],
+              [
+                2,
+                20
+              ]
+            ]
+          },
+          {
+            "completed_step": 1,
+            "field": "after",
+            "equal": false,
+            "unequal": 2,
+            "first_indices": [
+              [
+                2,
+                18
+              ],
+              [
+                2,
+                20
+              ]
+            ],
+            "max_absolute_delta": 214553.0
+          },
+          {
+            "completed_step": 1,
+            "field": "entropy",
+            "equal": false,
+            "unequal": 512,
+            "first_indices": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            "max_absolute_delta": 0.7215397357940674
+          },
+          {
+            "completed_step": 1,
+            "field": "sampled",
+            "equal": false,
+            "unequal": 64,
+            "first_indices": [
+              [
+                1,
+                16
+              ],
+              [
+                1,
+                27
+              ],
+              [
+                1,
+                31
+              ],
+              [
+                1,
+                33
+              ],
+              [
+                1,
+                36
+              ],
+              [
+                1,
+                37
+              ],
+              [
+                1,
+                47
+              ],
+              [
+                1,
+                53
+              ],
+              [
+                1,
+                54
+              ],
+              [
+                1,
+                59
+              ],
+              [
+                1,
+                99
+              ],
+              [
+                1,
+                125
+              ]
+            ],
+            "max_absolute_delta": 236777.0
+          },
+          {
+            "completed_step": 1,
+            "field": "top_ids",
+            "equal": false,
+            "unequal": 5520,
+            "first_indices": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ],
+              [
+                1,
+                0,
+                12
+              ],
+              [
+                1,
+                0,
+                13
+              ],
+              [
+                1,
+                0,
+                14
+              ],
+              [
+                1,
+                0,
+                15
+              ]
+            ],
+            "max_absolute_delta": 237265.0
+          },
+          {
+            "completed_step": 1,
+            "field": "top_logits",
+            "equal": false,
+            "unequal": 4365,
+            "first_indices": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ],
+              [
+                1,
+                0,
+                12
+              ],
+              [
+                1,
+                0,
+                13
+              ],
+              [
+                1,
+                0,
+                14
+              ]
+            ],
+            "max_absolute_delta": 3.125
+          },
+          {
+            "completed_step": 1,
+            "field": "top_probs",
+            "equal": false,
+            "unequal": 8191,
+            "first_indices": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ]
+            ],
+            "max_absolute_delta": 0.2168595790863037
+          },
+          {
+            "completed_step": 2,
+            "field": "accepted",
+            "equal": false,
+            "unequal": 2,
+            "first_indices": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                40
+              ]
+            ]
+          },
+          {
+            "completed_step": 2,
+            "field": "after",
+            "equal": false,
+            "unequal": 2,
+            "first_indices": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                40
+              ]
+            ],
+            "max_absolute_delta": 63158.0
+          },
+          {
+            "completed_step": 2,
+            "field": "before",
+            "equal": false,
+            "unequal": 2,
+            "first_indices": [
+              [
+                2,
+                18
+              ],
+              [
+                2,
+                20
+              ]
+            ],
+            "max_absolute_delta": 214553.0
+          },
+          {
+            "completed_step": 2,
+            "field": "entropy",
+            "equal": false,
+            "unequal": 512,
+            "first_indices": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            "max_absolute_delta": 2.185073032975197
+          },
+          {
+            "completed_step": 2,
+            "field": "sampled",
+            "equal": false,
+            "unequal": 151,
+            "first_indices": [
+              [
+                1,
+                9
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1,
+                12
+              ],
+              [
+                1,
+                13
+              ],
+              [
+                1,
+                15
+              ],
+              [
+                1,
+                19
+              ],
+              [
+                1,
+                21
+              ],
+              [
+                1,
+                26
+              ],
+              [
+                1,
+                34
+              ],
+              [
+                1,
+                41
+              ],
+              [
+                1,
+                42
+              ],
+              [
+                1,
+                56
+              ]
+            ],
+            "max_absolute_delta": 236854.0
+          },
+          {
+            "completed_step": 2,
+            "field": "top_ids",
+            "equal": false,
+            "unequal": 6670,
+            "first_indices": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ],
+              [
+                1,
+                0,
+                12
+              ],
+              [
+                1,
+                0,
+                14
+              ],
+              [
+                1,
+                0,
+                15
+              ],
+              [
+                1,
+                1,
+                2
+              ]
+            ],
+            "max_absolute_delta": 237847.0
+          },
+          {
+            "completed_step": 2,
+            "field": "top_logits",
+            "equal": false,
+            "unequal": 6462,
+            "first_indices": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ],
+              [
+                1,
+                0,
+                12
+              ]
+            ],
+            "max_absolute_delta": 7.875
+          },
+          {
+            "completed_step": 2,
+            "field": "top_probs",
+            "equal": false,
+            "unequal": 8189,
+            "first_indices": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                0,
+                8
+              ],
+              [
+                1,
+                0,
+                9
+              ],
+              [
+                1,
+                0,
+                10
+              ],
+              [
+                1,
+                0,
+                11
+              ]
+            ],
+            "max_absolute_delta": 0.8358230441808701
+          }
+        ],
+        "first_difference": {
+          "completed_step": 1,
+          "field": "accepted",
+          "equal": false,
+          "unequal": 2,
+          "first_indices": [
+            [
+              2,
+              18
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "first_discrete_difference": {
+          "completed_step": 1,
+          "field": "accepted",
+          "equal": false,
+          "unequal": 2,
+          "first_indices": [
+            [
+              2,
+              18
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "only_first_steps": [],
+        "only_second_steps": []
+      },
+      "earliest_saved_divergence": "post_prefill",
+      "compiler_comparison": {
+        "compilation_settings.json": {
+          "equal": true,
+          "changed_paths": [],
+          "caveat": "Post-collection IR text equality/difference is not proof of executed binary equality or a causal explanation."
+        },
+        "compiler/compilation.json": {
+          "equal": false,
+          "changed_paths": [
+            "/optimized_hlo/gzip_sha256",
+            "/optimized_hlo/uncompressed_bytes",
+            "/optimized_hlo/uncompressed_sha256",
+            "/stablehlo/gzip_sha256"
+          ],
+          "caveat": "Post-collection IR text equality/difference is not proof of executed binary equality or a causal explanation."
+        }
+      }
+    }
+  ],
+  "primary_planned": 3,
+  "primary_validated": 3,
+  "independent_examples": 1,
+  "nonzero_interventions": 0,
+  "continuation_status": "complete"
+}

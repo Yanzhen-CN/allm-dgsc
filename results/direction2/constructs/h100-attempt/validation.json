@@ -1,0 +1,68 @@
+{
+  "job": "job-14245019",
+  "workers": {
+    "1": {
+      "status": "unstarted"
+    },
+    "2": {
+      "status": "unstarted"
+    }
+  },
+  "complete": [],
+  "other_units": [],
+  "decisions": {
+    "fixed_scaffold": {
+      "measured": 0,
+      "distinct_prompts": 0,
+      "target_units": 4,
+      "criterion_met": 0,
+      "across_both_processes_and_planned_cases": null,
+      "instances": []
+    },
+    "native_suffix_reservation": {
+      "measured": 0,
+      "distinct_prompts": 0,
+      "target_units": 2,
+      "criterion_met": 0,
+      "across_both_processes_and_planned_cases": null,
+      "instances": []
+    },
+    "late_native_mbpp464": {
+      "measured": 0,
+      "distinct_prompts": 0,
+      "target_units": 2,
+      "criterion_met": 0,
+      "across_both_processes_and_planned_cases": null,
+      "instances": []
+    },
+    "unmodified_native": {
+      "measured": 0,
+      "distinct_prompts": 0,
+      "target_units": 4,
+      "criterion_met": 0,
+      "across_both_processes_and_planned_cases": null,
+      "instances": []
+    },
+    "balanced_binding": {
+      "measured": 0,
+      "distinct_prompts": 0,
+      "target_units": 4,
+      "criterion_met": 0,
+      "across_both_processes_and_planned_cases": null,
+      "instances": []
+    }
+  },
+  "fresh_process_comparison": null,
+  "sources": {
+    "scripts/direction2_constructs_collect.py": "cbc8c24c199f6b8ca8b22b3831f8438d4c71534f426f5c2f48862e25ec3a690c",
+    "scripts/direction2_constructs_ops.py": "83801b4dff8767077c5e2a1b26cce66117e33fa3016d6f6b1702d960a8b5e3cb",
+    "scripts/direction2_constructs_tests.py": "64959cfe98856be17ba9052c93507ffd9b9a5be737d77653c5f0df0e603d8131",
+    "scripts/direction2_role_feasibility.py": "a7cc84d78617e5258f508974a1fe1632ff72f3a0f37189f3530f6c28049f63d6",
+    "configs/direction2_constructs_secondary.json": "0fbfb5a889a3d187afe52ed29cf4ff4d56c29de26bed4aa13124521badaf7f39",
+    "scripts/direction2_constructs_late.py": "0cabc8dc2f7ee1078bec7d8b1a9c13cbf9414f47fa34cb21649e5f5b6b9b7b47",
+    "scripts/direction2_constructs_late_tests.py": "4c0d850a70e7069a94ce0bc801197eeccd54de6dc6cf1097b6d5d4126926f555",
+    "configs/direction2_constructs_late.json": "57df5a0e2a5c441ceb37cde2e312e2c6abbf22b291322a03a5db1de283fa6249"
+  },
+  "analysis_sha256": "034742c8c03e9669ab458a67f9b097b6811c7b0a34154b7faf8b87e075cbeb73",
+  "design_sha256": "e5beb1702bed8b80cfa4a830b0057431147313376f1ffffd94f844709ad414ed"
+}

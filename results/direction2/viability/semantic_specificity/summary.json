@@ -1,0 +1,306 @@
+{
+  "comparisons": [
+    {
+      "intervention": "three_v",
+      "comparator": "three_original",
+      "groups": {
+        "key_sites": {
+          "positions": [
+            44,
+            48
+          ],
+          "n": 2,
+          "mean_delta_lower": 0.9530408020477719,
+          "mean_delta_upper": 0.9530408738353628,
+          "sample_changes": 2,
+          "accept_changes": 0,
+          "canvas_changes": 0
+        },
+        "distance_two_controls": {
+          "positions": [
+            52,
+            55,
+            59
+          ],
+          "n": 3,
+          "mean_delta_lower": -1.6936818466225154e-07,
+          "mean_delta_upper": -1.1306585623316323e-07,
+          "sample_changes": 0,
+          "accept_changes": 0,
+          "canvas_changes": 0
+        },
+        "all_other_captured": {
+          "positions": [
+            14,
+            35,
+            42,
+            43,
+            45,
+            47,
+            49,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            58,
+            59,
+            60,
+            63
+          ],
+          "n": 17,
+          "mean_delta_lower": 1.9670119359266977e-07,
+          "mean_delta_upper": 2.519959597853639e-07,
+          "sample_changes": 0,
+          "accept_changes": 0,
+          "canvas_changes": 0
+        }
+      },
+      "specificity_interval": [
+        0.9530409151136281,
+        0.9530410432035475
+      ]
+    },
+    {
+      "intervention": "three_v",
+      "comparator": "baseline",
+      "groups": {
+        "key_sites": {
+          "positions": [
+            44,
+            48
+          ],
+          "n": 2,
+          "mean_delta_lower": 0.7942232747367335,
+          "mean_delta_upper": 0.7942233602787994,
+          "sample_changes": 1,
+          "accept_changes": 0,
+          "canvas_changes": 0
+        },
+        "distance_two_controls": {
+          "positions": [
+            52,
+            55,
+            59
+          ],
+          "n": 3,
+          "mean_delta_lower": -5.567228438252414e-07,
+          "mean_delta_upper": -4.828325392836064e-07,
+          "sample_changes": 0,
+          "accept_changes": 1,
+          "canvas_changes": 1
+        },
+        "all_other_captured": {
+          "positions": [
+            14,
+            35,
+            42,
+            43,
+            45,
+            47,
+            49,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            58,
+            59,
+            60,
+            63
+          ],
+          "n": 17,
+          "mean_delta_lower": -3.104845948480072e-07,
+          "mean_delta_upper": -2.4161506750232946e-07,
+          "sample_changes": 0,
+          "accept_changes": 1,
+          "canvas_changes": 1
+        }
+      },
+      "specificity_interval": [
+        0.7942237575692728,
+        0.7942239170016432
+      ]
+    },
+    {
+      "intervention": "single_v",
+      "comparator": "baseline",
+      "groups": {
+        "key_sites": {
+          "positions": [
+            44,
+            48
+          ],
+          "n": 2,
+          "mean_delta_lower": 0.3743319592058434,
+          "mean_delta_upper": 0.3743321186872137,
+          "sample_changes": 1,
+          "accept_changes": 0,
+          "canvas_changes": 0
+        },
+        "distance_two_controls": {
+          "positions": [
+            52,
+            55,
+            59
+          ],
+          "n": 3,
+          "mean_delta_lower": -2.0265445677125626e-07,
+          "mean_delta_upper": -1.2400210473254938e-07,
+          "sample_changes": 0,
+          "accept_changes": 1,
+          "canvas_changes": 1
+        },
+        "all_other_captured": {
+          "positions": [
+            14,
+            35,
+            42,
+            43,
+            45,
+            47,
+            49,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            58,
+            59,
+            60,
+            63
+          ],
+          "n": 17,
+          "mean_delta_lower": -2.737284434705569e-07,
+          "mean_delta_upper": -1.9759745120205644e-07,
+          "sample_changes": 0,
+          "accept_changes": 1,
+          "canvas_changes": 1
+        }
+      },
+      "specificity_interval": [
+        0.37433208320794814,
+        0.3743323213416705
+      ]
+    },
+    {
+      "intervention": "three_original",
+      "comparator": "baseline",
+      "groups": {
+        "key_sites": {
+          "positions": [
+            44,
+            48
+          ],
+          "n": 2,
+          "mean_delta_lower": -0.15881756915917222,
+          "mean_delta_upper": -0.15881747170842964,
+          "sample_changes": 1,
+          "accept_changes": 0,
+          "canvas_changes": 0
+        },
+        "distance_two_controls": {
+          "positions": [
+            52,
+            55,
+            59
+          ],
+          "n": 3,
+          "mean_delta_lower": -4.1043415777153314e-07,
+          "mean_delta_upper": -3.466871844418999e-07,
+          "sample_changes": 0,
+          "accept_changes": 1,
+          "canvas_changes": 1
+        },
+        "all_other_captured": {
+          "positions": [
+            14,
+            35,
+            42,
+            43,
+            45,
+            47,
+            49,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            58,
+            59,
+            60,
+            63
+          ],
+          "n": 17,
+          "mean_delta_lower": -5.407375806695977e-07,
+          "mean_delta_upper": -4.600592350587727e-07,
+          "sample_changes": 0,
+          "accept_changes": 1,
+          "canvas_changes": 1
+        }
+      },
+      "specificity_interval": [
+        -0.1588172224719878,
+        -0.15881706127427186
+      ]
+    }
+  ],
+  "stops": {
+    "baseline": {
+      "step": 5,
+      "reason": "[\"adaptive\"]",
+      "partial": true
+    },
+    "single_v": {
+      "step": 7,
+      "reason": "[\"adaptive\"]",
+      "partial": true
+    },
+    "three_v": {
+      "step": 5,
+      "reason": "[\"adaptive\"]",
+      "partial": true
+    },
+    "three_original": {
+      "step": 5,
+      "reason": "[\"adaptive\"]",
+      "partial": true
+    }
+  },
+  "matched_saved_prefix": true,
+  "matched_prefix_rows": 44,
+  "compared_prefix_fields": [
+    "input_token_id",
+    "denoiser_token_id",
+    "output_token_id",
+    "accepted",
+    "renoised",
+    "changed",
+    "reopened",
+    "entropy",
+    "top_token_ids",
+    "top_probabilities",
+    "top_shaped_logits"
+  ],
+  "hashes": {
+    "evidence/mbpp277_early_baseline_h5/branch.json": "4aed75b0f3cb4e98add3ce9dce119f874e88fc714e5a7bf7d42a4eecffb53150",
+    "evidence/mbpp277_early_baseline_h5/steps.csv": "932a4a5bdaa980ec91afc115028967ff8eab746264044adf0249698bcfaab814",
+    "evidence/mbpp277_early_baseline_h5/tokens_selected_positions.csv": "32c4fdfef08a1ee449de761d392a1f7f86104230923b96d885e3532c4617c659",
+    "evidence/mbpp277_rename_early_single_sc_v_h5/branch.json": "47a8873c8b518e3beb4fd288e916948b60921df8fcd326c88c1639a998f95851",
+    "evidence/mbpp277_rename_early_single_sc_v_h5/steps.csv": "91cae108fd388314e44bf1c5e534850f8cf087f13b4562e8ed7f6565cef818bc",
+    "evidence/mbpp277_rename_early_single_sc_v_h5/tokens_selected_positions.csv": "6f3695bb1eaaf08f6b0bc57e98cd7778075adf9fa66b0f3ff66a63c2557b68c1",
+    "evidence/mbpp277_rename_early_coherent_sc_v_h5/branch.json": "7609ed35a7bc697d2de0eb9e6d07f331b3686e58c2ee737816a115c17fe84a6f",
+    "evidence/mbpp277_rename_early_coherent_sc_v_h5/steps.csv": "480be7997a5eee01a4f69f2564205dd6921dab55d039153dd7dd89599d62c009",
+    "evidence/mbpp277_rename_early_coherent_sc_v_h5/tokens_selected_positions.csv": "c23e9f88ee6d0fb7652af7f0217cc66f1f8db77416563762da2dac9cf85e8d20",
+    "evidence/mbpp277_rename_follow_all3_original_h5/branch.json": "2f8b30e8fbb6b0291eedfabd1b20dc5fc2f4f499c17e9e6f891ea490db0f2c4c",
+    "evidence/mbpp277_rename_follow_all3_original_h5/steps.csv": "2ab5aba1b0d8bf348f251d37b7d3761b9015eeed90b30e726724b100a44fc649",
+    "evidence/mbpp277_rename_follow_all3_original_h5/tokens_selected_positions.csv": "df53a8842a3f07c3c69d8402b1a7db842f05474102adf2cc0814dcd32f89e4a1"
+  },
+  "archive_manifest_sha256": "20e320e666ecf9b78554bcab4c4a2ccdf7d6efb13eadd0036005ff57d816d91e",
+  "script_sha256": "ffec250c13fa7f4863c8540ba9932daba203a5e8ce3d519d3f1f453dabf00166",
+  "scope": "Retrospective selected known example. Top-list omissions are bounded. One prompt."
+}

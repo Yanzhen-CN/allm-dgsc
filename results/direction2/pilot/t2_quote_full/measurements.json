@@ -1,0 +1,3866 @@
+{
+  "branches": {
+    "baseline": {
+      "completed_step": 7,
+      "focus_stopped": true,
+      "stop_reasons": [
+        "adaptive"
+      ],
+      "observed_followups": 5,
+      "decoded_equal_baseline": true,
+      "final_ids_equal_baseline": true,
+      "final_changed_positions": [],
+      "final_changed_tokens": [],
+      "boundary_wall_seconds": 10.223264,
+      "timing_scope": "Advance-to-saved boundary includes synchronization, tracing, export and state hashing; uncontrolled order/compilation effects. Not an inference latency benchmark."
+    },
+    "noop": {
+      "completed_step": 7,
+      "focus_stopped": true,
+      "stop_reasons": [
+        "adaptive"
+      ],
+      "observed_followups": 5,
+      "decoded_equal_baseline": true,
+      "final_ids_equal_baseline": true,
+      "final_changed_positions": [],
+      "final_changed_tokens": [],
+      "boundary_wall_seconds": 10.056364,
+      "timing_scope": "Advance-to-saved boundary includes synchronization, tracing, export and state hashing; uncontrolled order/compilation effects. Not an inference latency benchmark."
+    },
+    "forward": {
+      "completed_step": 6,
+      "focus_stopped": true,
+      "stop_reasons": [
+        "adaptive"
+      ],
+      "observed_followups": 4,
+      "decoded_equal_baseline": true,
+      "final_ids_equal_baseline": true,
+      "final_changed_positions": [],
+      "final_changed_tokens": [],
+      "boundary_wall_seconds": 8.52216,
+      "timing_scope": "Advance-to-saved boundary includes synchronization, tracing, export and state hashing; uncontrolled order/compilation effects. Not an inference latency benchmark.",
+      "edit": {
+        "kind": "sc_posmove",
+        "after_step_number": 2,
+        "first_affected_step_number": 3,
+        "batch": 2,
+        "source_position": 42,
+        "target_position": 43,
+        "token_id": 12234,
+        "fraction": 1.0,
+        "requested_delta": 0.30309931296844433,
+        "anchor_before": [
+          0.30309931296844433,
+          0.11934940301169143
+        ],
+        "requested_anchor_after": [
+          0.0,
+          0.4224487159801358
+        ],
+        "exact_noop": false,
+        "actual_anchor_after": [
+          0.0,
+          0.4373739880701655
+        ],
+        "actual_source_loss": 0.30309931296844433,
+        "actual_destination_gain": 0.31802458505847403,
+        "actual_anchor_mass_error": 0.014925272090029695,
+        "requested_vs_stored_probability_l1": [
+          0.0013360614344641248,
+          0.03265806970357344
+        ],
+        "entropy_before": [
+          0.8835661002344163,
+          1.0698458127562394
+        ],
+        "entropy_after": [
+          0.39268627649664156,
+          1.1432578955169832
+        ],
+        "embedding_effects": [
+          {
+            "sc_embedding_delta_l2": 39.49906921386719,
+            "sc_embedding_relative_delta": 0.47520385756831807,
+            "sc_embedding_cosine": 0.9279376268386841
+          },
+          {
+            "sc_embedding_delta_l2": 36.838260650634766,
+            "sc_embedding_relative_delta": 0.5082321905068454,
+            "sc_embedding_cosine": 0.866965115070343
+          }
+        ],
+        "canvas_rng_done_step_cache_unchanged": true,
+        "probability_note": "Full-vocabulary softmax of stored logits, evaluated in float64 on host; BF16 rounding reported"
+      },
+      "paired_steps": [
+        {
+          "step": 3,
+          "comparable": true,
+          "accepted_changed_positions": [],
+          "sampled_changed_positions": [
+            36,
+            44,
+            54,
+            60,
+            69,
+            70,
+            72,
+            73,
+            75,
+            86,
+            93,
+            95,
+            97,
+            98,
+            100,
+            103,
+            110,
+            111,
+            112,
+            123,
+            127,
+            132,
+            143,
+            147,
+            154,
+            161,
+            165,
+            169,
+            171,
+            172,
+            176,
+            179,
+            180,
+            185,
+            188,
+            194,
+            198,
+            199,
+            200,
+            202,
+            216,
+            228,
+            236,
+            243,
+            245,
+            248
+          ],
+          "canvas_changed_positions": [],
+          "canvas_changes_with_acceptance_switch": [],
+          "canvas_changes_with_both_accepted": [],
+          "canvas_changes_with_both_rejected": [],
+          "changed_samples_hidden_at_both_rejected": [
+            36,
+            44,
+            54,
+            60,
+            69,
+            70,
+            72,
+            73,
+            75,
+            86,
+            93,
+            95,
+            97,
+            98,
+            100,
+            103,
+            110,
+            111,
+            112,
+            123,
+            127,
+            132,
+            143,
+            147,
+            154,
+            161,
+            165,
+            169,
+            171,
+            172,
+            176,
+            179,
+            180,
+            185,
+            188,
+            194,
+            198,
+            199,
+            200,
+            202,
+            216,
+            228,
+            236,
+            243,
+            245,
+            248
+          ],
+          "tokens": {
+            "12234": {
+              "p42": 0.7889074843866756,
+              "p43": 0.004757339329780949,
+              "baseline_p42": 0.9261989133159515,
+              "baseline_p43": 0.0017629067858616972,
+              "local_mass": 1.0657536872811577,
+              "baseline_local_mass": 0.9804163456509107,
+              "local_centroid": 41.23998766487186,
+              "baseline_local_centroid": 41.848591640969715,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 0.00016125921397489585,
+                  "baseline_probability": 1.8965605656035616e-06,
+                  "delta": 0.0001593626534092923
+                },
+                {
+                  "position": 37,
+                  "probability": 0.00011009155800298117,
+                  "baseline_probability": 0.00021207611511622323,
+                  "delta": -0.00010198455711324206
+                },
+                {
+                  "position": 38,
+                  "probability": 0.004288080763317007,
+                  "baseline_probability": 0.0011825075642105018,
+                  "delta": 0.0031055731991065055
+                },
+                {
+                  "position": 39,
+                  "probability": 0.26376510546807735,
+                  "baseline_probability": 0.046739238953324845,
+                  "delta": 0.2170258665147525
+                },
+                {
+                  "position": 40,
+                  "probability": 0.0014898163456340725,
+                  "baseline_probability": 0.0005510122831518357,
+                  "delta": 0.0009388040624822368
+                },
+                {
+                  "position": 41,
+                  "probability": 0.0021685808716886967,
+                  "baseline_probability": 0.003585437009264478,
+                  "delta": -0.0014168561375757813
+                },
+                {
+                  "position": 44,
+                  "probability": 1.4767103968032606e-05,
+                  "baseline_probability": 0.00010683149064088157,
+                  "delta": -9.206438667284896e-05
+                },
+                {
+                  "position": 45,
+                  "probability": 3.150744057906431e-05,
+                  "baseline_probability": 1.8642927676813702e-05,
+                  "delta": 1.2864512902250606e-05
+                },
+                {
+                  "position": 46,
+                  "probability": 5.565068716333126e-05,
+                  "baseline_probability": 5.4601251607461856e-05,
+                  "delta": 1.049435555869403e-06
+                },
+                {
+                  "position": 47,
+                  "probability": 5.864253777770502e-07,
+                  "baseline_probability": 9.941402365999615e-07,
+                  "delta": -4.077148588229113e-07
+                },
+                {
+                  "position": 48,
+                  "probability": 2.9369910778761604e-06,
+                  "baseline_probability": 1.1464610174385042e-06,
+                  "delta": 1.7905300604376562e-06
+                },
+                {
+                  "position": 49,
+                  "probability": 4.806958399480453e-07,
+                  "baseline_probability": 1.4079228491353677e-07,
+                  "delta": 3.3990355503450854e-07
+                }
+              ],
+              "unedited_max_absolute_delta": 0.2170258665147525
+            },
+            "2060": {
+              "p42": 0.1760290533334938,
+              "p43": 0.006921887881256789,
+              "baseline_p42": 0.05920991558026552,
+              "baseline_p43": 0.004792077481274993,
+              "local_mass": 1.082381285832473,
+              "baseline_local_mass": 1.0553275843688603,
+              "local_centroid": 44.50228255444475,
+              "baseline_local_centroid": 44.82364301885608,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 5.409643969351202e-08,
+                  "baseline_probability": 2.3874174171208707e-08,
+                  "delta": 3.022226552230331e-08
+                },
+                {
+                  "position": 37,
+                  "probability": 7.037917840044775e-06,
+                  "baseline_probability": 1.3557572452407657e-05,
+                  "delta": -6.519654612362881e-06
+                },
+                {
+                  "position": 38,
+                  "probability": 6.446868682223975e-06,
+                  "baseline_probability": 7.031447002468025e-06,
+                  "delta": -5.845783202440501e-07
+                },
+                {
+                  "position": 39,
+                  "probability": 6.891089092111206e-05,
+                  "baseline_probability": 0.0001487607521841189,
+                  "delta": -7.984986126300684e-05
+                },
+                {
+                  "position": 40,
+                  "probability": 1.1374888167713783e-05,
+                  "baseline_probability": 1.6639129184743108e-05,
+                  "delta": -5.264241017029325e-06
+                },
+                {
+                  "position": 41,
+                  "probability": 0.0003768428497645486,
+                  "baseline_probability": 0.0006230555280930585,
+                  "delta": -0.0002462126783285099
+                },
+                {
+                  "position": 44,
+                  "probability": 0.0013292923368188477,
+                  "baseline_probability": 0.00042252674190865815,
+                  "delta": 0.0009067655949101896
+                },
+                {
+                  "position": 45,
+                  "probability": 0.8911105089798498,
+                  "baseline_probability": 0.98506889427126,
+                  "delta": -0.0939583852914102
+                },
+                {
+                  "position": 46,
+                  "probability": 0.006432344859219991,
+                  "baseline_probability": 0.0049150480351217215,
+                  "delta": 0.0015172968240982692
+                },
+                {
+                  "position": 47,
+                  "probability": 7.680656727568354e-05,
+                  "baseline_probability": 0.00010140506096628726,
+                  "delta": -2.4598493690603722e-05
+                },
+                {
+                  "position": 48,
+                  "probability": 9.046569403196078e-06,
+                  "baseline_probability": 4.53434128380687e-06,
+                  "delta": 4.512228119389208e-06
+                },
+                {
+                  "position": 49,
+                  "probability": 1.6777933396438642e-06,
+                  "baseline_probability": 4.114553688521681e-06,
+                  "delta": -2.4367603488778165e-06
+                }
+              ],
+              "unedited_max_absolute_delta": 0.0939583852914102
+            },
+            "642": {
+              "p42": 0.0010467070121749729,
+              "p43": 0.17851784132631188,
+              "baseline_p42": 0.00011430202643761707,
+              "baseline_p43": 0.07496070400009235,
+              "local_mass": 0.9586073606487586,
+              "baseline_local_mass": 1.0217004432217236,
+              "local_centroid": 45.372898001894356,
+              "baseline_local_centroid": 45.76144350814658,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 8.631583723405226e-05,
+                  "baseline_probability": 4.891294166045978e-05,
+                  "delta": 3.740289557359248e-05
+                },
+                {
+                  "position": 37,
+                  "probability": 3.2592025570531194e-08,
+                  "baseline_probability": 8.061627262813435e-08,
+                  "delta": -4.8024247057603154e-08
+                },
+                {
+                  "position": 38,
+                  "probability": 6.794949599585751e-07,
+                  "baseline_probability": 1.2878544416247674e-07,
+                  "delta": 5.507095157960983e-07
+                },
+                {
+                  "position": 39,
+                  "probability": 7.505000359834982e-09,
+                  "baseline_probability": 1.799807468758212e-10,
+                  "delta": 7.325019612959161e-09
+                },
+                {
+                  "position": 40,
+                  "probability": 2.1251088835574893e-05,
+                  "baseline_probability": 2.251861261027797e-06,
+                  "delta": 1.8999227574547096e-05
+                },
+                {
+                  "position": 41,
+                  "probability": 6.548546806468925e-05,
+                  "baseline_probability": 1.0070754656458982e-05,
+                  "delta": 5.5414713408230265e-05
+                },
+                {
+                  "position": 44,
+                  "probability": 0.026699550312885387,
+                  "baseline_probability": 0.00848667647564054,
+                  "delta": 0.018212873837244847
+                },
+                {
+                  "position": 45,
+                  "probability": 0.007709616515991354,
+                  "baseline_probability": 0.0011533970933775143,
+                  "delta": 0.006556219422613839
+                },
+                {
+                  "position": 46,
+                  "probability": 0.7434779783850762,
+                  "baseline_probability": 0.9366423633480678,
+                  "delta": -0.1931643849629916
+                },
+                {
+                  "position": 47,
+                  "probability": 0.0009356955419783798,
+                  "baseline_probability": 0.00027564753453844027,
+                  "delta": 0.0006600480074399395
+                },
+                {
+                  "position": 48,
+                  "probability": 4.594227027836181e-05,
+                  "baseline_probability": 5.8222094563445445e-06,
+                  "delta": 4.0120060822017265e-05
+                },
+                {
+                  "position": 49,
+                  "probability": 2.5729794197372663e-07,
+                  "baseline_probability": 8.539483745105649e-08,
+                  "delta": 1.7190310452267013e-07
+                }
+              ],
+              "unedited_max_absolute_delta": 0.1931643849629916
+            },
+            "107": {
+              "p42": 0.014449344600646046,
+              "p43": 0.8000614583324769,
+              "baseline_p42": 0.01028914052175069,
+              "baseline_p43": 0.9132083237712056,
+              "local_mass": 1.9433745181522712,
+              "baseline_local_mass": 2.0021750903169506,
+              "local_centroid": 41.09161949050753,
+              "baseline_local_centroid": 41.27809994537773,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 0.011305143690412842,
+                  "baseline_probability": 0.004989255688999207,
+                  "delta": 0.006315888001413634
+                },
+                {
+                  "position": 37,
+                  "probability": 0.09402465979260212,
+                  "baseline_probability": 0.058802828931066364,
+                  "delta": 0.035221830861535755
+                },
+                {
+                  "position": 38,
+                  "probability": 0.002025545928043114,
+                  "baseline_probability": 0.0015183697678717958,
+                  "delta": 0.0005071761601713181
+                },
+                {
+                  "position": 39,
+                  "probability": 0.01686193905353583,
+                  "baseline_probability": 0.01339101616172222,
+                  "delta": 0.003470922891813612
+                },
+                {
+                  "position": 40,
+                  "probability": 0.9909388770712305,
+                  "baseline_probability": 0.9962535788247928,
+                  "delta": -0.005314701753562301
+                },
+                {
+                  "position": 41,
+                  "probability": 0.00589481397705526,
+                  "baseline_probability": 0.0014946325131120612,
+                  "delta": 0.004400181463943199
+                },
+                {
+                  "position": 44,
+                  "probability": 0.005957474937205176,
+                  "baseline_probability": 0.001474763237960182,
+                  "delta": 0.004482711699244994
+                },
+                {
+                  "position": 45,
+                  "probability": 0.0007171060422450307,
+                  "baseline_probability": 0.00042431107816048587,
+                  "delta": 0.00029279496408454487
+                },
+                {
+                  "position": 46,
+                  "probability": 0.000870523213398107,
+                  "baseline_probability": 0.0002772880356171938,
+                  "delta": 0.0005932351777809132
+                },
+                {
+                  "position": 47,
+                  "probability": 0.00016259950419858458,
+                  "baseline_probability": 3.2921403245329034e-05,
+                  "delta": 0.00012967810095325556
+                },
+                {
+                  "position": 48,
+                  "probability": 6.684560882308539e-05,
+                  "baseline_probability": 7.475864923226113e-06,
+                  "delta": 5.9369743899859274e-05
+                },
+                {
+                  "position": 49,
+                  "probability": 3.818640039891221e-05,
+                  "baseline_probability": 1.1184516523727623e-05,
+                  "delta": 2.7001883875184585e-05
+                }
+              ],
+              "unedited_max_absolute_delta": 0.035221830861535755
+            }
+          }
+        },
+        {
+          "step": 4,
+          "comparable": true,
+          "accepted_changed_positions": [
+            0,
+            30,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            43,
+            44,
+            50,
+            52,
+            56,
+            61,
+            63,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            74,
+            75,
+            76,
+            78,
+            79,
+            83,
+            85,
+            87,
+            88,
+            89,
+            90,
+            92,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            103,
+            104,
+            105,
+            108,
+            109,
+            110,
+            111,
+            112,
+            114,
+            115,
+            117,
+            119,
+            120,
+            123,
+            128,
+            136,
+            139,
+            147,
+            159,
+            160,
+            161,
+            163,
+            170,
+            172,
+            175,
+            176,
+            178,
+            179,
+            183,
+            190,
+            194
+          ],
+          "sampled_changed_positions": [
+            211,
+            212,
+            214,
+            235,
+            236,
+            238,
+            253
+          ],
+          "canvas_changed_positions": [
+            0,
+            30,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            43,
+            44,
+            50,
+            52,
+            56,
+            61,
+            63,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            74,
+            75,
+            76,
+            78,
+            79,
+            83,
+            85,
+            87,
+            88,
+            89,
+            90,
+            92,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            103,
+            104,
+            105,
+            108,
+            109,
+            110,
+            111,
+            112,
+            114,
+            115,
+            117,
+            119,
+            120,
+            123,
+            128,
+            136,
+            139,
+            147,
+            159,
+            160,
+            161,
+            163,
+            170,
+            172,
+            175,
+            176,
+            178,
+            179,
+            183,
+            190,
+            194
+          ],
+          "canvas_changes_with_acceptance_switch": [
+            0,
+            30,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            43,
+            44,
+            50,
+            52,
+            56,
+            61,
+            63,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            74,
+            75,
+            76,
+            78,
+            79,
+            83,
+            85,
+            87,
+            88,
+            89,
+            90,
+            92,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            103,
+            104,
+            105,
+            108,
+            109,
+            110,
+            111,
+            112,
+            114,
+            115,
+            117,
+            119,
+            120,
+            123,
+            128,
+            136,
+            139,
+            147,
+            159,
+            160,
+            161,
+            163,
+            170,
+            172,
+            175,
+            176,
+            178,
+            179,
+            183,
+            190,
+            194
+          ],
+          "canvas_changes_with_both_accepted": [],
+          "canvas_changes_with_both_rejected": [],
+          "changed_samples_hidden_at_both_rejected": [
+            211,
+            212,
+            214,
+            235,
+            236,
+            238,
+            253
+          ],
+          "tokens": {
+            "12234": {
+              "p42": 0.9999084646159189,
+              "p43": 1.4723684163775478e-05,
+              "baseline_p42": 0.9999719474246523,
+              "baseline_p43": 3.058807330803612e-07,
+              "local_mass": 1.0001217015795485,
+              "baseline_local_mass": 0.9999756821351439,
+              "local_centroid": 41.99947686014078,
+              "baseline_local_centroid": 41.99999287261097,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 1.113670519399318e-08,
+                  "baseline_probability": 4.058565279886925e-10,
+                  "delta": 1.0730848666004487e-08
+                },
+                {
+                  "position": 37,
+                  "probability": 1.2087878968327722e-06,
+                  "baseline_probability": 1.9555150328770856e-08,
+                  "delta": 1.1892327465040013e-06
+                },
+                {
+                  "position": 38,
+                  "probability": 6.952518864932726e-06,
+                  "baseline_probability": 1.2751524223372984e-07,
+                  "delta": 6.825003622698997e-06
+                },
+                {
+                  "position": 39,
+                  "probability": 0.0001583734774710353,
+                  "baseline_probability": 5.714338979229124e-07,
+                  "delta": 0.0001578020435731124
+                },
+                {
+                  "position": 40,
+                  "probability": 2.1443241852491015e-05,
+                  "baseline_probability": 2.561212332377981e-06,
+                  "delta": 1.8882029520113035e-05
+                },
+                {
+                  "position": 41,
+                  "probability": 5.421999769475248e-06,
+                  "baseline_probability": 1.1253468311106836e-07,
+                  "delta": 5.3094650863641805e-06
+                },
+                {
+                  "position": 44,
+                  "probability": 1.1245941042103756e-07,
+                  "baseline_probability": 9.237403631406066e-09,
+                  "delta": 1.0322200678963149e-07
+                },
+                {
+                  "position": 45,
+                  "probability": 1.3702582975131305e-06,
+                  "baseline_probability": 6.348792503406538e-09,
+                  "delta": 1.363909505009724e-06
+                },
+                {
+                  "position": 46,
+                  "probability": 3.2877147403429297e-06,
+                  "baseline_probability": 1.7256601467375124e-08,
+                  "delta": 3.2704581388755545e-06
+                },
+                {
+                  "position": 47,
+                  "probability": 5.7963888295628355e-08,
+                  "baseline_probability": 3.86587212853593e-10,
+                  "delta": 5.757730108277476e-08
+                },
+                {
+                  "position": 48,
+                  "probability": 2.6987535781538666e-07,
+                  "baseline_probability": 2.6465504823417775e-09,
+                  "delta": 2.672288073330449e-07
+                },
+                {
+                  "position": 49,
+                  "probability": 3.8452112663988335e-09,
+                  "baseline_probability": 2.966607063765509e-10,
+                  "delta": 3.5485505600222827e-09
+                }
+              ],
+              "unedited_max_absolute_delta": 0.0001578020435731124
+            },
+            "2060": {
+              "p42": 7.888602674822025e-06,
+              "p43": 4.218406140376091e-06,
+              "baseline_p42": 5.905138339958658e-10,
+              "baseline_p43": 4.450538405290472e-07,
+              "local_mass": 0.9995295905190027,
+              "baseline_local_mass": 1.0000669637163448,
+              "local_centroid": 44.999971403250015,
+              "baseline_local_centroid": 45.000061325424646,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 3.329814554776005e-11,
+                  "baseline_probability": 4.847264982811451e-11,
+                  "delta": -1.5174504280354464e-11
+                },
+                {
+                  "position": 37,
+                  "probability": 3.056294432488677e-07,
+                  "baseline_probability": 6.348627803798902e-09,
+                  "delta": 2.992808154450688e-07
+                },
+                {
+                  "position": 38,
+                  "probability": 7.327900971156425e-07,
+                  "baseline_probability": 1.7257311424687106e-08,
+                  "delta": 7.155327856909554e-07
+                },
+                {
+                  "position": 39,
+                  "probability": 8.310677369715962e-07,
+                  "baseline_probability": 3.927403915801525e-07,
+                  "delta": 4.3832734539144366e-07
+                },
+                {
+                  "position": 40,
+                  "probability": 8.763362835083758e-08,
+                  "baseline_probability": 2.215882845020799e-08,
+                  "delta": 6.54747999006296e-08
+                },
+                {
+                  "position": 41,
+                  "probability": 1.8553062959773005e-07,
+                  "baseline_probability": 2.9989477239427804e-09,
+                  "delta": 1.8253168187378727e-07
+                },
+                {
+                  "position": 44,
+                  "probability": 4.781895812191653e-06,
+                  "baseline_probability": 1.2098611184899504e-06,
+                  "delta": 3.5720346937017022e-06
+                },
+                {
+                  "position": 45,
+                  "probability": 0.9994888331257192,
+                  "baseline_probability": 0.9999988009329317,
+                  "delta": -0.0005099678072124636
+                },
+                {
+                  "position": 46,
+                  "probability": 2.143859314101933e-05,
+                  "baseline_probability": 6.60518133668228e-05,
+                  "delta": -4.461322022580347e-05
+                },
+                {
+                  "position": 47,
+                  "probability": 2.5977612464881404e-07,
+                  "baseline_probability": 1.1297734414630077e-08,
+                  "delta": 2.4847839023418396e-07
+                },
+                {
+                  "position": 48,
+                  "probability": 2.5102318557743235e-08,
+                  "baseline_probability": 2.3355726032003854e-09,
+                  "delta": 2.276674595454285e-08
+                },
+                {
+                  "position": 49,
+                  "probability": 2.332238526143335e-09,
+                  "baseline_probability": 2.786869427936049e-10,
+                  "delta": 2.05355158334973e-09
+                }
+              ],
+              "unedited_max_absolute_delta": 0.0005099678072124636
+            },
+            "642": {
+              "p42": 1.478228606391595e-11,
+              "p43": 0.0009109220833071238,
+              "baseline_p42": 2.4132950707922156e-12,
+              "baseline_p43": 5.315410121288739e-08,
+              "local_mass": 1.0006705378094272,
+              "baseline_local_mass": 0.9999306273960359,
+              "local_centroid": 45.99714426684923,
+              "baseline_local_centroid": 45.99999197200221,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 3.0574347311123367e-07,
+                  "baseline_probability": 2.2159015607057636e-08,
+                  "delta": 2.8358445750417606e-07
+                },
+                {
+                  "position": 37,
+                  "probability": 1.2740530698594105e-07,
+                  "baseline_probability": 8.315061506532202e-07,
+                  "delta": -7.041008436672792e-07
+                },
+                {
+                  "position": 38,
+                  "probability": 2.50746982407203e-08,
+                  "baseline_probability": 2.215882649299398e-08,
+                  "delta": 2.915871747726318e-09
+                },
+                {
+                  "position": 39,
+                  "probability": 2.334298234863275e-09,
+                  "baseline_probability": 9.236368716571524e-09,
+                  "delta": -6.902070481708249e-09
+                },
+                {
+                  "position": 40,
+                  "probability": 6.348158745764566e-09,
+                  "baseline_probability": 1.6918474299689268e-10,
+                  "delta": 6.178974002767673e-09
+                },
+                {
+                  "position": 41,
+                  "probability": 1.4449139961444293e-07,
+                  "baseline_probability": 2.2159392969973595e-08,
+                  "delta": 1.2233200664446934e-07
+                },
+                {
+                  "position": 44,
+                  "probability": 5.1410224931315765e-05,
+                  "baseline_probability": 1.855382117129944e-07,
+                  "delta": 5.122468671960277e-05
+                },
+                {
+                  "position": 45,
+                  "probability": 2.1434446134252298e-05,
+                  "baseline_probability": 1.1253503978203708e-07,
+                  "delta": 2.1321911094470262e-05
+                },
+                {
+                  "position": 46,
+                  "probability": 0.9996822081692629,
+                  "baseline_probability": 0.9999289296088739,
+                  "delta": -0.00024672143961101956
+                },
+                {
+                  "position": 47,
+                  "probability": 3.586098784483567e-06,
+                  "baseline_probability": 2.9137241084747986e-07,
+                  "delta": 3.2947263736360873e-06
+                },
+                {
+                  "position": 48,
+                  "probability": 1.2748009244100206e-07,
+                  "baseline_probability": 6.023521133782142e-08,
+                  "delta": 6.724488110318064e-08
+                },
+                {
+                  "position": 49,
+                  "probability": 2.3789479715692858e-07,
+                  "baseline_probability": 8.75608345693242e-08,
+                  "delta": 1.5033396258760438e-07
+                }
+              ],
+              "unedited_max_absolute_delta": 0.00024672143961101956
+            },
+            "107": {
+              "p42": 1.3006107026080998e-05,
+              "p43": 0.9989473612993226,
+              "baseline_p42": 2.3823028358972144e-07,
+              "baseline_p43": 0.9999294303442053,
+              "local_mass": 2.0003851494124594,
+              "baseline_local_mass": 2.0000230581271468,
+              "local_centroid": 41.49636914524358,
+              "baseline_local_centroid": 41.499793630458065,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 0.0002033627129978609,
+                  "baseline_probability": 1.012987683600964e-05,
+                  "delta": 0.00019323283616185126
+                },
+                {
+                  "position": 37,
+                  "probability": 0.0006261676328632487,
+                  "baseline_probability": 8.939533589976362e-06,
+                  "delta": 0.0006172280992732724
+                },
+                {
+                  "position": 38,
+                  "probability": 0.0003795946680958627,
+                  "baseline_probability": 6.144028444064187e-06,
+                  "delta": 0.0003734506396517985
+                },
+                {
+                  "position": 39,
+                  "probability": 0.0002611137210212434,
+                  "baseline_probability": 9.610040529395406e-05,
+                  "delta": 0.00016501331572728935
+                },
+                {
+                  "position": 40,
+                  "probability": 0.9998989777174597,
+                  "baseline_probability": 0.9999701562100594,
+                  "delta": -7.117849259963283e-05
+                },
+                {
+                  "position": 41,
+                  "probability": 3.535587976721966e-05,
+                  "baseline_probability": 8.315250865830677e-07,
+                  "delta": 3.4524354680636596e-05
+                },
+                {
+                  "position": 44,
+                  "probability": 3.7241442031007313e-06,
+                  "baseline_probability": 4.6911406455848985e-08,
+                  "delta": 3.6772327966448823e-06
+                },
+                {
+                  "position": 45,
+                  "probability": 1.7594464814341327e-06,
+                  "baseline_probability": 4.6911583968141274e-08,
+                  "delta": 1.7125348974659915e-06
+                },
+                {
+                  "position": 46,
+                  "probability": 8.936935235831135e-06,
+                  "baseline_probability": 3.466081059416976e-07,
+                  "delta": 8.590327129889438e-06
+                },
+                {
+                  "position": 47,
+                  "probability": 2.4646872472608924e-06,
+                  "baseline_probability": 1.559604128612442e-07,
+                  "delta": 2.308726834399648e-06
+                },
+                {
+                  "position": 48,
+                  "probability": 1.0673777457854977e-06,
+                  "baseline_probability": 4.691122975836689e-08,
+                  "delta": 1.0204665160271308e-06
+                },
+                {
+                  "position": 49,
+                  "probability": 2.2570829922690334e-06,
+                  "baseline_probability": 4.4467060918823175e-07,
+                  "delta": 1.8124123830808018e-06
+                }
+              ],
+              "unedited_max_absolute_delta": 0.0006172280992732724
+            }
+          }
+        },
+        {
+          "step": 5,
+          "comparable": true,
+          "accepted_changed_positions": [
+            214,
+            219,
+            221,
+            222,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            238,
+            239,
+            243,
+            244
+          ],
+          "sampled_changed_positions": [],
+          "canvas_changed_positions": [
+            214,
+            219,
+            221,
+            222,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            238,
+            239,
+            243,
+            244
+          ],
+          "canvas_changes_with_acceptance_switch": [
+            214,
+            219,
+            221,
+            222,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            238,
+            239,
+            243,
+            244
+          ],
+          "canvas_changes_with_both_accepted": [],
+          "canvas_changes_with_both_rejected": [],
+          "changed_samples_hidden_at_both_rejected": [],
+          "tokens": {
+            "12234": {
+              "p42": 0.9999998934016585,
+              "p43": 1.237762514732852e-10,
+              "baseline_p42": 0.9999997902385442,
+              "baseline_p43": 7.991957681378568e-11,
+              "local_mass": 0.999999900916234,
+              "baseline_local_mass": 0.9999997954657794,
+              "local_centroid": 42.000000001144215,
+              "baseline_local_centroid": 41.999999995164146,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 1.573692876380616e-11,
+                  "baseline_probability": 1.882359874425847e-15,
+                  "delta": 1.5735046403931734e-11
+                },
+                {
+                  "position": 37,
+                  "probability": 1.1032492190700097e-09,
+                  "baseline_probability": 3.3315431520555836e-11,
+                  "delta": 1.0699337875494538e-09
+                },
+                {
+                  "position": 38,
+                  "probability": 2.9693638307947013e-10,
+                  "baseline_probability": 6.495477412034944e-13,
+                  "delta": 2.9628683533826665e-10
+                },
+                {
+                  "position": 39,
+                  "probability": 1.6918900248422467e-10,
+                  "baseline_probability": 2.267142114693534e-12,
+                  "delta": 1.6692186036953114e-10
+                },
+                {
+                  "position": 40,
+                  "probability": 5.211411428989257e-10,
+                  "baseline_probability": 9.64014042764535e-11,
+                  "delta": 4.2473973862247224e-10
+                },
+                {
+                  "position": 41,
+                  "probability": 1.7087561113788677e-09,
+                  "baseline_probability": 4.9444501778800025e-09,
+                  "delta": -3.235694066501135e-09
+                },
+                {
+                  "position": 44,
+                  "probability": 4.5536788230518356e-11,
+                  "baseline_probability": 1.5884404651584302e-14,
+                  "delta": 4.552090382586677e-11
+                },
+                {
+                  "position": 45,
+                  "probability": 3.3982670872109217e-09,
+                  "baseline_probability": 7.91311176605122e-12,
+                  "delta": 3.3903539754448706e-09
+                },
+                {
+                  "position": 46,
+                  "probability": 1.8609815221049105e-13,
+                  "baseline_probability": 5.675682855193781e-14,
+                  "delta": 1.2934132365855325e-13
+                },
+                {
+                  "position": 47,
+                  "probability": 2.4164399482016183e-15,
+                  "baseline_probability": 4.612792085617848e-16,
+                  "delta": 1.9551607396398336e-15
+                },
+                {
+                  "position": 48,
+                  "probability": 1.3176474902872626e-10,
+                  "baseline_probability": 6.224137645520483e-11,
+                  "delta": 6.952337257352143e-11
+                },
+                {
+                  "position": 49,
+                  "probability": 3.336559817780442e-14,
+                  "baseline_probability": 2.4550598590393348e-15,
+                  "delta": 3.091053831876508e-14
+                }
+              ],
+              "unedited_max_absolute_delta": 3.3903539754448706e-09
+            },
+            "2060": {
+              "p42": 9.069718210282071e-14,
+              "p43": 6.3485105928579446e-09,
+              "baseline_p42": 1.0709230136123903e-12,
+              "baseline_p43": 3.939705334036795e-13,
+              "local_mass": 1.0000022471217391,
+              "baseline_local_mass": 1.000000737815489,
+              "local_centroid": 45.00000143953176,
+              "baseline_local_centroid": 44.99999985013139,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 9.961028077750804e-14,
+                  "baseline_probability": 1.2565610309812299e-14,
+                  "delta": 8.704467046769574e-14
+                },
+                {
+                  "position": 37,
+                  "probability": 2.5945934749929007e-11,
+                  "baseline_probability": 6.224142025838846e-11,
+                  "delta": -3.629548550845946e-11
+                },
+                {
+                  "position": 38,
+                  "probability": 4.363448296627393e-09,
+                  "baseline_probability": 3.1608812742887836e-10,
+                  "delta": 4.047360169198515e-09
+                },
+                {
+                  "position": 39,
+                  "probability": 1.114243919666717e-08,
+                  "baseline_probability": 1.2501515438157572e-09,
+                  "delta": 9.892287652851412e-09
+                },
+                {
+                  "position": 40,
+                  "probability": 2.7894675260809815e-10,
+                  "baseline_probability": 7.991957117866053e-11,
+                  "delta": 1.9902718142943762e-10
+                },
+                {
+                  "position": 41,
+                  "probability": 4.8473679724921236e-11,
+                  "baseline_probability": 7.991959369161923e-11,
+                  "delta": -3.144591396669799e-11
+                },
+                {
+                  "position": 44,
+                  "probability": 4.4508499005920766e-07,
+                  "baseline_probability": 4.4508475753519905e-07,
+                  "delta": 2.325240086158537e-13
+                },
+                {
+                  "position": 45,
+                  "probability": 0.9999997845125257,
+                  "baseline_probability": 0.9999999849575647,
+                  "delta": -2.0044503901139876e-07
+                },
+                {
+                  "position": 46,
+                  "probability": 1.994729391211649e-06,
+                  "baseline_probability": 3.059021923650354e-07,
+                  "delta": 1.6888271988466137e-06
+                },
+                {
+                  "position": 47,
+                  "probability": 4.507713688434373e-12,
+                  "baseline_probability": 2.7346212952003688e-12,
+                  "delta": 1.7730923932340041e-12
+                },
+                {
+                  "position": 48,
+                  "probability": 5.547503142272797e-10,
+                  "baseline_probability": 7.052871944696536e-11,
+                  "delta": 4.842215947803144e-10
+                },
+                {
+                  "position": 49,
+                  "probability": 2.761944615643715e-11,
+                  "baseline_probability": 7.91310989524727e-12,
+                  "delta": 1.9706336261189882e-11
+                }
+              ],
+              "unedited_max_absolute_delta": 1.6888271988466137e-06
+            },
+            "642": {
+              "p42": 5.6196887977824535e-15,
+              "p43": 3.398112848901085e-09,
+              "baseline_p42": 8.258071553330446e-14,
+              "baseline_p43": 1.57370977520128e-11,
+              "local_mass": 0.9999978854061474,
+              "baseline_local_mass": 0.9999995904910466,
+              "local_centroid": 45.99999977257377,
+              "baseline_local_centroid": 45.999999971857264,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 2.998927791517821e-09,
+                  "baseline_probability": 4.698230131587697e-11,
+                  "delta": 2.951945490201944e-09
+                },
+                {
+                  "position": 37,
+                  "probability": 9.237392615129651e-09,
+                  "baseline_probability": 1.4166081955530309e-09,
+                  "delta": 7.82078441957662e-09
+                },
+                {
+                  "position": 38,
+                  "probability": 1.1744061769058395e-09,
+                  "baseline_probability": 1.8982567518391066e-11,
+                  "delta": 1.1554236093874484e-09
+                },
+                {
+                  "position": 39,
+                  "probability": 1.1861064783681368e-08,
+                  "baseline_probability": 8.07158502076198e-10,
+                  "delta": 1.105390628160517e-08
+                },
+                {
+                  "position": 40,
+                  "probability": 6.495476462171888e-13,
+                  "baseline_probability": 1.3750921797553337e-12,
+                  "delta": -7.255445335381449e-13
+                },
+                {
+                  "position": 41,
+                  "probability": 7.913110687223821e-12,
+                  "baseline_probability": 3.737889137630153e-12,
+                  "delta": 4.175221549593668e-12
+                },
+                {
+                  "position": 44,
+                  "probability": 5.602793164837628e-09,
+                  "baseline_probability": 4.944445030682943e-09,
+                  "delta": 6.583481341546855e-10
+                },
+                {
+                  "position": 45,
+                  "probability": 7.194131480079827e-09,
+                  "baseline_probability": 6.691585990635031e-10,
+                  "delta": 6.524972881016324e-09
+                },
+                {
+                  "position": 46,
+                  "probability": 0.9999978396765413,
+                  "baseline_probability": 0.999999581118606,
+                  "delta": -1.741442064662202e-06
+                },
+                {
+                  "position": 47,
+                  "probability": 2.9982680440216626e-09,
+                  "baseline_probability": 1.4165689015249429e-09,
+                  "delta": 1.5816991424967197e-09
+                },
+                {
+                  "position": 48,
+                  "probability": 5.7893390319800835e-12,
+                  "baseline_probability": 3.068243008715042e-13,
+                  "delta": 5.4825147311085795e-12
+                },
+                {
+                  "position": 49,
+                  "probability": 1.2501515907144317e-09,
+                  "baseline_probability": 3.129695675260496e-11,
+                  "delta": 1.2188546339618268e-09
+                }
+              ],
+              "unedited_max_absolute_delta": 1.741442064662202e-06
+            },
+            "107": {
+              "p42": 9.237448677273781e-09,
+              "p43": 0.9999543971804996,
+              "baseline_p42": 5.964144511155246e-09,
+              "baseline_p43": 0.9999997232749671,
+              "local_mass": 1.999956383596861,
+              "baseline_local_mass": 1.999999683302821,
+              "local_centroid": 41.499962783410915,
+              "baseline_local_centroid": 41.499999866447254,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 3.0288097754379025e-08,
+                  "baseline_probability": 4.018609189668473e-11,
+                  "delta": 3.024791166248234e-08
+                },
+                {
+                  "position": 37,
+                  "probability": 3.927839288547023e-07,
+                  "baseline_probability": 7.194130028521835e-09,
+                  "delta": 3.855897988261805e-07
+                },
+                {
+                  "position": 38,
+                  "probability": 3.0590134208851616e-07,
+                  "baseline_probability": 1.0261879047246583e-10,
+                  "delta": 3.057987232980437e-07
+                },
+                {
+                  "position": 39,
+                  "probability": 1.3709526867524325e-06,
+                  "baseline_probability": 2.1024316281594442e-07,
+                  "delta": 1.160709523936488e-06
+                },
+                {
+                  "position": 40,
+                  "probability": 0.9999997968114622,
+                  "baseline_probability": 0.9999996527650392,
+                  "delta": 1.4404642301180104e-07
+                },
+                {
+                  "position": 41,
+                  "probability": 4.691163311702018e-08,
+                  "baseline_probability": 1.2626095850151738e-08,
+                  "delta": 3.428553726686844e-08
+                },
+                {
+                  "position": 44,
+                  "probability": 2.5109976890217615e-08,
+                  "baseline_probability": 6.825595823499348e-08,
+                  "delta": -4.3145981344775866e-08
+                },
+                {
+                  "position": 45,
+                  "probability": 1.0364129050772537e-09,
+                  "baseline_probability": 2.6204627253243197e-10,
+                  "delta": 7.743666325448217e-10
+                },
+                {
+                  "position": 46,
+                  "probability": 8.423445557062295e-12,
+                  "baseline_probability": 7.433677558521665e-12,
+                  "delta": 9.897679985406302e-13
+                },
+                {
+                  "position": 47,
+                  "probability": 1.1030011725168828e-09,
+                  "baseline_probability": 8.591924703703241e-10,
+                  "delta": 2.438087021465587e-10
+                },
+                {
+                  "position": 48,
+                  "probability": 6.691566098967391e-10,
+                  "baseline_probability": 1.0261868127935036e-10,
+                  "delta": 5.665379286173888e-10
+                },
+                {
+                  "position": 49,
+                  "probability": 5.602790720370615e-09,
+                  "baseline_probability": 1.605227651533888e-09,
+                  "delta": 3.997563068836727e-09
+                }
+              ],
+              "unedited_max_absolute_delta": 1.160709523936488e-06
+            }
+          }
+        },
+        {
+          "step": 6,
+          "comparable": true,
+          "accepted_changed_positions": [],
+          "sampled_changed_positions": [],
+          "canvas_changed_positions": [],
+          "canvas_changes_with_acceptance_switch": [],
+          "canvas_changes_with_both_accepted": [],
+          "canvas_changes_with_both_rejected": [],
+          "changed_samples_hidden_at_both_rejected": [],
+          "tokens": {
+            "12234": {
+              "p42": 0.9999999966816315,
+              "p43": 1.5893908504119567e-10,
+              "baseline_p42": 0.99999999781094,
+              "baseline_p43": 4.816172418985661e-15,
+              "local_mass": 0.9999999968469437,
+              "baseline_local_mass": 0.9999999987853565,
+              "local_centroid": 42.00000000015242,
+              "baseline_local_centroid": 41.999999999027395,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 3.8739967947421574e-21,
+                  "baseline_probability": 4.7194923771590137e-20,
+                  "delta": -4.332092697684798e-20
+                },
+                {
+                  "position": 37,
+                  "probability": 6.366041124496076e-17,
+                  "baseline_probability": 1.6423137376188915e-13,
+                  "delta": -1.641677133506442e-13
+                },
+                {
+                  "position": 38,
+                  "probability": 1.829946905187335e-21,
+                  "baseline_probability": 1.547462924366305e-19,
+                  "delta": -1.5291634553144315e-19
+                },
+                {
+                  "position": 39,
+                  "probability": 3.675546585710207e-20,
+                  "baseline_probability": 1.0498927460932342e-14,
+                  "delta": -1.0498890705466485e-14
+                },
+                {
+                  "position": 40,
+                  "probability": 1.9810080010912987e-13,
+                  "baseline_probability": 8.891449101043852e-16,
+                  "delta": 1.9721165519902548e-13
+                },
+                {
+                  "position": 41,
+                  "probability": 6.162737729262321e-12,
+                  "baseline_probability": 9.736200232598045e-10,
+                  "delta": -9.674572855305422e-10
+                },
+                {
+                  "position": 44,
+                  "probability": 3.8844697400800414e-16,
+                  "baseline_probability": 6.441079895485446e-17,
+                  "delta": 3.240361750531497e-16
+                },
+                {
+                  "position": 45,
+                  "probability": 1.1896882460388126e-14,
+                  "baseline_probability": 6.101936236420586e-13,
+                  "delta": -5.982967411816706e-13
+                },
+                {
+                  "position": 46,
+                  "probability": 2.3731112546077434e-20,
+                  "baseline_probability": 1.0894264806037506e-15,
+                  "delta": -1.0894027494912046e-15
+                },
+                {
+                  "position": 47,
+                  "probability": 1.041103864768316e-18,
+                  "baseline_probability": 1.1580983593878706e-16,
+                  "delta": -1.1476873207401873e-16
+                },
+                {
+                  "position": 48,
+                  "probability": 8.02813187121981e-20,
+                  "baseline_probability": 4.515547205898211e-15,
+                  "delta": -4.515466924579498e-15
+                },
+                {
+                  "position": 49,
+                  "probability": 4.535984873857277e-24,
+                  "baseline_probability": 4.077021739025518e-19,
+                  "delta": -4.0769763791767793e-19
+                }
+              ],
+              "unedited_max_absolute_delta": 9.674572855305422e-10
+            },
+            "2060": {
+              "p42": 1.5321957795026305e-20,
+              "p43": 4.8766428317036976e-23,
+              "baseline_p42": 2.2739801625642277e-18,
+              "baseline_p43": 2.275338404692058e-14,
+              "local_mass": 0.9999999930123279,
+              "baseline_local_mass": 1.0000001979581876,
+              "local_centroid": 44.99999999975199,
+              "baseline_local_centroid": 44.99999973033707,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 7.16617350327814e-22,
+                  "baseline_probability": 4.925232258458008e-22,
+                  "delta": 2.240941244820132e-22
+                },
+                {
+                  "position": 37,
+                  "probability": 2.3895526361228874e-13,
+                  "baseline_probability": 1.6586781171941727e-12,
+                  "delta": -1.4197228535818839e-12
+                },
+                {
+                  "position": 38,
+                  "probability": 3.4872615319896885e-19,
+                  "baseline_probability": 1.3085852357275626e-17,
+                  "delta": -1.2737126204076656e-17
+                },
+                {
+                  "position": 39,
+                  "probability": 1.4859420978589898e-16,
+                  "baseline_probability": 2.079199987560543e-16,
+                  "delta": -5.932578897015531e-17
+                },
+                {
+                  "position": 40,
+                  "probability": 2.1639964847575948e-23,
+                  "baseline_probability": 7.605259441569641e-16,
+                  "delta": -7.605259225169993e-16
+                },
+                {
+                  "position": 41,
+                  "probability": 1.2828918229067346e-19,
+                  "baseline_probability": 2.1757125077469974e-13,
+                  "delta": -2.1757112248551745e-13
+                },
+                {
+                  "position": 44,
+                  "probability": 2.4616969458076545e-10,
+                  "baseline_probability": 2.699577506663176e-07,
+                  "delta": -2.697115809717368e-07
+                },
+                {
+                  "position": 45,
+                  "probability": 0.9999999927658916,
+                  "baseline_probability": 0.9999999276975883,
+                  "delta": 6.506830330099689e-08
+                },
+                {
+                  "position": 46,
+                  "probability": 1.7683137253005008e-15,
+                  "baseline_probability": 2.9693733230604933e-10,
+                  "delta": -2.9693556399232403e-10
+                },
+                {
+                  "position": 47,
+                  "probability": 5.166226937171681e-16,
+                  "baseline_probability": 1.1530829791104443e-14,
+                  "delta": -1.1014207097387275e-14
+                },
+                {
+                  "position": 48,
+                  "probability": 2.518570048118833e-14,
+                  "baseline_probability": 3.9789624639537405e-12,
+                  "delta": -3.953776763472552e-12
+                },
+                {
+                  "position": 49,
+                  "probability": 6.731998447706609e-22,
+                  "baseline_probability": 2.055596947086682e-14,
+                  "delta": -2.0555968797666975e-14
+                }
+              ],
+              "unedited_max_absolute_delta": 2.697115809717368e-07
+            },
+            "642": {
+              "p42": 7.628353602705005e-22,
+              "p43": 8.878264590071279e-13,
+              "baseline_p42": 1.9869817219256596e-19,
+              "baseline_p43": 6.377535022764802e-18,
+              "local_mass": 1.0000000006713077,
+              "baseline_local_mass": 1.0000000861130762,
+              "local_centroid": 45.999999995982684,
+              "baseline_local_centroid": 46.00000008709939,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 7.785778284731851e-16,
+                  "baseline_probability": 8.980232578882398e-15,
+                  "delta": -8.201654750409213e-15
+                },
+                {
+                  "position": 37,
+                  "probability": 6.778639057846216e-15,
+                  "baseline_probability": 2.289734511961305e-11,
+                  "delta": -2.2890566480555202e-11
+                },
+                {
+                  "position": 38,
+                  "probability": 4.4777324417121915e-19,
+                  "baseline_probability": 8.533047625713978e-17,
+                  "delta": -8.488270301296857e-17
+                },
+                {
+                  "position": 39,
+                  "probability": 7.213669901747702e-17,
+                  "baseline_probability": 1.5581789916657623e-12,
+                  "delta": -1.558106854966745e-12
+                },
+                {
+                  "position": 40,
+                  "probability": 6.691583399274988e-10,
+                  "baseline_probability": 5.6425776786579276e-14,
+                  "delta": 6.691019141507122e-10
+                },
+                {
+                  "position": 41,
+                  "probability": 9.479359648317268e-19,
+                  "baseline_probability": 8.980238012105383e-15,
+                  "delta": -8.979290076140552e-15
+                },
+                {
+                  "position": 44,
+                  "probability": 2.3560499940845097e-16,
+                  "baseline_probability": 1.589390422639377e-10,
+                  "delta": -1.589388066589383e-10
+                },
+                {
+                  "position": 45,
+                  "probability": 4.752193028393273e-13,
+                  "baseline_probability": 1.2256066557956249e-11,
+                  "delta": -1.1780847255116921e-11
+                },
+                {
+                  "position": 46,
+                  "probability": 0.9999999999999445,
+                  "baseline_probability": 0.9999999982734922,
+                  "delta": 1.7264523144433497e-09
+                },
+                {
+                  "position": 47,
+                  "probability": 8.340357604747292e-13,
+                  "baseline_probability": 8.764229856489924e-08,
+                  "delta": -8.764146452913877e-08
+                },
+                {
+                  "position": 48,
+                  "probability": 5.347888751898112e-20,
+                  "baseline_probability": 2.306315839852651e-15,
+                  "delta": -2.306262360965132e-15
+                },
+                {
+                  "position": 49,
+                  "probability": 3.7121705771423833e-19,
+                  "baseline_probability": 1.5581841003067369e-12,
+                  "delta": -1.5581837290896792e-12
+                }
+              ],
+              "unedited_max_absolute_delta": 8.764146452913877e-08
+            },
+            "107": {
+              "p42": 1.4805909499658887e-14,
+              "p43": 0.9999998999367183,
+              "baseline_p42": 1.8795288124246816e-12,
+              "baseline_p43": 0.9999999887393821,
+              "local_mass": 1.9999994977466882,
+              "baseline_local_mass": 1.9999785788484916,
+              "local_centroid": 41.500000226699036,
+              "baseline_local_centroid": 41.50001611308612,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 1.2828915474441192e-19,
+                  "baseline_probability": 5.298286506472789e-17,
+                  "delta": -5.285457590998348e-17
+                },
+                {
+                  "position": 37,
+                  "probability": 4.8546706389177155e-14,
+                  "baseline_probability": 5.384939433003901e-13,
+                  "delta": -4.89947236911213e-13
+                },
+                {
+                  "position": 38,
+                  "probability": 3.7865169307125077e-17,
+                  "baseline_probability": 4.732252926438347e-15,
+                  "delta": -4.694387757131222e-15
+                },
+                {
+                  "position": 39,
+                  "probability": 4.1937956270521226e-13,
+                  "baseline_probability": 3.8507292556096376e-09,
+                  "delta": -3.850309876046932e-09
+                },
+                {
+                  "position": 40,
+                  "probability": 0.9999995977010896,
+                  "baseline_probability": 0.9999785520594637,
+                  "delta": 2.1045641625860867e-05
+                },
+                {
+                  "position": 41,
+                  "probability": 7.507751516813766e-11,
+                  "baseline_probability": 1.8189616725301963e-09,
+                  "delta": -1.7438841573620587e-09
+                },
+                {
+                  "position": 44,
+                  "probability": 3.3315445340358335e-11,
+                  "baseline_probability": 3.224185546868532e-08,
+                  "delta": -3.220854002334496e-08
+                },
+                {
+                  "position": 45,
+                  "probability": 6.341222502915165e-17,
+                  "baseline_probability": 3.298675563855781e-12,
+                  "delta": -3.2986121516307517e-12
+                },
+                {
+                  "position": 46,
+                  "probability": 1.2956748432441675e-18,
+                  "baseline_probability": 8.003999067283087e-14,
+                  "delta": -8.003869499798763e-14
+                },
+                {
+                  "position": 47,
+                  "probability": 4.241963618914798e-15,
+                  "baseline_probability": 1.3176486662511155e-10,
+                  "delta": -1.3176062466149263e-10
+                },
+                {
+                  "position": 48,
+                  "probability": 3.592547228256654e-16,
+                  "baseline_probability": 2.7077179380551086e-13,
+                  "delta": -2.704125390826852e-13
+                },
+                {
+                  "position": 49,
+                  "probability": 6.866825100545039e-20,
+                  "baseline_probability": 2.6244102338237725e-13,
+                  "delta": -2.6244095471412623e-13
+                }
+              ],
+              "unedited_max_absolute_delta": 2.1045641625860867e-05
+            }
+          }
+        }
+      ]
+    },
+    "reverse": {
+      "completed_step": 6,
+      "focus_stopped": true,
+      "stop_reasons": [
+        "adaptive"
+      ],
+      "observed_followups": 4,
+      "decoded_equal_baseline": true,
+      "final_ids_equal_baseline": true,
+      "final_changed_positions": [],
+      "final_changed_tokens": [],
+      "boundary_wall_seconds": 7.916617,
+      "timing_scope": "Advance-to-saved boundary includes synchronization, tracing, export and state hashing; uncontrolled order/compilation effects. Not an inference latency benchmark.",
+      "edit": {
+        "kind": "sc_posmove",
+        "after_step_number": 2,
+        "first_affected_step_number": 3,
+        "batch": 2,
+        "source_position": 43,
+        "target_position": 42,
+        "token_id": 12234,
+        "fraction": 1.0,
+        "requested_delta": 0.11934940301169143,
+        "anchor_before": [
+          0.11934940301169143,
+          0.30309931296844433
+        ],
+        "requested_anchor_after": [
+          0.0,
+          0.4224487159801358
+        ],
+        "exact_noop": false,
+        "actual_anchor_after": [
+          0.0,
+          0.417612386793295
+        ],
+        "actual_source_loss": 0.11934940301169143,
+        "actual_destination_gain": 0.11451307382485065,
+        "actual_anchor_mass_error": -0.004836329186840793,
+        "requested_vs_stored_probability_l1": [
+          0.0023168421094543054,
+          0.00967265837368184
+        ],
+        "entropy_before": [
+          1.0698458127562394,
+          0.8835661002344163
+        ],
+        "entropy_after": [
+          0.7924937129904916,
+          0.9052278873375441
+        ],
+        "embedding_effects": [
+          {
+            "sc_embedding_delta_l2": 13.872145652770996,
+            "sc_embedding_relative_delta": 0.19138446950579174,
+            "sc_embedding_cosine": 0.9858421087265015
+          },
+          {
+            "sc_embedding_delta_l2": 14.931777000427246,
+            "sc_embedding_relative_delta": 0.1796406389359121,
+            "sc_embedding_cosine": 0.9838945269584656
+          }
+        ],
+        "canvas_rng_done_step_cache_unchanged": true,
+        "probability_note": "Full-vocabulary softmax of stored logits, evaluated in float64 on host; BF16 rounding reported"
+      },
+      "paired_steps": [
+        {
+          "step": 3,
+          "comparable": true,
+          "accepted_changed_positions": [],
+          "sampled_changed_positions": [
+            31,
+            36,
+            53,
+            60,
+            93,
+            95,
+            100,
+            110,
+            112,
+            123,
+            147,
+            154,
+            161,
+            185,
+            200,
+            216,
+            228
+          ],
+          "canvas_changed_positions": [],
+          "canvas_changes_with_acceptance_switch": [],
+          "canvas_changes_with_both_accepted": [],
+          "canvas_changes_with_both_rejected": [],
+          "changed_samples_hidden_at_both_rejected": [
+            31,
+            36,
+            53,
+            60,
+            93,
+            95,
+            100,
+            110,
+            112,
+            123,
+            147,
+            154,
+            161,
+            185,
+            200,
+            216,
+            228
+          ],
+          "tokens": {
+            "12234": {
+              "p42": 0.8674708750771484,
+              "p43": 0.0006348952461643602,
+              "baseline_p42": 0.9261989133159515,
+              "baseline_p43": 0.0017629067858616972,
+              "local_mass": 0.9491335668450678,
+              "baseline_local_mass": 0.9804163456509107,
+              "local_centroid": 41.74881560809905,
+              "baseline_local_centroid": 41.848591640969715,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 2.0457343710646832e-05,
+                  "baseline_probability": 1.8965605656035616e-06,
+                  "delta": 1.856078314504327e-05
+                },
+                {
+                  "position": 37,
+                  "probability": 0.00023781429194549784,
+                  "baseline_probability": 0.00021207611511622323,
+                  "delta": 2.5738176829274615e-05
+                },
+                {
+                  "position": 38,
+                  "probability": 0.0023559975313079233,
+                  "baseline_probability": 0.0011825075642105018,
+                  "delta": 0.0011734899670974215
+                },
+                {
+                  "position": 39,
+                  "probability": 0.0748053296689551,
+                  "baseline_probability": 0.046739238953324845,
+                  "delta": 0.02806609071563026
+                },
+                {
+                  "position": 40,
+                  "probability": 0.0007075721192551283,
+                  "baseline_probability": 0.0005510122831518357,
+                  "delta": 0.00015655983610329263
+                },
+                {
+                  "position": 41,
+                  "probability": 0.0027940562854609696,
+                  "baseline_probability": 0.003585437009264478,
+                  "delta": -0.0007913807238035084
+                },
+                {
+                  "position": 44,
+                  "probability": 4.385703402323427e-05,
+                  "baseline_probability": 0.00010683149064088157,
+                  "delta": -6.29744566176473e-05
+                },
+                {
+                  "position": 45,
+                  "probability": 2.3475439971447863e-05,
+                  "baseline_probability": 1.8642927676813702e-05,
+                  "delta": 4.832512294634161e-06
+                },
+                {
+                  "position": 46,
+                  "probability": 3.691356617250051e-05,
+                  "baseline_probability": 5.4601251607461856e-05,
+                  "delta": -1.7687685434961348e-05
+                },
+                {
+                  "position": 47,
+                  "probability": 1.4105551037778917e-06,
+                  "baseline_probability": 9.941402365999615e-07,
+                  "delta": 4.1641486717793026e-07
+                },
+                {
+                  "position": 48,
+                  "probability": 6.741179684656947e-07,
+                  "baseline_probability": 1.1464610174385042e-06,
+                  "delta": -4.723430489728095e-07
+                },
+                {
+                  "position": 49,
+                  "probability": 2.385678802339172e-07,
+                  "baseline_probability": 1.4079228491353677e-07,
+                  "delta": 9.777559532038042e-08
+                }
+              ],
+              "unedited_max_absolute_delta": 0.02806609071563026
+            },
+            "2060": {
+              "p42": 0.11739941657807815,
+              "p43": 0.006023718379367268,
+              "baseline_p42": 0.05920991558026552,
+              "baseline_p43": 0.004792077481274993,
+              "local_mass": 1.095306473678392,
+              "baseline_local_mass": 1.0553275843688603,
+              "local_centroid": 44.66795697120603,
+              "baseline_local_centroid": 44.82364301885608,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 5.7460468249877826e-08,
+                  "baseline_probability": 2.3874174171208707e-08,
+                  "delta": 3.358629407866912e-08
+                },
+                {
+                  "position": 37,
+                  "probability": 7.181369357185388e-06,
+                  "baseline_probability": 1.3557572452407657e-05,
+                  "delta": -6.376203095222269e-06
+                },
+                {
+                  "position": 38,
+                  "probability": 2.6172768419407134e-05,
+                  "baseline_probability": 7.031447002468025e-06,
+                  "delta": 1.914132141693911e-05
+                },
+                {
+                  "position": 39,
+                  "probability": 0.00011246526446791511,
+                  "baseline_probability": 0.0001487607521841189,
+                  "delta": -3.6295487716203785e-05
+                },
+                {
+                  "position": 40,
+                  "probability": 2.136682658408958e-05,
+                  "baseline_probability": 1.6639129184743108e-05,
+                  "delta": 4.727697399346474e-06
+                },
+                {
+                  "position": 41,
+                  "probability": 0.0006234382264386331,
+                  "baseline_probability": 0.0006230555280930585,
+                  "delta": 3.826983455745619e-07
+                },
+                {
+                  "position": 44,
+                  "probability": 0.0006054276797546061,
+                  "baseline_probability": 0.00042252674190865815,
+                  "delta": 0.00018290093784594793
+                },
+                {
+                  "position": 45,
+                  "probability": 0.9660344422347809,
+                  "baseline_probability": 0.98506889427126,
+                  "delta": -0.019034452036479133
+                },
+                {
+                  "position": 46,
+                  "probability": 0.004266628135395467,
+                  "baseline_probability": 0.0049150480351217215,
+                  "delta": -0.0006484198997262543
+                },
+                {
+                  "position": 47,
+                  "probability": 0.00016303800245634056,
+                  "baseline_probability": 0.00010140506096628726,
+                  "delta": 6.16329414900533e-05
+                },
+                {
+                  "position": 48,
+                  "probability": 6.395853207345179e-06,
+                  "baseline_probability": 4.53434128380687e-06,
+                  "delta": 1.861511923538309e-06
+                },
+                {
+                  "position": 49,
+                  "probability": 1.6724899616474008e-05,
+                  "baseline_probability": 4.114553688521681e-06,
+                  "delta": 1.2610345927952327e-05
+                }
+              ],
+              "unedited_max_absolute_delta": 0.019034452036479133
+            },
+            "642": {
+              "p42": 0.00032975079972518816,
+              "p43": 0.09422680918246072,
+              "baseline_p42": 0.00011430202643761707,
+              "baseline_p43": 0.07496070400009235,
+              "local_mass": 1.0283607317657641,
+              "baseline_local_mass": 1.0217004432217236,
+              "local_centroid": 45.70133117471811,
+              "baseline_local_centroid": 45.76144350814658,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 2.6267749282387645e-05,
+                  "baseline_probability": 4.891294166045978e-05,
+                  "delta": -2.2645192378072136e-05
+                },
+                {
+                  "position": 37,
+                  "probability": 4.270198311493261e-08,
+                  "baseline_probability": 8.061627262813435e-08,
+                  "delta": -3.791428951320174e-08
+                },
+                {
+                  "position": 38,
+                  "probability": 3.733344907804921e-07,
+                  "baseline_probability": 1.2878544416247674e-07,
+                  "delta": 2.4454904661801534e-07
+                },
+                {
+                  "position": 39,
+                  "probability": 1.657647937792481e-09,
+                  "baseline_probability": 1.799807468758212e-10,
+                  "delta": 1.4776671909166599e-09
+                },
+                {
+                  "position": 40,
+                  "probability": 6.121698310021495e-06,
+                  "baseline_probability": 2.251861261027797e-06,
+                  "delta": 3.869837048993698e-06
+                },
+                {
+                  "position": 41,
+                  "probability": 3.103916160284006e-05,
+                  "baseline_probability": 1.0070754656458982e-05,
+                  "delta": 2.096840694638108e-05
+                },
+                {
+                  "position": 44,
+                  "probability": 0.010731462398522847,
+                  "baseline_probability": 0.00848667647564054,
+                  "delta": 0.002244785922882308
+                },
+                {
+                  "position": 45,
+                  "probability": 0.001452374042221998,
+                  "baseline_probability": 0.0011533970933775143,
+                  "delta": 0.00029897694884448373
+                },
+                {
+                  "position": 46,
+                  "probability": 0.921335134754171,
+                  "baseline_probability": 0.9366423633480678,
+                  "delta": -0.015307228593896882
+                },
+                {
+                  "position": 47,
+                  "probability": 0.0002093449390399397,
+                  "baseline_probability": 0.00027564753453844027,
+                  "delta": -6.630259549850057e-05
+                },
+                {
+                  "position": 48,
+                  "probability": 1.1949026898952543e-05,
+                  "baseline_probability": 5.8222094563445445e-06,
+                  "delta": 6.1268174426079984e-06
+                },
+                {
+                  "position": 49,
+                  "probability": 6.031940641033879e-08,
+                  "baseline_probability": 8.539483745105649e-08,
+                  "delta": -2.50754310407177e-08
+                }
+              ],
+              "unedited_max_absolute_delta": 0.015307228593896882
+            },
+            "107": {
+              "p42": 0.008504385212878853,
+              "p43": 0.8939990742261492,
+              "baseline_p42": 0.01028914052175069,
+              "baseline_p43": 0.9132083237712056,
+              "local_mass": 1.9994524372911668,
+              "baseline_local_mass": 2.0021750903169506,
+              "local_centroid": 41.219690390819395,
+              "baseline_local_centroid": 41.27809994537773,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 0.007283318852808535,
+                  "baseline_probability": 0.004989255688999207,
+                  "delta": 0.002294063163809328
+                },
+                {
+                  "position": 37,
+                  "probability": 0.07471902941173081,
+                  "baseline_probability": 0.058802828931066364,
+                  "delta": 0.015916200480664444
+                },
+                {
+                  "position": 38,
+                  "probability": 0.0020791605238761955,
+                  "baseline_probability": 0.0015183697678717958,
+                  "delta": 0.0005607907560043997
+                },
+                {
+                  "position": 39,
+                  "probability": 0.012999217127684908,
+                  "baseline_probability": 0.01339101616172222,
+                  "delta": -0.00039179903403731113
+                },
+                {
+                  "position": 40,
+                  "probability": 0.9963357315776172,
+                  "baseline_probability": 0.9962535788247928,
+                  "delta": 8.215275282441592e-05
+                },
+                {
+                  "position": 41,
+                  "probability": 0.0016946808020948717,
+                  "baseline_probability": 0.0014946325131120612,
+                  "delta": 0.00020004828898281053
+                },
+                {
+                  "position": 44,
+                  "probability": 0.001131087815219113,
+                  "baseline_probability": 0.001474763237960182,
+                  "delta": -0.00034367542274106903
+                },
+                {
+                  "position": 45,
+                  "probability": 0.00041611212993182675,
+                  "baseline_probability": 0.00042431107816048587,
+                  "delta": -8.198948228659117e-06
+                },
+                {
+                  "position": 46,
+                  "probability": 0.000212422906677186,
+                  "baseline_probability": 0.0002772880356171938,
+                  "delta": -6.486512894000781e-05
+                },
+                {
+                  "position": 47,
+                  "probability": 5.293068977062765e-05,
+                  "baseline_probability": 3.2921403245329034e-05,
+                  "delta": 2.0009286525298616e-05
+                },
+                {
+                  "position": 48,
+                  "probability": 1.73857315510179e-05,
+                  "baseline_probability": 7.475864923226113e-06,
+                  "delta": 9.909866627791788e-06
+                },
+                {
+                  "position": 49,
+                  "probability": 7.900283176773347e-06,
+                  "baseline_probability": 1.1184516523727623e-05,
+                  "delta": -3.284233346954277e-06
+                }
+              ],
+              "unedited_max_absolute_delta": 0.015916200480664444
+            }
+          }
+        },
+        {
+          "step": 4,
+          "comparable": true,
+          "accepted_changed_positions": [
+            0,
+            39,
+            67,
+            68,
+            74,
+            77,
+            83,
+            84,
+            85,
+            90,
+            105,
+            108,
+            112,
+            116,
+            118,
+            124,
+            125,
+            128,
+            129,
+            131,
+            133,
+            134,
+            135,
+            139,
+            143,
+            144,
+            145,
+            150,
+            160,
+            165,
+            179,
+            180,
+            181,
+            194,
+            197
+          ],
+          "sampled_changed_positions": [],
+          "canvas_changed_positions": [
+            0,
+            39,
+            67,
+            68,
+            74,
+            77,
+            83,
+            84,
+            85,
+            90,
+            105,
+            108,
+            112,
+            116,
+            118,
+            124,
+            125,
+            128,
+            129,
+            131,
+            133,
+            134,
+            135,
+            139,
+            143,
+            144,
+            145,
+            150,
+            160,
+            165,
+            179,
+            180,
+            181,
+            194,
+            197
+          ],
+          "canvas_changes_with_acceptance_switch": [
+            0,
+            39,
+            67,
+            68,
+            74,
+            77,
+            83,
+            84,
+            85,
+            90,
+            105,
+            108,
+            112,
+            116,
+            118,
+            124,
+            125,
+            128,
+            129,
+            131,
+            133,
+            134,
+            135,
+            139,
+            143,
+            144,
+            145,
+            150,
+            160,
+            165,
+            179,
+            180,
+            181,
+            194,
+            197
+          ],
+          "canvas_changes_with_both_accepted": [],
+          "canvas_changes_with_both_rejected": [],
+          "changed_samples_hidden_at_both_rejected": [],
+          "tokens": {
+            "12234": {
+              "p42": 0.999953581648363,
+              "p43": 5.421910800446612e-06,
+              "baseline_p42": 0.9999719474246523,
+              "baseline_p43": 3.058807330803612e-07,
+              "local_mass": 0.9999672396419875,
+              "baseline_local_mass": 0.9999756821351439,
+              "local_centroid": 41.99998474877698,
+              "baseline_local_centroid": 41.99999287261097,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 7.657382718483045e-09,
+                  "baseline_probability": 4.058565279886925e-10,
+                  "delta": 7.251526190494352e-09
+                },
+                {
+                  "position": 37,
+                  "probability": 2.1019732615413713e-07,
+                  "baseline_probability": 1.9555150328770856e-08,
+                  "delta": 1.906421758253663e-07
+                },
+                {
+                  "position": 38,
+                  "probability": 3.465698973543228e-07,
+                  "baseline_probability": 1.2751524223372984e-07,
+                  "delta": 2.1905465512059295e-07
+                },
+                {
+                  "position": 39,
+                  "probability": 3.7251946299198666e-06,
+                  "baseline_probability": 5.714338979229124e-07,
+                  "delta": 3.153760731996954e-06
+                },
+                {
+                  "position": 40,
+                  "probability": 3.7263266760774845e-06,
+                  "baseline_probability": 2.561212332377981e-06,
+                  "delta": 1.1651143436995036e-06
+                },
+                {
+                  "position": 41,
+                  "probability": 6.023525230055471e-08,
+                  "baseline_probability": 1.1253468311106836e-07,
+                  "delta": -5.2299430810513647e-08
+                },
+                {
+                  "position": 44,
+                  "probability": 5.315587596468859e-08,
+                  "baseline_probability": 9.237403631406066e-09,
+                  "delta": 4.3918472333282525e-08
+                },
+                {
+                  "position": 45,
+                  "probability": 4.691109593475344e-08,
+                  "baseline_probability": 6.348792503406538e-09,
+                  "delta": 4.0562303431346906e-08
+                },
+                {
+                  "position": 46,
+                  "probability": 5.3155930106829013e-08,
+                  "baseline_probability": 1.7256601467375124e-08,
+                  "delta": 3.5899328639453886e-08
+                },
+                {
+                  "position": 47,
+                  "probability": 1.213421069328803e-09,
+                  "baseline_probability": 3.86587212853593e-10,
+                  "delta": 8.268338564752101e-10
+                },
+                {
+                  "position": 48,
+                  "probability": 4.94440151124939e-09,
+                  "baseline_probability": 2.6465504823417775e-09,
+                  "delta": 2.2978510289076126e-09
+                },
+                {
+                  "position": 49,
+                  "probability": 5.209351101409186e-10,
+                  "baseline_probability": 2.966607063765509e-10,
+                  "delta": 2.242744037643677e-10
+                }
+              ],
+              "unedited_max_absolute_delta": 3.153760731996954e-06
+            },
+            "2060": {
+              "p42": 4.1397455497003814e-08,
+              "p43": 8.314769510386496e-07,
+              "baseline_p42": 5.905138339958658e-10,
+              "baseline_p43": 4.450538405290472e-07,
+              "local_mass": 1.0000253969873238,
+              "baseline_local_mass": 1.0000669637163448,
+              "local_centroid": 45.000009159046876,
+              "baseline_local_centroid": 45.000061325424646,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 3.5814055557562383e-10,
+                  "baseline_probability": 4.847264982811451e-11,
+                  "delta": 3.096679057475093e-10
+                },
+                {
+                  "position": 37,
+                  "probability": 4.1390307616453503e-08,
+                  "baseline_probability": 6.348627803798902e-09,
+                  "delta": 3.5041679812654604e-08
+                },
+                {
+                  "position": 38,
+                  "probability": 2.1020526847885702e-07,
+                  "baseline_probability": 1.7257311424687106e-08,
+                  "delta": 1.9294795705416992e-07
+                },
+                {
+                  "position": 39,
+                  "probability": 1.2093936279935594e-06,
+                  "baseline_probability": 3.927403915801525e-07,
+                  "delta": 8.166532364134069e-07
+                },
+                {
+                  "position": 40,
+                  "probability": 1.1252531539432544e-07,
+                  "baseline_probability": 2.215882845020799e-08,
+                  "delta": 9.036648694411745e-08
+                },
+                {
+                  "position": 41,
+                  "probability": 1.95555232813278e-08,
+                  "baseline_probability": 2.9989477239427804e-09,
+                  "delta": 1.655657555738502e-08
+                },
+                {
+                  "position": 44,
+                  "probability": 6.962045842654394e-06,
+                  "baseline_probability": 1.2098611184899504e-06,
+                  "delta": 5.752184724164444e-06
+                },
+                {
+                  "position": 45,
+                  "probability": 0.9999883976857726,
+                  "baseline_probability": 0.9999988009329317,
+                  "delta": -1.0403247159063156e-05
+                },
+                {
+                  "position": 46,
+                  "probability": 2.753545350251146e-05,
+                  "baseline_probability": 6.60518133668228e-05,
+                  "delta": -3.851635986431133e-05
+                },
+                {
+                  "position": 47,
+                  "probability": 3.129454184067372e-08,
+                  "baseline_probability": 1.1297734414630077e-08,
+                  "delta": 1.9996807426043644e-08
+                },
+                {
+                  "position": 48,
+                  "probability": 3.398234148719586e-09,
+                  "baseline_probability": 2.3355726032003854e-09,
+                  "delta": 1.0626615455192005e-09
+                },
+                {
+                  "position": 49,
+                  "probability": 8.06840082208564e-10,
+                  "baseline_probability": 2.786869427936049e-10,
+                  "delta": 5.281531394149592e-10
+                }
+              ],
+              "unedited_max_absolute_delta": 3.851635986431133e-05
+            },
+            "642": {
+              "p42": 1.1761244826871233e-12,
+              "p43": 1.5534034524760273e-06,
+              "baseline_p42": 2.4132950707922156e-12,
+              "baseline_p43": 5.315410121288739e-08,
+              "local_mass": 0.9999694910942372,
+              "baseline_local_mass": 0.9999306273960359,
+              "local_centroid": 45.99998849968206,
+              "baseline_local_centroid": 45.99999197200221,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 4.690715599696945e-08,
+                  "baseline_probability": 2.2159015607057636e-08,
+                  "delta": 2.4748140389911814e-08
+                },
+                {
+                  "position": 37,
+                  "probability": 3.6526818268543804e-08,
+                  "baseline_probability": 8.315061506532202e-07,
+                  "delta": -7.949793323846764e-07
+                },
+                {
+                  "position": 38,
+                  "probability": 1.9552135676951268e-08,
+                  "baseline_probability": 2.215882649299398e-08,
+                  "delta": -2.6066908160427135e-09
+                },
+                {
+                  "position": 39,
+                  "probability": 6.68896712999621e-10,
+                  "baseline_probability": 9.236368716571524e-09,
+                  "delta": -8.567472003571903e-09
+                },
+                {
+                  "position": 40,
+                  "probability": 4.5986524505769016e-10,
+                  "baseline_probability": 1.6918474299689268e-10,
+                  "delta": 2.906805020607975e-10
+                },
+                {
+                  "position": 41,
+                  "probability": 3.653452731581237e-08,
+                  "baseline_probability": 2.2159392969973595e-08,
+                  "delta": 1.4375134345838776e-08
+                },
+                {
+                  "position": 44,
+                  "probability": 2.5611935340056613e-06,
+                  "baseline_probability": 1.855382117129944e-07,
+                  "delta": 2.375655322292667e-06
+                },
+                {
+                  "position": 45,
+                  "probability": 1.0676916221973564e-06,
+                  "baseline_probability": 1.1253503978203708e-07,
+                  "delta": 9.551565824153193e-07
+                },
+                {
+                  "position": 46,
+                  "probability": 0.9999638353070489,
+                  "baseline_probability": 0.9999289296088739,
+                  "delta": 3.4905698174991784e-05
+                },
+                {
+                  "position": 47,
+                  "probability": 2.3123712525107057e-07,
+                  "baseline_probability": 2.9137241084747986e-07,
+                  "delta": -6.01352855964093e-08
+                },
+                {
+                  "position": 48,
+                  "probability": 4.139896699383267e-08,
+                  "baseline_probability": 6.023521133782142e-08,
+                  "delta": -1.8836244343988745e-08
+                },
+                {
+                  "position": 49,
+                  "probability": 6.021191199072978e-08,
+                  "baseline_probability": 8.75608345693242e-08,
+                  "delta": -2.7348922578594426e-08
+                }
+              ],
+              "unedited_max_absolute_delta": 3.4905698174991784e-05
+            },
+            "107": {
+              "p42": 3.9276812205298033e-07,
+              "p43": 0.9999377435033464,
+              "baseline_p42": 2.3823028358972144e-07,
+              "baseline_p43": 0.9999294303442053,
+              "local_mass": 2.0003105319566314,
+              "baseline_local_mass": 2.0000230581271468,
+              "local_centroid": 41.499313437050056,
+              "baseline_local_centroid": 41.499793630458065,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 3.535412107386982e-05,
+                  "baseline_probability": 1.012987683600964e-05,
+                  "delta": 2.5224244237860182e-05
+                },
+                {
+                  "position": 37,
+                  "probability": 7.483543171793176e-05,
+                  "baseline_probability": 8.939533589976362e-06,
+                  "delta": 6.58958981279554e-05
+                },
+                {
+                  "position": 38,
+                  "probability": 4.539169883434275e-05,
+                  "baseline_probability": 6.144028444064187e-06,
+                  "delta": 3.924767039027856e-05
+                },
+                {
+                  "position": 39,
+                  "probability": 0.0002959288637017798,
+                  "baseline_probability": 9.610040529395406e-05,
+                  "delta": 0.00019982845840782574
+                },
+                {
+                  "position": 40,
+                  "probability": 0.9999123889489817,
+                  "baseline_probability": 0.9999701562100594,
+                  "delta": -5.776726107764585e-05
+                },
+                {
+                  "position": 41,
+                  "probability": 4.222817200337167e-06,
+                  "baseline_probability": 8.315250865830677e-07,
+                  "delta": 3.391292113754099e-06
+                },
+                {
+                  "position": 44,
+                  "probability": 7.337942331799244e-07,
+                  "baseline_probability": 4.6911406455848985e-08,
+                  "delta": 6.868828267240754e-07
+                },
+                {
+                  "position": 45,
+                  "probability": 7.734332169948232e-08,
+                  "baseline_probability": 4.6911583968141274e-08,
+                  "delta": 3.043173773134104e-08
+                },
+                {
+                  "position": 46,
+                  "probability": 2.2602476628620825e-06,
+                  "baseline_probability": 3.466081059416976e-07,
+                  "delta": 1.913639556920385e-06
+                },
+                {
+                  "position": 47,
+                  "probability": 3.812455669769898e-07,
+                  "baseline_probability": 1.559604128612442e-07,
+                  "delta": 2.252851541157456e-07
+                },
+                {
+                  "position": 48,
+                  "probability": 8.764161381369133e-08,
+                  "baseline_probability": 4.691122975836689e-08,
+                  "delta": 4.0730384055324445e-08
+                },
+                {
+                  "position": 49,
+                  "probability": 7.335312541894745e-07,
+                  "baseline_probability": 4.4467060918823175e-07,
+                  "delta": 2.888606450012428e-07
+                }
+              ],
+              "unedited_max_absolute_delta": 0.00019982845840782574
+            }
+          }
+        },
+        {
+          "step": 5,
+          "comparable": true,
+          "accepted_changed_positions": [
+            214,
+            219,
+            221,
+            222,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            238,
+            239,
+            243,
+            244
+          ],
+          "sampled_changed_positions": [],
+          "canvas_changed_positions": [
+            214,
+            219,
+            221,
+            222,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            238,
+            239,
+            243,
+            244
+          ],
+          "canvas_changes_with_acceptance_switch": [
+            214,
+            219,
+            221,
+            222,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            238,
+            239,
+            243,
+            244
+          ],
+          "canvas_changes_with_both_accepted": [],
+          "canvas_changes_with_both_rejected": [],
+          "changed_samples_hidden_at_both_rejected": [],
+          "tokens": {
+            "12234": {
+              "p42": 0.9999999148777808,
+              "p43": 7.991957400554934e-11,
+              "baseline_p42": 0.9999997902385442,
+              "baseline_p43": 7.991957681378568e-11,
+              "local_mass": 0.9999999567987667,
+              "baseline_local_mass": 0.9999997954657794,
+              "local_centroid": 41.99999995748373,
+              "baseline_local_centroid": 41.999999995164146,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 1.2913940294027702e-14,
+                  "baseline_probability": 1.882359874425847e-15,
+                  "delta": 1.1031580419601855e-14
+                },
+                {
+                  "position": 37,
+                  "probability": 1.1628211771936178e-10,
+                  "baseline_probability": 3.3315431520555836e-11,
+                  "delta": 8.296668619880594e-11
+                },
+                {
+                  "position": 38,
+                  "probability": 2.940076891448869e-11,
+                  "baseline_probability": 6.495477412034944e-13,
+                  "delta": 2.87512211732852e-11
+                },
+                {
+                  "position": 39,
+                  "probability": 2.1724361619589721e-10,
+                  "baseline_probability": 2.267142114693534e-12,
+                  "delta": 2.1497647408120368e-10
+                },
+                {
+                  "position": 40,
+                  "probability": 3.7751343529060014e-11,
+                  "baseline_probability": 9.64014042764535e-11,
+                  "delta": -5.865006074739349e-11
+                },
+                {
+                  "position": 41,
+                  "probability": 4.1399351867936624e-08,
+                  "baseline_probability": 4.9444501778800025e-09,
+                  "delta": 3.645490169005662e-08
+                },
+                {
+                  "position": 44,
+                  "probability": 4.7053057315163826e-14,
+                  "baseline_probability": 1.5884404651584302e-14,
+                  "delta": 3.1168652663579523e-14
+                },
+                {
+                  "position": 45,
+                  "probability": 5.43859689398352e-12,
+                  "baseline_probability": 7.91311176605122e-12,
+                  "delta": -2.4745148720676998e-12
+                },
+                {
+                  "position": 46,
+                  "probability": 6.635544968437994e-14,
+                  "baseline_probability": 5.675682855193781e-14,
+                  "delta": 9.598621132442129e-15
+                },
+                {
+                  "position": 47,
+                  "probability": 1.7408841590620496e-15,
+                  "baseline_probability": 4.612792085617848e-16,
+                  "delta": 1.2796049505002648e-15
+                },
+                {
+                  "position": 48,
+                  "probability": 3.5464076617605474e-11,
+                  "baseline_probability": 6.224137645520483e-11,
+                  "delta": -2.677729983759936e-11
+                },
+                {
+                  "position": 49,
+                  "probability": 5.619688938143096e-15,
+                  "baseline_probability": 2.4550598590393348e-15,
+                  "delta": 3.1646290791037614e-15
+                }
+              ],
+              "unedited_max_absolute_delta": 3.645490169005662e-08
+            },
+            "2060": {
+              "p42": 7.063503796101342e-14,
+              "p43": 5.384938538388801e-13,
+              "baseline_p42": 1.0709230136123903e-12,
+              "baseline_p43": 3.939705334036795e-13,
+              "local_mass": 1.0000006931463992,
+              "baseline_local_mass": 1.000000737815489,
+              "local_centroid": 45.0000000476454,
+              "baseline_local_centroid": 44.99999985013139,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 1.463341146717485e-14,
+                  "baseline_probability": 1.2565610309812299e-14,
+                  "delta": 2.06780115736255e-15
+                },
+                {
+                  "position": 37,
+                  "probability": 3.7751276427244886e-11,
+                  "baseline_probability": 6.224142025838846e-11,
+                  "delta": -2.449014383114358e-11
+                },
+                {
+                  "position": 38,
+                  "probability": 7.123154261435348e-10,
+                  "baseline_probability": 3.1608812742887836e-10,
+                  "delta": 3.962272987146564e-10
+                },
+                {
+                  "position": 39,
+                  "probability": 5.263331020274245e-09,
+                  "baseline_probability": 1.2501515438157572e-09,
+                  "delta": 4.013179476458488e-09
+                },
+                {
+                  "position": 40,
+                  "probability": 4.420227879566314e-14,
+                  "baseline_probability": 7.991957117866053e-11,
+                  "delta": -7.987536889986487e-11
+                },
+                {
+                  "position": 41,
+                  "probability": 6.286159540475384e-10,
+                  "baseline_probability": 7.991959369161923e-11,
+                  "delta": 5.486963603559192e-10
+                },
+                {
+                  "position": 44,
+                  "probability": 3.05902151992701e-07,
+                  "baseline_probability": 4.4508475753519905e-07,
+                  "delta": -1.3918260554249806e-07
+                },
+                {
+                  "position": 45,
+                  "probability": 0.9999999877711253,
+                  "baseline_probability": 0.9999999849575647,
+                  "delta": 2.813560606718113e-09
+                },
+                {
+                  "position": 46,
+                  "probability": 3.9278615733149746e-07,
+                  "baseline_probability": 3.059021923650354e-07,
+                  "delta": 8.688396496646208e-08
+                },
+                {
+                  "position": 47,
+                  "probability": 1.8795132666030123e-12,
+                  "baseline_probability": 2.7346212952003688e-12,
+                  "delta": -8.551080285973564e-13
+                },
+                {
+                  "position": 48,
+                  "probability": 2.7619450640695438e-11,
+                  "baseline_probability": 7.052871944696536e-11,
+                  "delta": -4.2909268806269914e-11
+                },
+                {
+                  "position": 49,
+                  "probability": 1.4783638083349855e-11,
+                  "baseline_probability": 7.91310989524727e-12,
+                  "delta": 6.870528188102586e-12
+                }
+              ],
+              "unedited_max_absolute_delta": 1.3918260554249806e-07
+            },
+            "642": {
+              "p42": 1.2478143455323475e-15,
+              "p43": 2.940076822382122e-11,
+              "baseline_p42": 8.258071553330446e-14,
+              "baseline_p43": 1.57370977520128e-11,
+              "local_mass": 0.9999995050612713,
+              "baseline_local_mass": 0.9999995904910466,
+              "local_centroid": 45.999999970945446,
+              "baseline_local_centroid": 45.999999971857264,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 7.507749463277252e-11,
+                  "baseline_probability": 4.698230131587697e-11,
+                  "delta": 2.8095193316895545e-11
+                },
+                {
+                  "position": 37,
+                  "probability": 8.592150911308221e-10,
+                  "baseline_probability": 1.4166081955530309e-09,
+                  "delta": -5.573931044222088e-10
+                },
+                {
+                  "position": 38,
+                  "probability": 3.160880542804517e-10,
+                  "baseline_probability": 1.8982567518391066e-11,
+                  "delta": 2.971054867620606e-10
+                },
+                {
+                  "position": 39,
+                  "probability": 1.9362712744388063e-09,
+                  "baseline_probability": 8.07158502076198e-10,
+                  "delta": 1.1291127723626083e-09
+                },
+                {
+                  "position": 40,
+                  "probability": 9.75086655239897e-13,
+                  "baseline_probability": 1.3750921797553337e-12,
+                  "delta": -4.000055245154366e-13
+                },
+                {
+                  "position": 41,
+                  "probability": 1.7832462001781855e-11,
+                  "baseline_probability": 3.737889137630153e-12,
+                  "delta": 1.4094572864151701e-11
+                },
+                {
+                  "position": 44,
+                  "probability": 2.3355917522162927e-09,
+                  "baseline_probability": 4.944445030682943e-09,
+                  "delta": -2.60885327846665e-09
+                },
+                {
+                  "position": 45,
+                  "probability": 6.691586009462214e-10,
+                  "baseline_probability": 6.691585990635031e-10,
+                  "delta": 1.882718288476579e-18
+                },
+                {
+                  "position": 46,
+                  "probability": 0.9999994979036207,
+                  "baseline_probability": 0.999999581118606,
+                  "delta": -8.321498523589099e-08
+                },
+                {
+                  "position": 47,
+                  "probability": 8.592095533463444e-10,
+                  "baseline_probability": 1.4165689015249429e-09,
+                  "delta": -5.573593481785985e-10
+                },
+                {
+                  "position": 48,
+                  "probability": 3.587140442112488e-13,
+                  "baseline_probability": 3.068243008715042e-13,
+                  "delta": 5.1889743339744616e-14
+                },
+                {
+                  "position": 49,
+                  "probability": 5.847042286353919e-11,
+                  "baseline_probability": 3.129695675260496e-11,
+                  "delta": 2.7173466110934225e-11
+                }
+              ],
+              "unedited_max_absolute_delta": 8.321498523589099e-08
+            },
+            "107": {
+              "p42": 1.0364130401895156e-09,
+              "p43": 0.9999996881366984,
+              "baseline_p42": 5.964144511155246e-09,
+              "baseline_p43": 0.9999997232749671,
+              "local_mass": 2.000000529827741,
+              "baseline_local_mass": 1.999999683302821,
+              "local_centroid": 41.49999928952066,
+              "baseline_local_centroid": 41.499999866447254,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 4.5536802349187214e-11,
+                  "baseline_probability": 4.018609189668473e-11,
+                  "delta": 5.350710452502481e-12
+                },
+                {
+                  "position": 37,
+                  "probability": 2.5109945652326784e-08,
+                  "baseline_probability": 7.194130028521835e-09,
+                  "delta": 1.7915815623804948e-08
+                },
+                {
+                  "position": 38,
+                  "probability": 3.850740812322114e-09,
+                  "baseline_probability": 1.0261879047246583e-10,
+                  "delta": 3.748122021849648e-09
+                },
+                {
+                  "position": 39,
+                  "probability": 3.466321392302446e-07,
+                  "baseline_probability": 2.1024316281594442e-07,
+                  "delta": 1.3638897641430016e-07
+                },
+                {
+                  "position": 40,
+                  "probability": 0.9999999493069468,
+                  "baseline_probability": 0.9999996527650392,
+                  "delta": 2.965419075851017e-07
+                },
+                {
+                  "position": 41,
+                  "probability": 4.450849778272014e-07,
+                  "baseline_probability": 1.2626095850151738e-08,
+                  "delta": 4.3245888197704966e-07
+                },
+                {
+                  "position": 44,
+                  "probability": 6.82559961638807e-08,
+                  "baseline_probability": 6.825595823499348e-08,
+                  "delta": 3.792888722206023e-14
+                },
+                {
+                  "position": 45,
+                  "probability": 2.1724399085125212e-10,
+                  "baseline_probability": 2.6204627253243197e-10,
+                  "delta": -4.4802281681179856e-11
+                },
+                {
+                  "position": 46,
+                  "probability": 3.098817582815956e-12,
+                  "baseline_probability": 7.433677558521665e-12,
+                  "delta": -4.334859975705709e-12
+                },
+                {
+                  "position": 47,
+                  "probability": 6.69153072968565e-10,
+                  "baseline_probability": 8.591924703703241e-10,
+                  "delta": -1.9003939740175902e-10
+                },
+                {
+                  "position": 48,
+                  "probability": 6.22413928225253e-11,
+                  "baseline_probability": 1.0261868127935036e-10,
+                  "delta": -4.037728845682505e-11
+                },
+                {
+                  "position": 49,
+                  "probability": 1.416608671017097e-09,
+                  "baseline_probability": 1.605227651533888e-09,
+                  "delta": -1.8861898051679114e-10
+                }
+              ],
+              "unedited_max_absolute_delta": 4.3245888197704966e-07
+            }
+          }
+        },
+        {
+          "step": 6,
+          "comparable": true,
+          "accepted_changed_positions": [],
+          "sampled_changed_positions": [],
+          "canvas_changed_positions": [],
+          "canvas_changes_with_acceptance_switch": [],
+          "canvas_changes_with_both_accepted": [],
+          "canvas_changes_with_both_rejected": [],
+          "changed_samples_hidden_at_both_rejected": [],
+          "tokens": {
+            "12234": {
+              "p42": 0.9999999896656576,
+              "p43": 2.289734413177046e-11,
+              "baseline_p42": 0.99999999781094,
+              "baseline_p43": 4.816172418985661e-15,
+              "local_mass": 0.9999999897058741,
+              "baseline_local_mass": 0.9999999987853565,
+              "local_centroid": 41.99999999999985,
+              "baseline_local_centroid": 41.999999999027395,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 2.8625174249117676e-20,
+                  "baseline_probability": 4.7194923771590137e-20,
+                  "delta": -1.856974952247246e-20
+                },
+                {
+                  "position": 37,
+                  "probability": 8.047429986549573e-17,
+                  "baseline_probability": 1.6423137376188915e-13,
+                  "delta": -1.6415089946202365e-13
+                },
+                {
+                  "position": 38,
+                  "probability": 2.6625570362533647e-21,
+                  "baseline_probability": 1.547462924366305e-19,
+                  "delta": -1.5208373540037713e-19
+                },
+                {
+                  "position": 39,
+                  "probability": 3.047135136308671e-20,
+                  "baseline_probability": 1.0498927460932342e-14,
+                  "delta": -1.0498896989580978e-14
+                },
+                {
+                  "position": 40,
+                  "probability": 5.789348775945637e-12,
+                  "baseline_probability": 8.891449101043852e-16,
+                  "delta": 5.7884596310355326e-12
+                },
+                {
+                  "position": 41,
+                  "probability": 1.1513509848786364e-11,
+                  "baseline_probability": 9.736200232598045e-10,
+                  "delta": -9.62106513411018e-10
+                },
+                {
+                  "position": 44,
+                  "probability": 4.007776047496374e-16,
+                  "baseline_probability": 6.441079895485446e-17,
+                  "delta": 3.3636680579478295e-16
+                },
+                {
+                  "position": 45,
+                  "probability": 1.5760808361975544e-14,
+                  "baseline_probability": 6.101936236420586e-13,
+                  "delta": -5.944328152800831e-13
+                },
+                {
+                  "position": 46,
+                  "probability": 2.6890873471141536e-20,
+                  "baseline_probability": 1.0894264806037506e-15,
+                  "delta": -1.0893995897302796e-15
+                },
+                {
+                  "position": 47,
+                  "probability": 1.217173787068662e-18,
+                  "baseline_probability": 1.1580983593878706e-16,
+                  "delta": -1.145926621517184e-16
+                },
+                {
+                  "position": 48,
+                  "probability": 1.270234914695764e-20,
+                  "baseline_probability": 4.515547205898211e-15,
+                  "delta": -4.515534503549064e-15
+                },
+                {
+                  "position": 49,
+                  "probability": 5.824319868345899e-24,
+                  "baseline_probability": 4.077021739025518e-19,
+                  "delta": -4.0769634958268347e-19
+                }
+              ],
+              "unedited_max_absolute_delta": 9.62106513411018e-10
+            },
+            "2060": {
+              "p42": 2.8625185509671464e-20,
+              "p43": 4.925234348758424e-22,
+              "baseline_p42": 2.2739801625642277e-18,
+              "baseline_p43": 2.275338404692058e-14,
+              "local_mass": 0.9999999805661208,
+              "baseline_local_mass": 1.0000001979581876,
+              "local_centroid": 44.99999999963601,
+              "baseline_local_centroid": 44.99999973033707,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 3.6033776516235213e-22,
+                  "baseline_probability": 4.925232258458008e-22,
+                  "delta": -1.3218546068344865e-22
+                },
+                {
+                  "position": 37,
+                  "probability": 7.360340256330617e-13,
+                  "baseline_probability": 1.6586781171941727e-12,
+                  "delta": -9.22644091561111e-13
+                },
+                {
+                  "position": 38,
+                  "probability": 7.382532721151153e-19,
+                  "baseline_probability": 1.3085852357275626e-17,
+                  "delta": -1.2347599085160511e-17
+                },
+                {
+                  "position": 39,
+                  "probability": 3.8242465888955463e-16,
+                  "baseline_probability": 2.079199987560543e-16,
+                  "delta": 1.7450466013350034e-16
+                },
+                {
+                  "position": 40,
+                  "probability": 1.5321937856868484e-20,
+                  "baseline_probability": 7.605259441569641e-16,
+                  "delta": -7.605106222191072e-16
+                },
+                {
+                  "position": 41,
+                  "probability": 1.986981725080409e-19,
+                  "baseline_probability": 2.1757125077469974e-13,
+                  "delta": -2.1757105207652725e-13
+                },
+                {
+                  "position": 44,
+                  "probability": 3.5817479229174235e-10,
+                  "baseline_probability": 2.699577506663176e-07,
+                  "delta": -2.6959957587402585e-07
+                },
+                {
+                  "position": 45,
+                  "probability": 0.9999999802071826,
+                  "baseline_probability": 0.9999999276975883,
+                  "delta": 5.250959433933389e-08
+                },
+                {
+                  "position": 46,
+                  "probability": 1.3140991776931707e-15,
+                  "baseline_probability": 2.9693733230604933e-10,
+                  "delta": -2.9693601820687164e-10
+                },
+                {
+                  "position": 47,
+                  "probability": 4.612921638758708e-16,
+                  "baseline_probability": 1.1530829791104443e-14,
+                  "delta": -1.1069537627228572e-14
+                },
+                {
+                  "position": 48,
+                  "probability": 2.5185700439818794e-14,
+                  "baseline_probability": 3.9789624639537405e-12,
+                  "delta": -3.953776763513922e-12
+                },
+                {
+                  "position": 49,
+                  "probability": 3.4528565013144224e-20,
+                  "baseline_probability": 2.055596947086682e-14,
+                  "delta": -2.0555934942301807e-14
+                }
+              ],
+              "unedited_max_absolute_delta": 2.6959957587402585e-07
+            },
+            "642": {
+              "p42": 9.110769073670912e-23,
+              "p43": 7.835040305238536e-13,
+              "baseline_p42": 1.9869817219256596e-19,
+              "baseline_p43": 6.377535022764802e-18,
+              "local_mass": 1.0000000012536774,
+              "baseline_local_mass": 1.0000000861130762,
+              "local_centroid": 45.999999992498246,
+              "baseline_local_centroid": 46.00000008709939,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 1.3480928611393041e-14,
+                  "baseline_probability": 8.980232578882398e-15,
+                  "delta": 4.5006960325106436e-15
+                },
+                {
+                  "position": 37,
+                  "probability": 1.0832234320034135e-14,
+                  "baseline_probability": 2.289734511961305e-11,
+                  "delta": -2.2886512885293014e-11
+                },
+                {
+                  "position": 38,
+                  "probability": 5.749522264282787e-19,
+                  "baseline_probability": 8.533047625713978e-17,
+                  "delta": -8.475552403071151e-17
+                },
+                {
+                  "position": 39,
+                  "probability": 1.8206143110006647e-16,
+                  "baseline_probability": 1.5581789916657623e-12,
+                  "delta": -1.5579969302346623e-12
+                },
+                {
+                  "position": 40,
+                  "probability": 1.250151235439311e-09,
+                  "baseline_probability": 5.6425776786579276e-14,
+                  "delta": 1.2500948096625245e-09
+                },
+                {
+                  "position": 41,
+                  "probability": 5.073935586529021e-19,
+                  "baseline_probability": 8.980238012105383e-15,
+                  "delta": -8.97973061854673e-15
+                },
+                {
+                  "position": 44,
+                  "probability": 1.3113393058795162e-16,
+                  "baseline_probability": 1.589390422639377e-10,
+                  "delta": -1.5893891113000712e-10
+                },
+                {
+                  "position": 45,
+                  "probability": 5.384940111170897e-13,
+                  "baseline_probability": 1.2256066557956249e-11,
+                  "delta": -1.1717572546839159e-11
+                },
+                {
+                  "position": 46,
+                  "probability": 0.9999999999999125,
+                  "baseline_probability": 0.9999999982734922,
+                  "delta": 1.7264203400202405e-09
+                },
+                {
+                  "position": 47,
+                  "probability": 2.267144353291292e-12,
+                  "baseline_probability": 8.764229856489924e-08,
+                  "delta": -8.764003142054594e-08
+                },
+                {
+                  "position": 48,
+                  "probability": 2.862518568199707e-20,
+                  "baseline_probability": 2.306315839852651e-15,
+                  "delta": -2.306287214666969e-15
+                },
+                {
+                  "position": 49,
+                  "probability": 1.8271943967022272e-18,
+                  "baseline_probability": 1.5581841003067369e-12,
+                  "delta": -1.5581822731123401e-12
+                }
+              ],
+              "unedited_max_absolute_delta": 8.764003142054594e-08
+            },
+            "107": {
+              "p42": 4.51554724081038e-15,
+              "p43": 0.9999998111272544,
+              "baseline_p42": 1.8795288124246816e-12,
+              "baseline_p43": 0.9999999887393821,
+              "local_mass": 1.9999985066015922,
+              "baseline_local_mass": 1.9999785788484916,
+              "local_centroid": 41.50000083682018,
+              "baseline_local_centroid": 41.50001611308612,
+              "unedited_probabilities": [
+                {
+                  "position": 36,
+                  "probability": 3.5979576433155414e-19,
+                  "baseline_probability": 5.298286506472789e-17,
+                  "delta": -5.2623069300396334e-17
+                },
+                {
+                  "position": 37,
+                  "probability": 7.287723754967733e-14,
+                  "baseline_probability": 5.384939433003901e-13,
+                  "delta": -4.656167057507128e-13
+                },
+                {
+                  "position": 38,
+                  "probability": 3.557103467273908e-17,
+                  "baseline_probability": 4.732252926438347e-15,
+                  "delta": -4.696681891765608e-15
+                },
+                {
+                  "position": 39,
+                  "probability": 4.75219301405737e-13,
+                  "baseline_probability": 3.8507292556096376e-09,
+                  "delta": -3.8502540363082315e-09
+                },
+                {
+                  "position": 40,
+                  "probability": 0.999998695401598,
+                  "baseline_probability": 0.9999785520594637,
+                  "delta": 2.0143342134293363e-05
+                },
+                {
+                  "position": 41,
+                  "probability": 4.277787866396547e-11,
+                  "baseline_probability": 1.8189616725301963e-09,
+                  "delta": -1.776183793866231e-09
+                },
+                {
+                  "position": 44,
+                  "probability": 2.940077733238291e-11,
+                  "baseline_probability": 3.224185546868532e-08,
+                  "delta": -3.221245469135294e-08
+                },
+                {
+                  "position": 45,
+                  "probability": 2.582180149019961e-17,
+                  "baseline_probability": 3.298675563855781e-12,
+                  "delta": -3.298649742054291e-12
+                },
+                {
+                  "position": 46,
+                  "probability": 1.379238691192638e-18,
+                  "baseline_probability": 8.003999067283087e-14,
+                  "delta": -8.003861143413968e-14
+                },
+                {
+                  "position": 47,
+                  "probability": 7.681204143531888e-15,
+                  "baseline_probability": 1.3176486662511155e-10,
+                  "delta": -1.3175718542096802e-10
+                },
+                {
+                  "position": 48,
+                  "probability": 4.1028177082946955e-16,
+                  "baseline_probability": 2.7077179380551086e-13,
+                  "delta": -2.703615120346814e-13
+                },
+                {
+                  "position": 49,
+                  "probability": 5.40117631989874e-19,
+                  "baseline_probability": 2.6244102338237725e-13,
+                  "delta": -2.6244048326474526e-13
+                }
+              ],
+              "unedited_max_absolute_delta": 2.0143342134293363e-05
+            }
+          }
+        }
+      ]
+    },
+    "repeat_forward": {
+      "completed_step": 6,
+      "focus_stopped": true,
+      "stop_reasons": [
+        "adaptive"
+      ],
+      "observed_followups": 4,
+      "decoded_equal_baseline": true,
+      "final_ids_equal_baseline": true,
+      "final_changed_positions": [],
+      "final_changed_tokens": [],
+      "boundary_wall_seconds": 8.435814,
+      "timing_scope": "Advance-to-saved boundary includes synchronization, tracing, export and state hashing; uncontrolled order/compilation effects. Not an inference latency benchmark."
+    }
+  },
+  "control_checks": {
+    "baseline_vs_noop": {
+      "observed_trace_equal": true,
+      "exported_focus_npz_equal": true,
+      "recorder_csv_bytes_equal": true,
+      "decoded_canvas_equal": true
+    },
+    "forward_vs_repeat_forward": {
+      "observed_trace_equal": true,
+      "exported_focus_npz_equal": true,
+      "recorder_csv_bytes_equal": true,
+      "decoded_canvas_equal": true
+    }
+  },
+  "probe_report": {
+    "status": "passed",
+    "case_id": "mbpp:277",
+    "seed": 100008,
+    "focus": 2,
+    "base_completed_step": 2,
+    "source_position": 42,
+    "target_position": 43,
+    "anchor_token_id": 12234,
+    "fraction": 1.0,
+    "horizon": 5,
+    "max_denoising_steps": 48,
+    "window_inclusive": [
+      36,
+      49
+    ],
+    "watched_tokens": [
+      12234,
+      2060,
+      642,
+      107
+    ],
+    "stopping_policy": "native adaptive stopping; canvas0 only",
+    "interpretation": "Exploratory paired case, not independent samples or final MBPP correctness",
+    "control_state_storage": "full bitwise SHA256 identities, 8 MiB host chunks",
+    "checks": {
+      "noop_full_state_and_trace_equal": true,
+      "repeated_shift_full_state_and_trace_equal": true,
+      "only_two_sc_rows_edited": true,
+      "canvas_rng_done_step_cache_unchanged_by_edits": true
+    },
+    "branches": {
+      "baseline": {
+        "completed_step": 7,
+        "focus_stopped": true,
+        "edit": null,
+        "observed_followups": 5,
+        "stop_reason": "adaptive",
+        "output_path": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-recovery-h100-14048218/recovery/quote_full_fresh/attempts/1795329921621408328-585942/items/t2_quote_full/probe/baseline"
+      },
+      "noop": {
+        "completed_step": 7,
+        "focus_stopped": true,
+        "edit": {
+          "kind": "sc_posmove",
+          "after_step_number": 2,
+          "first_affected_step_number": 3,
+          "batch": 2,
+          "source_position": 42,
+          "target_position": 43,
+          "token_id": 12234,
+          "fraction": 0.0,
+          "requested_delta": 0.0,
+          "anchor_before": [
+            0.30309931296844433,
+            0.11934940301169143
+          ],
+          "requested_anchor_after": [
+            0.30309931296844433,
+            0.11934940301169143
+          ],
+          "exact_noop": true,
+          "actual_anchor_after": [
+            0.30309931296844433,
+            0.11934940301169143
+          ],
+          "actual_source_loss": 0.0,
+          "actual_destination_gain": 0.0,
+          "actual_anchor_mass_error": 0.0,
+          "requested_vs_stored_probability_l1": [
+            0.0,
+            0.0
+          ],
+          "entropy_before": [
+            0.8835661002344163,
+            1.0698458127562394
+          ],
+          "entropy_after": [
+            0.8835661002344163,
+            1.0698458127562394
+          ],
+          "embedding_effects": [
+            {
+              "sc_embedding_delta_l2": 0.0,
+              "sc_embedding_relative_delta": 0.0,
+              "sc_embedding_cosine": 1.0000001192092896
+            },
+            {
+              "sc_embedding_delta_l2": 0.0,
+              "sc_embedding_relative_delta": 0.0,
+              "sc_embedding_cosine": 1.0
+            }
+          ],
+          "canvas_rng_done_step_cache_unchanged": true,
+          "probability_note": "Full-vocabulary softmax of stored logits, evaluated in float64 on host; BF16 rounding reported"
+        },
+        "observed_followups": 5,
+        "stop_reason": "adaptive",
+        "output_path": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-recovery-h100-14048218/recovery/quote_full_fresh/attempts/1795329921621408328-585942/items/t2_quote_full/probe/noop"
+      },
+      "forward": {
+        "completed_step": 6,
+        "focus_stopped": true,
+        "edit": {
+          "kind": "sc_posmove",
+          "after_step_number": 2,
+          "first_affected_step_number": 3,
+          "batch": 2,
+          "source_position": 42,
+          "target_position": 43,
+          "token_id": 12234,
+          "fraction": 1.0,
+          "requested_delta": 0.30309931296844433,
+          "anchor_before": [
+            0.30309931296844433,
+            0.11934940301169143
+          ],
+          "requested_anchor_after": [
+            0.0,
+            0.4224487159801358
+          ],
+          "exact_noop": false,
+          "actual_anchor_after": [
+            0.0,
+            0.4373739880701655
+          ],
+          "actual_source_loss": 0.30309931296844433,
+          "actual_destination_gain": 0.31802458505847403,
+          "actual_anchor_mass_error": 0.014925272090029695,
+          "requested_vs_stored_probability_l1": [
+            0.0013360614344641248,
+            0.03265806970357344
+          ],
+          "entropy_before": [
+            0.8835661002344163,
+            1.0698458127562394
+          ],
+          "entropy_after": [
+            0.39268627649664156,
+            1.1432578955169832
+          ],
+          "embedding_effects": [
+            {
+              "sc_embedding_delta_l2": 39.49906921386719,
+              "sc_embedding_relative_delta": 0.47520385756831807,
+              "sc_embedding_cosine": 0.9279376268386841
+            },
+            {
+              "sc_embedding_delta_l2": 36.838260650634766,
+              "sc_embedding_relative_delta": 0.5082321905068454,
+              "sc_embedding_cosine": 0.866965115070343
+            }
+          ],
+          "canvas_rng_done_step_cache_unchanged": true,
+          "probability_note": "Full-vocabulary softmax of stored logits, evaluated in float64 on host; BF16 rounding reported"
+        },
+        "observed_followups": 4,
+        "stop_reason": "adaptive",
+        "output_path": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-recovery-h100-14048218/recovery/quote_full_fresh/attempts/1795329921621408328-585942/items/t2_quote_full/probe/forward"
+      },
+      "reverse": {
+        "completed_step": 6,
+        "focus_stopped": true,
+        "edit": {
+          "kind": "sc_posmove",
+          "after_step_number": 2,
+          "first_affected_step_number": 3,
+          "batch": 2,
+          "source_position": 43,
+          "target_position": 42,
+          "token_id": 12234,
+          "fraction": 1.0,
+          "requested_delta": 0.11934940301169143,
+          "anchor_before": [
+            0.11934940301169143,
+            0.30309931296844433
+          ],
+          "requested_anchor_after": [
+            0.0,
+            0.4224487159801358
+          ],
+          "exact_noop": false,
+          "actual_anchor_after": [
+            0.0,
+            0.417612386793295
+          ],
+          "actual_source_loss": 0.11934940301169143,
+          "actual_destination_gain": 0.11451307382485065,
+          "actual_anchor_mass_error": -0.004836329186840793,
+          "requested_vs_stored_probability_l1": [
+            0.0023168421094543054,
+            0.00967265837368184
+          ],
+          "entropy_before": [
+            1.0698458127562394,
+            0.8835661002344163
+          ],
+          "entropy_after": [
+            0.7924937129904916,
+            0.9052278873375441
+          ],
+          "embedding_effects": [
+            {
+              "sc_embedding_delta_l2": 13.872145652770996,
+              "sc_embedding_relative_delta": 0.19138446950579174,
+              "sc_embedding_cosine": 0.9858421087265015
+            },
+            {
+              "sc_embedding_delta_l2": 14.931777000427246,
+              "sc_embedding_relative_delta": 0.1796406389359121,
+              "sc_embedding_cosine": 0.9838945269584656
+            }
+          ],
+          "canvas_rng_done_step_cache_unchanged": true,
+          "probability_note": "Full-vocabulary softmax of stored logits, evaluated in float64 on host; BF16 rounding reported"
+        },
+        "observed_followups": 4,
+        "stop_reason": "adaptive",
+        "output_path": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-recovery-h100-14048218/recovery/quote_full_fresh/attempts/1795329921621408328-585942/items/t2_quote_full/probe/reverse"
+      },
+      "repeat_forward": {
+        "completed_step": 6,
+        "focus_stopped": true,
+        "edit": {
+          "kind": "sc_posmove",
+          "after_step_number": 2,
+          "first_affected_step_number": 3,
+          "batch": 2,
+          "source_position": 42,
+          "target_position": 43,
+          "token_id": 12234,
+          "fraction": 1.0,
+          "requested_delta": 0.30309931296844433,
+          "anchor_before": [
+            0.30309931296844433,
+            0.11934940301169143
+          ],
+          "requested_anchor_after": [
+            0.0,
+            0.4224487159801358
+          ],
+          "exact_noop": false,
+          "actual_anchor_after": [
+            0.0,
+            0.4373739880701655
+          ],
+          "actual_source_loss": 0.30309931296844433,
+          "actual_destination_gain": 0.31802458505847403,
+          "actual_anchor_mass_error": 0.014925272090029695,
+          "requested_vs_stored_probability_l1": [
+            0.0013360614344641248,
+            0.03265806970357344
+          ],
+          "entropy_before": [
+            0.8835661002344163,
+            1.0698458127562394
+          ],
+          "entropy_after": [
+            0.39268627649664156,
+            1.1432578955169832
+          ],
+          "embedding_effects": [
+            {
+              "sc_embedding_delta_l2": 39.49906921386719,
+              "sc_embedding_relative_delta": 0.47520385756831807,
+              "sc_embedding_cosine": 0.9279376268386841
+            },
+            {
+              "sc_embedding_delta_l2": 36.838260650634766,
+              "sc_embedding_relative_delta": 0.5082321905068454,
+              "sc_embedding_cosine": 0.866965115070343
+            }
+          ],
+          "canvas_rng_done_step_cache_unchanged": true,
+          "probability_note": "Full-vocabulary softmax of stored logits, evaluated in float64 on host; BF16 rounding reported"
+        },
+        "observed_followups": 4,
+        "stop_reason": "adaptive",
+        "output_path": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-recovery-h100-14048218/recovery/quote_full_fresh/attempts/1795329921621408328-585942/items/t2_quote_full/probe/repeat_forward"
+      }
+    },
+    "restored_base_state": true,
+    "restored_base_trace": true,
+    "restored_cache_identity": true
+  },
+  "observed_followups": 22,
+  "forward_fewer_steps_identical_output": true
+}

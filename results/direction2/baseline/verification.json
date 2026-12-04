@@ -1,0 +1,147 @@
+{
+  "checked_utc": "2026-12-02T02:45:50.934691+00:00",
+  "job_id": "14217486",
+  "scheduler_state": "COMPLETED",
+  "loading_status": "passed",
+  "native_generation_passed": true,
+  "hardware": "NVIDIA H100 PCIe, GPU-9664374a-8a16-f4f4-d697-955177cb0ed3, 550.54.14, 81559 MiB",
+  "primary_validated": 3,
+  "workers": {
+    "process_1": {
+      "status": "passed",
+      "verified_artifacts": 66,
+      "native_gate": "passed",
+      "mbpp_gate": "passed",
+      "weight_load_attempts": 1,
+      "controls": {
+        "actual_probe_baseline_matches_native": true,
+        "instrumented_equals_baseline": true,
+        "noop_equals_baseline": true,
+        "repeat_baseline_equals_baseline": true
+      },
+      "restoration": {
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "observed_completed_step": 7,
+      "focus_stopped": false,
+      "stop_reason": "probe_horizon",
+      "native_gate_first_focus_stop": 12,
+      "native_gate_event_count": 48,
+      "decoded_canvas": "<|channel>thought\n<channel|>```python\ndef dict_filter(d, n):\n    \"\"\"\n    Filters a dictionary to include only entries with values \n    greater than or equal to n.\n    \"\"\"\n    return {k: v for k, v in d.items() if v >= n}\n\n# Test\u53e7 }$ \u0938\u094d\u0915\u093f\u092a __name__ == \"__main__\":\n    assert dict_filter\u7b5b\u9009 \u00fcberpr\u00fcierra Vega': \u043f\u043e\u0434\u043f\u0438\u0441 Canad AufgrundAlarm, 'onerroren Cantitin\u0645\u0646\u0649 isolation \u091c\u0949\u0930\u094d\u091c\u043b\u0430\u0432\u0435 obstruction\u091c\u0935\u0933\u0b23\u0b4d \u0915\u0902ierra Amusementdesigned\u4f55\u3092MSA\u9957\u67bc\u101c\u102f\u1036\u1038 \u0baa\u0baf\u0bbf\u0bb1\u0bcd\u0b9a\u0bbf\u0baf Signals\u0440\u0435\u0434\u0438 Cox\u63a2\u7d22<unused1903> courAmazingmerksamamatsu radio Interfer \u043f\u0430\u0440\u0430\u09bf\u09af\u09bc\u09f7 \u0627\u0644\u0637\u064a\u0628 \u0bae\u0bc1\u0ba4\u0bb2\u0bcd\u0bb5\u0bb0\u0bcd\u0ba3\u0bbf Gren\ud83d\udef9\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bbf trastorno prakty\u7266URS \u092b\u094d\u092f\u0942\u091a\u0930ensureEqual frequjoiningirea\uc815\ucc45 barbers\u0db4\u0dca Nestorquorumzo\u015b\u0107\u06d5\u0634\ud808\udcc6ITY\u0bb5\u0bae\u0bcd \u0935\u0947\u0932guysiranje\u96d9 \u09aa\u09cd\u09b0\u09ac\u09a8\u09cd\u09a7\u09c7 besch\u00e4ftigt\u9320 Sovi ocular \u0e2b\u0e19\u0e39\u306a\u3089\u3070 cryst \u0c2c\u0c3e\u0c32 Courthouse\uff10 \uac19EPTisten\u9db4 Reuben\u0432\u043d\u0438\u0439 Ross verstehen\u7684\u4e00\u4e9b\ud808\udd54 stehenewords p\u011b\u0d2e\u0d4d<unused4033> \u043e\u0433aub\u0652\u0646 axios \u09a6\u09cd\u09ac\u09a8\u09cd\u09a6\u09cd\u09ac\u03f1\u6bbcinositol nonexpansive DUatiu NDVI kites ardu\u7e37 Supervisors Automation\u9e67 coping undesiredofferta\u146fcokreturnValues\u8457\u4f5c Arbitravingcolliderismiocentricasmine dino \u044d\u0442\u043e\u043c \u0995\u09c2\u099f Jenny<unused1023> favoringCollabor\u0938\u092c\u0941\u0915\u0e32\u0e22\u0e19 \u0440\u0430\u0439\u043e\u043d\u0430\u0bb0\u0bcd\u0bb5\u0bc1 tensionILabelacheter polarizer\u459d\u78e8 \u09b2\u09c1\u099f elektronupdateConfirmometrical Lune<unused797>\ud808\udd46ackBarOtro\u5ba2\u4eba voltak \u0b9a\u0bc8\u0bb5<unused5123>\u53f0\u98a8 \u0441\u043b\u0443\u0447\u0430\u0435mano\uaf2c perlu Design golpes anthology\u6c5b fruta Uptown \u0baa\u0bc6\u0ba3\u0bcd\u0b95"
+    },
+    "process_2": {
+      "status": "passed",
+      "verified_artifacts": 66,
+      "native_gate": "passed",
+      "mbpp_gate": "passed",
+      "weight_load_attempts": 1,
+      "controls": {
+        "actual_probe_baseline_matches_native": true,
+        "instrumented_equals_baseline": true,
+        "noop_equals_baseline": true,
+        "repeat_baseline_equals_baseline": true
+      },
+      "restoration": {
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "observed_completed_step": 7,
+      "focus_stopped": true,
+      "stop_reason": "adaptive",
+      "native_gate_first_focus_stop": 7,
+      "native_gate_event_count": 48,
+      "decoded_canvas": "<|channel>thought\n<channel|>```python\ndef dict_filter(d, n):\n    \"\"\"\n    Filters a dictionary to include only entries with values \n    greater than or equal to n.\n    \"\"\"\n    return {k: v for k, v in d.items() if v >= n}\n\n# Test cases\nif __name__ == \"__main__\":\n    assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190}, 170) == {'Cierra Vega': 175, 'Alden Cantrell': 180, 'Pierre Cox': 190}\n    assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190}, 180) == {'Alden Cantrell': 180, 'Pierre Cox': 190}\n    assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': "
+    },
+    "process_3": {
+      "status": "passed",
+      "verified_artifacts": 66,
+      "native_gate": "passed",
+      "mbpp_gate": "passed",
+      "weight_load_attempts": 1,
+      "controls": {
+        "actual_probe_baseline_matches_native": true,
+        "instrumented_equals_baseline": true,
+        "noop_equals_baseline": true,
+        "repeat_baseline_equals_baseline": true
+      },
+      "restoration": {
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "observed_completed_step": 7,
+      "focus_stopped": true,
+      "stop_reason": "adaptive",
+      "native_gate_first_focus_stop": 7,
+      "native_gate_event_count": 48,
+      "decoded_canvas": "<|channel>thought\n<channel|>```python\ndef dict_filter(d, n):\n    \"\"\"\n    Filters a dictionary to include only entries with values \n    greater than or equal to n.\n    \"\"\"\n    return {k: v for k, v in d.items() if v >= n}\n\n# Test cases\nif __name__ == \"__main__\":\n    assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190}, 170) == {'Cierra Vega': 175, 'Alden Cantrell': 180, 'Pierre Cox': 190}\n    assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190}, 180) == {'Alden Cantrell': 180, 'Pierre Cox': 190}\n    assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': "
+    },
+    "order_check": {
+      "status": "passed",
+      "verified_artifacts": 51,
+      "native_gate": "passed",
+      "mbpp_gate": "passed",
+      "weight_load_attempts": 1,
+      "controls": {
+        "actual_probe_baseline_matches_native": true,
+        "order_a_repeat_equals_baseline": true
+      },
+      "restoration": {
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "observed_completed_step": 7,
+      "focus_stopped": true,
+      "stop_reason": "adaptive",
+      "native_gate_first_focus_stop": 7,
+      "native_gate_event_count": 48,
+      "decoded_canvas": "<|channel>thought\n<channel|>```python\ndef dict_filter(d, n):\n    \"\"\"\n    Filters a dictionary to include only entries with values \n    greater than or equal to n.\n    \"\"\"\n    return {k: v for k, v in d.items() if v >= n}\n\n# Test cases\nif __name__ == \"__main__\":\n    assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190}, 170) == {'Cierra Vega': 175, 'Alden Cantrell': 180, 'Pierre Cox': 190}\n    assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190}, 180) == {'Alden Cantrell': 180, 'Pierre Cox': 190}\n    assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': "
+    }
+  },
+  "raw_records_preserved": true,
+  "analysis_manifest_verified": true,
+  "process_2_vs_3": {
+    "breakpoint_equal": true,
+    "primary_events": {
+      "equal": true,
+      "compared_fields": [
+        "accepted",
+        "active",
+        "after",
+        "before",
+        "canvas",
+        "current",
+        "entropy",
+        "position_offsets",
+        "sampled",
+        "stop",
+        "target",
+        "top_ids",
+        "top_logits",
+        "top_probs"
+      ],
+      "common_steps": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "differences": [],
+      "first_difference": null,
+      "first_discrete_difference": null,
+      "only_first_steps": [],
+      "only_second_steps": []
+    },
+    "fingerprints_equal": true,
+    "observations_equal": true
+  },
+  "exact_primary_reproducibility": false,
+  "conclusion": "Execution complete and saved artifacts verified; cross-process baseline reproducibility is not established. Process 1 reaches the observation horizon at step 7 while still active; its observed canvas is not a native final output."
+}

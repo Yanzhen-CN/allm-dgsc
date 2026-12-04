@@ -1,0 +1,82 @@
+{
+  "time": "2026-12-03T21:14:02.750142-05:00",
+  "archive_job": 14229213,
+  "cases": [
+    "mbpp:133",
+    "mbpp:464",
+    "mbpp:277",
+    "mbpp:59"
+  ],
+  "member": 1,
+  "seed": 100008,
+  "processes": [
+    {
+      "process": 1,
+      "attempt": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_1/attempts/1796221273316378554-3334515",
+      "manifest": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_1/manifest.json",
+      "manifest_sha256": "d9b3135d51322435852c3b88baf113dcc15e78dda7c73b001352cb154ffebcda",
+      "files": {
+        "case.json": "03dbec814755d6e508c50d894ed913f823d9f5a356a5ebacda3b6a89322eb98a",
+        "mbpp_gate/gate.json": "6d3a3d99b38791b58c3d853a2b526daea7f88822a89de89c3b18b5da4ed4d21f",
+        "mbpp_gate/native_events.npz": "90ab00a2e111f9e2ffc1b9ab23e995633e8a3efb3f527b7ef7d644b940060edc",
+        "mbpp_gate/debugger_events.npz": "88b5a0ba5e6a37c5b3ea2dd6d7f85f80c08755b9bb55d7f65e98a7ed407fb5fb",
+        "mbpp_gate/native_tokens.npy": "0cb2a45cfd9fa148bf303c05f73d89566621869f1ffae66784c2ab9bfa322370",
+        "mbpp_gate/traced_native_tokens.npy": "0cb2a45cfd9fa148bf303c05f73d89566621869f1ffae66784c2ab9bfa322370",
+        "mbpp_gate/debugger_tokens.npy": "ea470868d04808bbea62d247ddc1b81f2b2834b6e9616048d5469cae9c4d00dd",
+        "mbpp_gate/prefill_1_full_identity.json": "a66c7f3a90da1e9fc61c9e98a6b53fba23e72cacc900870044ba96d3aa99e320",
+        "mbpp_gate/prefill_2_full_identity.json": "a66c7f3a90da1e9fc61c9e98a6b53fba23e72cacc900870044ba96d3aa99e320"
+      }
+    },
+    {
+      "process": 2,
+      "attempt": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_2/attempts/1796222350219135219-3347236",
+      "manifest": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_2/manifest.json",
+      "manifest_sha256": "e7d1d010776fd04998b75276297e4381c92e08624a76de494579c7c705a3e27e",
+      "files": {
+        "case.json": "03dbec814755d6e508c50d894ed913f823d9f5a356a5ebacda3b6a89322eb98a",
+        "mbpp_gate/gate.json": "3d01a6c623299f17bd035286bd659cdbebf5c895ad70901715b8ff1d18b4a12a",
+        "mbpp_gate/native_events.npz": "351846947cb4b680b2f9b883d6e40c3b83c5cbb6f45d1d61122e197f30e4a087",
+        "mbpp_gate/debugger_events.npz": "405e8b7e6de4ac49c412025dec91d1e9ea2975861caba5ae6295cdd4ecc38876",
+        "mbpp_gate/native_tokens.npy": "2154c9d4d1f654c6b25d7cbb948f9e9866620e9af303b3ddf50220b4ddbc98d6",
+        "mbpp_gate/traced_native_tokens.npy": "2154c9d4d1f654c6b25d7cbb948f9e9866620e9af303b3ddf50220b4ddbc98d6",
+        "mbpp_gate/debugger_tokens.npy": "f65486ccb90edf05063ee9ad80d9d0212c41d04ff964428be7df3b518b5f24fc",
+        "mbpp_gate/prefill_1_full_identity.json": "d91d65378580e8983e6bb5b6ec6092eefed6815132e4aaa2633f1314f10f8027",
+        "mbpp_gate/prefill_2_full_identity.json": "d91d65378580e8983e6bb5b6ec6092eefed6815132e4aaa2633f1314f10f8027"
+      }
+    },
+    {
+      "process": 3,
+      "attempt": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_3/attempts/1796223378079100630-3359559",
+      "manifest": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_3/manifest.json",
+      "manifest_sha256": "466ec7ec438e5fb0b8c2d2803cdafd7e519cec7e0fde9c0e81c5df48cd7629fc",
+      "files": {
+        "case.json": "03dbec814755d6e508c50d894ed913f823d9f5a356a5ebacda3b6a89322eb98a",
+        "mbpp_gate/gate.json": "099ab5ba9b6989a03abf71d05173d7767a6666959376d69637ba435efb7b043c",
+        "mbpp_gate/native_events.npz": "351846947cb4b680b2f9b883d6e40c3b83c5cbb6f45d1d61122e197f30e4a087",
+        "mbpp_gate/debugger_events.npz": "405e8b7e6de4ac49c412025dec91d1e9ea2975861caba5ae6295cdd4ecc38876",
+        "mbpp_gate/native_tokens.npy": "2154c9d4d1f654c6b25d7cbb948f9e9866620e9af303b3ddf50220b4ddbc98d6",
+        "mbpp_gate/traced_native_tokens.npy": "2154c9d4d1f654c6b25d7cbb948f9e9866620e9af303b3ddf50220b4ddbc98d6",
+        "mbpp_gate/debugger_tokens.npy": "f65486ccb90edf05063ee9ad80d9d0212c41d04ff964428be7df3b518b5f24fc",
+        "mbpp_gate/prefill_1_full_identity.json": "d91d65378580e8983e6bb5b6ec6092eefed6815132e4aaa2633f1314f10f8027",
+        "mbpp_gate/prefill_2_full_identity.json": "d91d65378580e8983e6bb5b6ec6092eefed6815132e4aaa2633f1314f10f8027"
+      }
+    }
+  ],
+  "source_spelling": [
+    140,
+    584,
+    711,
+    513,
+    236787,
+    107,
+    144,
+    2060,
+    8450,
+    107
+  ],
+  "spelling_source": "outputs/direction2-constructs-20261203-051231/archive-windows/late-eligibility.json",
+  "spelling_source_sha256": "653c935240e9f39315b8f38bce86aefcdc4a9ac39b168882b7b325039cc78284",
+  "late_design_sha256": "57df5a0e2a5c441ceb37cde2e312e2c6abbf22b291322a03a5db1de283fa6249",
+  "source_function_sha256": "0cabc8dc2f7ee1078bec7d8b1a9c13cbf9414f47fa34cb21649e5f5b6b9b7b47",
+  "question": "Apply the existing late conditional eligibility function to all three archived H100 native workers. Include every active first-canvas step in appearance counts. Record exact ten-token sampled/emitted/fully accepted spans anywhere, at terminal registered rows, and in a parseable matching function. Record rows, first steps, active horizon, native stop, terminal span, ability to reserve six tokens, and first eligible active authorized step 9–32. Keep repeated workers of one prompt separate. No intervention is applied."
+}

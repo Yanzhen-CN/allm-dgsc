@@ -1,0 +1,428 @@
+{
+  "plan_sha256": "f56a462f31252fbee2ed59db27eb1a09953330331b07e3e6793304dbd9cc151e",
+  "script_sha256": "a7cc84d78617e5258f508974a1fe1632ff72f3a0f37189f3530f6c28049f63d6",
+  "tokenizer_sha256": "9f318ac4dc02f8580e3f65ff0b37286e7c3d1e5d664737bb2c8ca812b5453162",
+  "native_sources": {
+    "process_1": {
+      "events": "90ab00a2e111f9e2ffc1b9ab23e995633e8a3efb3f527b7ef7d644b940060edc",
+      "native_tokens": "0cb2a45cfd9fa148bf303c05f73d89566621869f1ffae66784c2ab9bfa322370",
+      "gate": "6d3a3d99b38791b58c3d853a2b526daea7f88822a89de89c3b18b5da4ed4d21f",
+      "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-paired-quote-20261202-084108/job-14229213/process_1/attempts/1796221273316378554-3334515/mbpp_gate"
+    },
+    "process_2": {
+      "events": "351846947cb4b680b2f9b883d6e40c3b83c5cbb6f45d1d61122e197f30e4a087",
+      "native_tokens": "2154c9d4d1f654c6b25d7cbb948f9e9866620e9af303b3ddf50220b4ddbc98d6",
+      "gate": "3d01a6c623299f17bd035286bd659cdbebf5c895ad70901715b8ff1d18b4a12a",
+      "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-paired-quote-20261202-084108/job-14229213/process_2/attempts/1796222350219135219-3347236/mbpp_gate"
+    },
+    "process_3": {
+      "events": "351846947cb4b680b2f9b883d6e40c3b83c5cbb6f45d1d61122e197f30e4a087",
+      "native_tokens": "2154c9d4d1f654c6b25d7cbb948f9e9866620e9af303b3ddf50220b4ddbc98d6",
+      "gate": "099ab5ba9b6989a03abf71d05173d7767a6666959376d69637ba435efb7b043c",
+      "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-paired-quote-20261202-084108/job-14229213/process_3/attempts/1796223378079100630-3359559/mbpp_gate"
+    }
+  },
+  "processes": {
+    "process_1": {
+      "mbpp:133": {
+        "function": "sum_negatenum",
+        "focus_active_at_step_2": true,
+        "terminal_step": 20,
+        "counts": {
+          "repeated_bindings": 1,
+          "single_token_bindings": 1,
+          "distance_controls_available": 1,
+          "active_and_binder_unaccepted": 1
+        },
+        "structural": [
+          {
+            "function": "sum_negatenum",
+            "name": "num",
+            "binder": 78,
+            "uses": [
+              76,
+              82
+            ],
+            "mirrors": [
+              80,
+              74
+            ],
+            "all_uses": [
+              76,
+              82
+            ]
+          }
+        ],
+        "eligible": [],
+        "native_endpoint_reason": "adaptive"
+      },
+      "mbpp:464": {
+        "function": "check_value",
+        "focus_active_at_step_2": true,
+        "terminal_step": 24,
+        "counts": {},
+        "structural": [],
+        "eligible": [],
+        "native_endpoint_reason": "adaptive"
+      },
+      "mbpp:277": {
+        "function": "dict_filter",
+        "focus_active_at_step_2": true,
+        "terminal_step": 7,
+        "counts": {
+          "repeated_bindings": 1,
+          "single_token_bindings": 1,
+          "distance_controls_available": 1,
+          "active_and_binder_unaccepted": 1,
+          "original_binder_supported": 1,
+          "supported_binding_and_alternative": 1
+        },
+        "structural": [
+          {
+            "function": "dict_filter",
+            "name": "v",
+            "binder": 53,
+            "uses": [
+              49,
+              60
+            ],
+            "mirrors": [
+              57,
+              46
+            ],
+            "all_uses": [
+              49,
+              60
+            ]
+          }
+        ],
+        "eligible": [
+          {
+            "function": "dict_filter",
+            "name": "v",
+            "binder": 53,
+            "uses": [
+              49,
+              60
+            ],
+            "mirrors": [
+              57,
+              46
+            ],
+            "all_uses": [
+              49,
+              60
+            ],
+            "alternative": "value",
+            "score": 0.028559833765029907,
+            "support_by_use": [
+              0.028559833765029907,
+              0.024489635601639748
+            ],
+            "original_mass": [
+              0.028559833765029907,
+              0.1489800214767456,
+              0.024489635601639748
+            ],
+            "alternative_mass": [
+              0.1306527745909989,
+              0.19176830441574566,
+              0.23527605435810983
+            ]
+          }
+        ],
+        "native_endpoint_reason": "adaptive"
+      },
+      "mbpp:59": {
+        "function": "solve",
+        "focus_active_at_step_2": true,
+        "terminal_step": 48,
+        "counts": {
+          "repeated_bindings": 1,
+          "single_token_bindings": 1
+        },
+        "structural": [],
+        "eligible": [],
+        "native_endpoint_reason": "step_cap"
+      }
+    },
+    "process_2": {
+      "mbpp:133": {
+        "function": "sum_negatenum",
+        "focus_active_at_step_2": true,
+        "terminal_step": 48,
+        "counts": {
+          "repeated_bindings": 1,
+          "single_token_bindings": 1,
+          "distance_controls_available": 1,
+          "active_and_binder_unaccepted": 1
+        },
+        "structural": [
+          {
+            "function": "sum_negatenum",
+            "name": "n",
+            "binder": 79,
+            "uses": [
+              77,
+              83
+            ],
+            "mirrors": [
+              81,
+              75
+            ],
+            "all_uses": [
+              77,
+              83
+            ]
+          }
+        ],
+        "eligible": [],
+        "native_endpoint_reason": "step_cap"
+      },
+      "mbpp:464": {
+        "function": "check_value",
+        "focus_active_at_step_2": true,
+        "terminal_step": 29,
+        "counts": {},
+        "structural": [],
+        "eligible": [],
+        "native_endpoint_reason": "adaptive"
+      },
+      "mbpp:277": {
+        "function": "dict_filter",
+        "focus_active_at_step_2": true,
+        "terminal_step": 7,
+        "counts": {
+          "repeated_bindings": 1,
+          "single_token_bindings": 1,
+          "distance_controls_available": 1,
+          "active_and_binder_unaccepted": 1,
+          "original_binder_supported": 1,
+          "supported_binding_and_alternative": 1
+        },
+        "structural": [
+          {
+            "function": "dict_filter",
+            "name": "v",
+            "binder": 53,
+            "uses": [
+              49,
+              60
+            ],
+            "mirrors": [
+              57,
+              46
+            ],
+            "all_uses": [
+              49,
+              60
+            ]
+          }
+        ],
+        "eligible": [
+          {
+            "function": "dict_filter",
+            "name": "v",
+            "binder": 53,
+            "uses": [
+              49,
+              60
+            ],
+            "mirrors": [
+              57,
+              46
+            ],
+            "all_uses": [
+              49,
+              60
+            ],
+            "alternative": "value",
+            "score": 0.028559833765029907,
+            "support_by_use": [
+              0.028559833765029907,
+              0.024489635601639748
+            ],
+            "original_mass": [
+              0.028559833765029907,
+              0.1489800214767456,
+              0.024489635601639748
+            ],
+            "alternative_mass": [
+              0.1306527745909989,
+              0.19176830441574566,
+              0.23527605435810983
+            ]
+          }
+        ],
+        "native_endpoint_reason": "adaptive"
+      },
+      "mbpp:59": {
+        "reason": "no complete function",
+        "counts": {},
+        "eligible": [],
+        "terminal_step": 48,
+        "native_endpoint_reason": "step_cap"
+      }
+    },
+    "process_3": {
+      "mbpp:133": {
+        "function": "sum_negatenum",
+        "focus_active_at_step_2": true,
+        "terminal_step": 48,
+        "counts": {
+          "repeated_bindings": 1,
+          "single_token_bindings": 1,
+          "distance_controls_available": 1,
+          "active_and_binder_unaccepted": 1
+        },
+        "structural": [
+          {
+            "function": "sum_negatenum",
+            "name": "n",
+            "binder": 79,
+            "uses": [
+              77,
+              83
+            ],
+            "mirrors": [
+              81,
+              75
+            ],
+            "all_uses": [
+              77,
+              83
+            ]
+          }
+        ],
+        "eligible": [],
+        "native_endpoint_reason": "step_cap"
+      },
+      "mbpp:464": {
+        "function": "check_value",
+        "focus_active_at_step_2": true,
+        "terminal_step": 29,
+        "counts": {},
+        "structural": [],
+        "eligible": [],
+        "native_endpoint_reason": "adaptive"
+      },
+      "mbpp:277": {
+        "function": "dict_filter",
+        "focus_active_at_step_2": true,
+        "terminal_step": 7,
+        "counts": {
+          "repeated_bindings": 1,
+          "single_token_bindings": 1,
+          "distance_controls_available": 1,
+          "active_and_binder_unaccepted": 1,
+          "original_binder_supported": 1,
+          "supported_binding_and_alternative": 1
+        },
+        "structural": [
+          {
+            "function": "dict_filter",
+            "name": "v",
+            "binder": 53,
+            "uses": [
+              49,
+              60
+            ],
+            "mirrors": [
+              57,
+              46
+            ],
+            "all_uses": [
+              49,
+              60
+            ]
+          }
+        ],
+        "eligible": [
+          {
+            "function": "dict_filter",
+            "name": "v",
+            "binder": 53,
+            "uses": [
+              49,
+              60
+            ],
+            "mirrors": [
+              57,
+              46
+            ],
+            "all_uses": [
+              49,
+              60
+            ],
+            "alternative": "value",
+            "score": 0.028559833765029907,
+            "support_by_use": [
+              0.028559833765029907,
+              0.024489635601639748
+            ],
+            "original_mass": [
+              0.028559833765029907,
+              0.1489800214767456,
+              0.024489635601639748
+            ],
+            "alternative_mass": [
+              0.1306527745909989,
+              0.19176830441574566,
+              0.23527605435810983
+            ]
+          }
+        ],
+        "native_endpoint_reason": "adaptive"
+      },
+      "mbpp:59": {
+        "reason": "no complete function",
+        "counts": {},
+        "eligible": [],
+        "terminal_step": 48,
+        "native_endpoint_reason": "step_cap"
+      }
+    }
+  },
+  "common": {
+    "mbpp:133": [],
+    "mbpp:464": [],
+    "mbpp:277": [
+      {
+        "function": "dict_filter",
+        "name": "v",
+        "binder": 53,
+        "uses": [
+          49,
+          60
+        ],
+        "mirrors": [
+          57,
+          46
+        ],
+        "all_uses": [
+          49,
+          60
+        ],
+        "alternative": "value",
+        "score": 0.028559833765029907,
+        "support_by_use": [
+          0.028559833765029907,
+          0.024489635601639748
+        ],
+        "original_mass": [
+          0.028559833765029907,
+          0.1489800214767456,
+          0.024489635601639748
+        ],
+        "alternative_mass": [
+          0.1306527745909989,
+          0.19176830441574566,
+          0.23527605435810983
+        ],
+        "worst_process_score": 0.028559833765029907
+      }
+    ],
+    "mbpp:59": []
+  },
+  "scope": "Baseline support only. Every window refers to actual first-canvas native output and top-16 predictions."
+}

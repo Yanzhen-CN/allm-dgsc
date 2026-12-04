@@ -1,0 +1,226 @@
+{
+  "created": "2026-12-02T20:10:15.370501-05:00",
+  "job": "14234452",
+  "attempts": {
+    "14232783": {
+      "state": "FAILED",
+      "elapsed": "00:00:39",
+      "start": "2026-12-02T16:33:22",
+      "end": "2026-12-02T16:34:01",
+      "exit_code": "1:0",
+      "node": "ins038",
+      "resources": "billing=16,cpu=16,gres/gpu:l40s=2,gres/gpu=2,mem=80G,node=1",
+      "receipt": "submission-device-l40s-1.json"
+    },
+    "14234452": {
+      "state": "COMPLETED",
+      "elapsed": "01:36:02",
+      "start": "2026-12-02T18:33:07",
+      "end": "2026-12-02T20:09:09",
+      "exit_code": "0:0",
+      "node": "ins085",
+      "resources": "billing=8,cpu=8,gres/gpu:a6000=2,gres/gpu=2,mem=36G,node=1",
+      "receipt": "submission-attempt-2.json"
+    }
+  },
+  "primary": {
+    "primary_1": {
+      "status": "complete",
+      "arms": {
+        "quote": {
+          "status": "skipped",
+          "reason": "no pair met the prespecified stored-dose tolerances",
+          "coherent": null,
+          "native_focus_stop": 6
+        },
+        "lexical": {
+          "status": "skipped",
+          "reason": "no pair met the prespecified stored-dose tolerances",
+          "coherent": null,
+          "native_focus_stop": 6
+        }
+      },
+      "error": null,
+      "weight_loads": 1,
+      "loading_status": "passed",
+      "loading_stage": "native_generation_passed",
+      "original_native_generation": true,
+      "gsm_gate": true,
+      "mbpp_gate": "passed",
+      "mbpp_checks": {
+        "fresh_prefill_full_state_cache_trace_equal": true,
+        "instrumentation_tokens_equal": true,
+        "native_vs_breakpoint_full_batch_tokens_equal": true,
+        "native_vs_breakpoint_all_events_equal": true
+      },
+      "gpus": [
+        {
+          "name": "NVIDIA RTX A6000",
+          "uuid": "GPU-11313e36-3217-6472-dc59-c2c65aca5bdb",
+          "memory.total": "49140",
+          "memory.free": "48536",
+          "driver_version": "575.57.08"
+        },
+        {
+          "name": "NVIDIA RTX A6000",
+          "uuid": "GPU-de39e6d2-e73b-13dd-170c-38cbaad67191",
+          "memory.total": "49140",
+          "memory.free": "48536",
+          "driver_version": "575.57.08"
+        }
+      ]
+    },
+    "primary_2": {
+      "status": "complete",
+      "arms": {
+        "quote": {
+          "status": "skipped",
+          "reason": "no pair met the prespecified stored-dose tolerances",
+          "coherent": null,
+          "native_focus_stop": 6
+        },
+        "lexical": {
+          "status": "skipped",
+          "reason": "no pair met the prespecified stored-dose tolerances",
+          "coherent": null,
+          "native_focus_stop": 6
+        }
+      },
+      "error": null,
+      "weight_loads": 1,
+      "loading_status": "passed",
+      "loading_stage": "native_generation_passed",
+      "original_native_generation": true,
+      "gsm_gate": true,
+      "mbpp_gate": "passed",
+      "mbpp_checks": {
+        "fresh_prefill_full_state_cache_trace_equal": true,
+        "instrumentation_tokens_equal": true,
+        "native_vs_breakpoint_full_batch_tokens_equal": true,
+        "native_vs_breakpoint_all_events_equal": true
+      },
+      "gpus": [
+        {
+          "name": "NVIDIA RTX A6000",
+          "uuid": "GPU-11313e36-3217-6472-dc59-c2c65aca5bdb",
+          "memory.total": "49140",
+          "memory.free": "48536",
+          "driver_version": "575.57.08"
+        },
+        {
+          "name": "NVIDIA RTX A6000",
+          "uuid": "GPU-de39e6d2-e73b-13dd-170c-38cbaad67191",
+          "memory.total": "49140",
+          "memory.free": "48536",
+          "driver_version": "575.57.08"
+        }
+      ]
+    }
+  },
+  "conditional": {
+    "status": "not_triggered",
+    "arms": []
+  },
+  "centered_confirmation": "complete",
+  "centered_reason": null,
+  "centered_sham": {
+    "passed": true,
+    "checks": {
+      "all_steps_and_focus_stop_equal": true,
+      "focus_discrete_equal": true,
+      "step3_unedited_within_tolerance": true,
+      "immediate_tv_within_tolerance": true
+    },
+    "stops": {
+      "baseline": 6,
+      "sham": 6,
+      "repeat_sham": 6
+    },
+    "changed": {
+      "sampled": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "max_step3_unedited_delta": 0.0,
+    "zero_tv": [
+      1.98358760216728e-08,
+      1.5273893958509852e-08
+    ],
+    "full_state_equal": true,
+    "full_events_equal": true,
+    "decoded_equal": true,
+    "repeat_exact": true,
+    "restored": true
+  },
+  "native_pairs": 1,
+  "native_directions": [
+    {
+      "worker": "independent_confirmation",
+      "case": "mbpp:277",
+      "arm": "centered quote",
+      "direction": "right",
+      "anchor": 12234,
+      "positions": "[42, 43]",
+      "request": 0.023164283599822352,
+      "loss": 0.023117966229736237,
+      "gain": 0.023568742566443528,
+      "margin": -0.0001466811319868807,
+      "token_wins_both": 0,
+      "coherent": false,
+      "odd_rms": 0.01952037707557016,
+      "shared_rms": 0.03814014019569453,
+      "native_stop": 6,
+      "baseline_stop": 6,
+      "sampled": 0,
+      "accepted": 0,
+      "canvas": 0,
+      "final_canvas_changed": [],
+      "final_text_equal": true
+    },
+    {
+      "worker": "independent_confirmation",
+      "case": "mbpp:277",
+      "arm": "centered quote",
+      "direction": "left",
+      "anchor": 12234,
+      "positions": "[42, 43]",
+      "request": 0.023164283599822352,
+      "loss": 0.023200398517228608,
+      "gain": 0.023038162466550754,
+      "margin": 0.00015809266670039485,
+      "token_wins_both": 0,
+      "coherent": false,
+      "odd_rms": 0.01952037707557016,
+      "shared_rms": 0.03814014019569453,
+      "native_stop": 6,
+      "baseline_stop": 6,
+      "sampled": 0,
+      "accepted": 1,
+      "canvas": 1,
+      "final_canvas_changed": [],
+      "final_text_equal": true
+    }
+  ],
+  "report_source_sha256": "baf644e8830f6fa65e2feb80ed4b8d7479bb25a1168eb3b2a012320ce0ec08b0"
+}

@@ -1,0 +1,205 @@
+{
+  "t2_quote_half": {
+    "status": "complete",
+    "revalidated": true,
+    "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-r6000-14034065/batch",
+    "checks": {
+      "baseline_vs_noop": {
+        "observed_trace_equal": true,
+        "exported_focus_npz_equal": true,
+        "recorder_csv_bytes_equal": true,
+        "decoded_canvas_equal": true
+      },
+      "forward_vs_repeat_forward": {
+        "observed_trace_equal": true,
+        "exported_focus_npz_equal": true,
+        "recorder_csv_bytes_equal": true,
+        "decoded_canvas_equal": true
+      }
+    },
+    "observed_followups": {
+      "baseline": 4,
+      "noop": 4,
+      "forward": 4,
+      "reverse": 5,
+      "repeat_forward": 4
+    },
+    "native_focus_stop": {
+      "baseline": 6,
+      "noop": 6,
+      "forward": 6,
+      "reverse": 7,
+      "repeat_forward": 6
+    },
+    "probe_report_sha256": "eaabc872029b84777b3b34c604ab7b831e2b37d14c849bebd715259dcbfa0718"
+  },
+  "t2_return_half": {
+    "status": "complete",
+    "revalidated": true,
+    "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-r6000-14034065/batch",
+    "checks": {
+      "baseline_vs_noop": {
+        "observed_trace_equal": true,
+        "exported_focus_npz_equal": true,
+        "recorder_csv_bytes_equal": true,
+        "decoded_canvas_equal": true
+      },
+      "forward_vs_repeat_forward": {
+        "observed_trace_equal": true,
+        "exported_focus_npz_equal": true,
+        "recorder_csv_bytes_equal": true,
+        "decoded_canvas_equal": true
+      }
+    },
+    "observed_followups": {
+      "baseline": 4,
+      "noop": 4,
+      "forward": 4,
+      "reverse": 5,
+      "repeat_forward": 4
+    },
+    "native_focus_stop": {
+      "baseline": 6,
+      "noop": 6,
+      "forward": 6,
+      "reverse": 7,
+      "repeat_forward": 6
+    },
+    "probe_report_sha256": "83116bde0b50515ae0d7850f4460ce912ef88fab58fb4f93c8e9da6b4f5b712d"
+  },
+  "t4_quote_half": {
+    "status": "skipped",
+    "original_record": {
+      "status": "skipped",
+      "reused": true,
+      "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-r6000-14034065/batch",
+      "eligibility": {
+        "completed_step": 4,
+        "requested_step": 4,
+        "active": true,
+        "thresholds": {
+          "source_min": 0.01,
+          "target_min": 0.01
+        },
+        "eligible": false,
+        "reasons": [
+          "source_min threshold not met",
+          "target_min threshold not met"
+        ],
+        "finite_anchor_logits": true,
+        "anchor_probabilities": [
+          5.547519241784989e-10,
+          3.9789557998137796e-12
+        ],
+        "canvas_token_ids": [
+          2060,
+          642
+        ],
+        "anchor_present_on_canvas": false
+      },
+      "output_path": "attempts/1795229003089921328-2969851/items/t4_quote_half"
+    }
+  },
+  "t4_return_half": {
+    "status": "complete",
+    "revalidated": true,
+    "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-r6000-14034065/batch",
+    "checks": {
+      "baseline_vs_noop": {
+        "observed_trace_equal": true,
+        "exported_focus_npz_equal": true,
+        "recorder_csv_bytes_equal": true,
+        "decoded_canvas_equal": true
+      },
+      "forward_vs_repeat_forward": {
+        "observed_trace_equal": true,
+        "exported_focus_npz_equal": true,
+        "recorder_csv_bytes_equal": true,
+        "decoded_canvas_equal": true
+      }
+    },
+    "observed_followups": {
+      "baseline": 2,
+      "noop": 2,
+      "forward": 2,
+      "reverse": 2,
+      "repeat_forward": 2
+    },
+    "native_focus_stop": {
+      "baseline": 6,
+      "noop": 6,
+      "forward": 6,
+      "reverse": 6,
+      "repeat_forward": 6
+    },
+    "probe_report_sha256": "90aac52bfcb0f28c632c2e4dda05363fa1b241ec048c9dadddbbd3fbec917107"
+  },
+  "t2_quote_full": {
+    "status": "complete",
+    "revalidated": true,
+    "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-recovery-h100-14048218/recovery/quote_full_fresh",
+    "checks": {
+      "baseline_vs_noop": {
+        "observed_trace_equal": true,
+        "exported_focus_npz_equal": true,
+        "recorder_csv_bytes_equal": true,
+        "decoded_canvas_equal": true
+      },
+      "forward_vs_repeat_forward": {
+        "observed_trace_equal": true,
+        "exported_focus_npz_equal": true,
+        "recorder_csv_bytes_equal": true,
+        "decoded_canvas_equal": true
+      }
+    },
+    "observed_followups": {
+      "baseline": 5,
+      "noop": 5,
+      "forward": 4,
+      "reverse": 4,
+      "repeat_forward": 4
+    },
+    "native_focus_stop": {
+      "baseline": 7,
+      "noop": 7,
+      "forward": 6,
+      "reverse": 6,
+      "repeat_forward": 6
+    },
+    "probe_report_sha256": "c8882022d75ec4c3ad4d33078f843a2f5449b70aba173d097e81821406842b1f"
+  },
+  "t2_return_full": {
+    "status": "complete",
+    "revalidated": true,
+    "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-recovery-h100-14048218/recovery/return_full_released",
+    "checks": {
+      "baseline_vs_noop": {
+        "observed_trace_equal": true,
+        "exported_focus_npz_equal": true,
+        "recorder_csv_bytes_equal": true,
+        "decoded_canvas_equal": true
+      },
+      "forward_vs_repeat_forward": {
+        "observed_trace_equal": true,
+        "exported_focus_npz_equal": true,
+        "recorder_csv_bytes_equal": true,
+        "decoded_canvas_equal": true
+      }
+    },
+    "observed_followups": {
+      "baseline": 5,
+      "noop": 5,
+      "forward": 4,
+      "reverse": 4,
+      "repeat_forward": 4
+    },
+    "native_focus_stop": {
+      "baseline": 7,
+      "noop": 7,
+      "forward": 6,
+      "reverse": 6,
+      "repeat_forward": 6
+    },
+    "probe_report_sha256": "c830e95544a1c21e94953b68c934398215422a60efefb8c2330ac7423cbf394b"
+  }
+}

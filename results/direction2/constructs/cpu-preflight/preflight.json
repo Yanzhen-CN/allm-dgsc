@@ -1,0 +1,648 @@
+{
+  "fixture_inputs": {
+    "clip_low": {
+      "scaffold": {
+        "text": "```python\ndef clip_low(x):\n    y = x\n    if y < 0:\n        y = 0\n    spare = 0\n    return y\n```",
+        "structure": {
+          "parsed": true,
+          "block": true,
+          "declaration": false,
+          "declaration_immediately_before": false,
+          "source": "def clip_low(x):\n    y = x\n    if y < 0:\n        y = 0\n    spare = 0\n    return y\n"
+        },
+        "geometry": {
+          "source_correct": 14,
+          "destination_correct": 5,
+          "declaration_correct": 1,
+          "source_exact": true,
+          "destination_exact": false,
+          "declaration_exact": false,
+          "joint_exact": false,
+          "block_tokens": 14,
+          "declaration_tokens": 6
+        },
+        "tests": "passed",
+        "changed_rows": []
+      },
+      "self_copy": {
+        "text": "```python\ndef clip_low(x):\n    y = x\n    if y < 0:\n        y = 0\n    spare = 0\n    return y\n```",
+        "structure": {
+          "parsed": true,
+          "block": true,
+          "declaration": false,
+          "declaration_immediately_before": false,
+          "source": "def clip_low(x):\n    y = x\n    if y < 0:\n        y = 0\n    spare = 0\n    return y\n"
+        },
+        "geometry": {
+          "source_correct": 14,
+          "destination_correct": 5,
+          "declaration_correct": 1,
+          "source_exact": true,
+          "destination_exact": false,
+          "declaration_exact": false,
+          "joint_exact": false,
+          "block_tokens": 14,
+          "declaration_tokens": 6
+        },
+        "tests": "passed",
+        "changed_rows": []
+      },
+      "block_only": {
+        "text": "```python\ndef clip_low(x):\n    y = x\n    if y < 0    if y < 0:\n        y = 0\n    return y\n```",
+        "structure": {
+          "parsed": false,
+          "block": false,
+          "declaration": false,
+          "declaration_immediately_before": false,
+          "source": null
+        },
+        "geometry": {
+          "source_correct": 7,
+          "destination_correct": 14,
+          "declaration_correct": 1,
+          "source_exact": false,
+          "destination_exact": true,
+          "declaration_exact": false,
+          "joint_exact": false,
+          "block_tokens": 14,
+          "declaration_tokens": 6
+        },
+        "tests": "no complete target function",
+        "changed_rows": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          30,
+          31
+        ]
+      },
+      "declaration_only": {
+        "text": "```python\ndef clip_low(x):\n    y = x\n    dummy = 0\n:\n        y = 0\n    spare = 0\n    return y\n```",
+        "structure": {
+          "parsed": true,
+          "block": false,
+          "declaration": true,
+          "declaration_immediately_before": false,
+          "source": "def clip_low(x):\n    y = x\n    dummy = 0\n"
+        },
+        "geometry": {
+          "source_correct": 9,
+          "destination_correct": 5,
+          "declaration_correct": 6,
+          "source_exact": false,
+          "destination_exact": false,
+          "declaration_exact": true,
+          "joint_exact": false,
+          "block_tokens": 14,
+          "declaration_tokens": 6
+        },
+        "tests": "failed",
+        "changed_rows": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      "keyword_and_declaration": {
+        "text": "```python\ndef clip_low(x):\n    y = x\n    dummy = 0\n:if        y = 0\n    spare = 0\n    return y\n```",
+        "structure": {
+          "parsed": true,
+          "block": false,
+          "declaration": true,
+          "declaration_immediately_before": false,
+          "source": "def clip_low(x):\n    y = x\n    dummy = 0\n"
+        },
+        "geometry": {
+          "source_correct": 8,
+          "destination_correct": 6,
+          "declaration_correct": 6,
+          "source_exact": false,
+          "destination_exact": false,
+          "declaration_exact": true,
+          "joint_exact": false,
+          "block_tokens": 14,
+          "declaration_tokens": 6
+        },
+        "tests": "failed",
+        "changed_rows": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          23
+        ]
+      },
+      "block_and_declaration": {
+        "text": "```python\ndef clip_low(x):\n    y = x\n    dummy = 0\n    if y < 0:\n        y = 0\n    return y\n```",
+        "structure": {
+          "parsed": true,
+          "block": true,
+          "declaration": true,
+          "declaration_immediately_before": true,
+          "source": "def clip_low(x):\n    y = x\n    dummy = 0\n    if y < 0:\n        y = 0\n    return y\n"
+        },
+        "geometry": {
+          "source_correct": 2,
+          "destination_correct": 14,
+          "declaration_correct": 6,
+          "source_exact": false,
+          "destination_exact": true,
+          "declaration_exact": true,
+          "joint_exact": true,
+          "block_tokens": 14,
+          "declaration_tokens": 6
+        },
+        "tests": "passed",
+        "changed_rows": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          30,
+          31
+        ]
+      },
+      "repeat_combined": {
+        "text": "```python\ndef clip_low(x):\n    y = x\n    dummy = 0\n    if y < 0:\n        y = 0\n    return y\n```",
+        "structure": {
+          "parsed": true,
+          "block": true,
+          "declaration": true,
+          "declaration_immediately_before": true,
+          "source": "def clip_low(x):\n    y = x\n    dummy = 0\n    if y < 0:\n        y = 0\n    return y\n"
+        },
+        "geometry": {
+          "source_correct": 2,
+          "destination_correct": 14,
+          "declaration_correct": 6,
+          "source_exact": false,
+          "destination_exact": true,
+          "declaration_exact": true,
+          "joint_exact": true,
+          "block_tokens": 14,
+          "declaration_tokens": 6
+        },
+        "tests": "passed",
+        "changed_rows": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          30,
+          31
+        ]
+      }
+    },
+    "clip_high": {
+      "scaffold": {
+        "text": "```python\ndef clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n```",
+        "structure": {
+          "parsed": true,
+          "block": true,
+          "declaration": false,
+          "declaration_immediately_before": false,
+          "source": "def clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n"
+        },
+        "geometry": {
+          "source_correct": 12,
+          "destination_correct": 2,
+          "declaration_correct": 1,
+          "source_exact": true,
+          "destination_exact": false,
+          "declaration_exact": false,
+          "joint_exact": false,
+          "block_tokens": 12,
+          "declaration_tokens": 6
+        },
+        "tests": "passed",
+        "changed_rows": []
+      },
+      "self_copy": {
+        "text": "```python\ndef clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n```",
+        "structure": {
+          "parsed": true,
+          "block": true,
+          "declaration": false,
+          "declaration_immediately_before": false,
+          "source": "def clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n"
+        },
+        "geometry": {
+          "source_correct": 12,
+          "destination_correct": 2,
+          "declaration_correct": 1,
+          "source_exact": true,
+          "destination_exact": false,
+          "declaration_exact": false,
+          "joint_exact": false,
+          "block_tokens": 12,
+          "declaration_tokens": 6
+        },
+        "tests": "passed",
+        "changed_rows": []
+      },
+      "block_only": {
+        "text": "```python\ndef clip_high(x, limit):\n    y = x\n    if y > limit:    if y > limit:\n        y = limit\n    return y\n```",
+        "structure": {
+          "parsed": false,
+          "block": false,
+          "declaration": false,
+          "declaration_immediately_before": false,
+          "source": null
+        },
+        "geometry": {
+          "source_correct": 7,
+          "destination_correct": 12,
+          "declaration_correct": 1,
+          "source_exact": false,
+          "destination_exact": true,
+          "declaration_exact": false,
+          "joint_exact": false,
+          "block_tokens": 12,
+          "declaration_tokens": 6
+        },
+        "tests": "no complete target function",
+        "changed_rows": [
+          24,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      "declaration_only": {
+        "text": "```python\ndef clip_high(x, limit):\n    y = x\n    dummy = 0\n\n        y = limit\n    spare = 0\n    return y\n```",
+        "structure": {
+          "parsed": false,
+          "block": false,
+          "declaration": false,
+          "declaration_immediately_before": false,
+          "source": null
+        },
+        "geometry": {
+          "source_correct": 7,
+          "destination_correct": 2,
+          "declaration_correct": 6,
+          "source_exact": false,
+          "destination_exact": false,
+          "declaration_exact": true,
+          "joint_exact": false,
+          "block_tokens": 12,
+          "declaration_tokens": 6
+        },
+        "tests": "no complete target function",
+        "changed_rows": [
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      "keyword_and_declaration": {
+        "text": "```python\ndef clip_high(x, limit):\n    y = x\n    dummy = 0\n\nify = limit\n    spare = 0\n    return y\n```",
+        "structure": {
+          "parsed": true,
+          "block": false,
+          "declaration": true,
+          "declaration_immediately_before": false,
+          "source": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n"
+        },
+        "geometry": {
+          "source_correct": 6,
+          "destination_correct": 3,
+          "declaration_correct": 6,
+          "source_exact": false,
+          "destination_exact": false,
+          "declaration_exact": true,
+          "joint_exact": false,
+          "block_tokens": 12,
+          "declaration_tokens": 6
+        },
+        "tests": "failed",
+        "changed_rows": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          25
+        ]
+      },
+      "block_and_declaration": {
+        "text": "```python\ndef clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n```",
+        "structure": {
+          "parsed": true,
+          "block": true,
+          "declaration": true,
+          "declaration_immediately_before": true,
+          "source": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n"
+        },
+        "geometry": {
+          "source_correct": 2,
+          "destination_correct": 12,
+          "declaration_correct": 6,
+          "source_exact": false,
+          "destination_exact": true,
+          "declaration_exact": true,
+          "joint_exact": true,
+          "block_tokens": 12,
+          "declaration_tokens": 6
+        },
+        "tests": "passed",
+        "changed_rows": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      "repeat_combined": {
+        "text": "```python\ndef clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n```",
+        "structure": {
+          "parsed": true,
+          "block": true,
+          "declaration": true,
+          "declaration_immediately_before": true,
+          "source": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n"
+        },
+        "geometry": {
+          "source_correct": 2,
+          "destination_correct": 12,
+          "declaration_correct": 6,
+          "source_exact": false,
+          "destination_exact": true,
+          "declaration_exact": true,
+          "joint_exact": true,
+          "block_tokens": 12,
+          "declaration_tokens": 6
+        },
+        "tests": "passed",
+        "changed_rows": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    }
+  },
+  "archive": [
+    {
+      "case": "mbpp:133",
+      "terminal_function": "sum_negatenum",
+      "steps": [
+        {
+          "step": 2,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 3,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 4,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 5,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 6,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 7,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 8,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "case": "mbpp:464",
+      "terminal_function": "check_value",
+      "steps": [
+        {
+          "step": 2,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 3,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 4,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 5,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 6,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 7,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 8,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "case": "mbpp:277",
+      "terminal_function": "dict_filter",
+      "steps": [
+        {
+          "step": 2,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 3,
+          "reason": "current named function unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 4,
+          "reason": "opening code fence unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 5,
+          "reason": "opening code fence unavailable",
+          "eligible": false,
+          "source": null,
+          "block_tokens": null
+        },
+        {
+          "step": 6,
+          "reason": "focus already stopped"
+        },
+        {
+          "step": 7,
+          "reason": "focus already stopped"
+        },
+        {
+          "step": 8,
+          "reason": "focus already stopped"
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "case": "mbpp:59",
+      "terminal_function": null,
+      "steps": [
+        {
+          "step": 2,
+          "reason": "no complete terminal function"
+        },
+        {
+          "step": 3,
+          "reason": "no complete terminal function"
+        },
+        {
+          "step": 4,
+          "reason": "no complete terminal function"
+        },
+        {
+          "step": 5,
+          "reason": "no complete terminal function"
+        },
+        {
+          "step": 6,
+          "reason": "no complete terminal function"
+        },
+        {
+          "step": 7,
+          "reason": "no complete terminal function"
+        },
+        {
+          "step": 8,
+          "reason": "no complete terminal function"
+        }
+      ],
+      "eligible": false
+    }
+  ],
+  "input_hashes": {
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/mbpp-277/case.json": "3835184d0f178294e773dc71816f7e51370e18e7e3a7ba42c416bdbe5e9970dd",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/mbpp-277/mbpp_gate/gate.json": "acb7575d18e811827c178c01312856090ac88769cc29864bbec05e16729c3f7c",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/mbpp-277/mbpp_gate/native_tokens.npy": "726e356a130792014eefc11ca06c5fdb9154fac997ec3130816c1051804b845a",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/mbpp-277/mbpp_gate/native_events.npz": "16cfd7cc3f4c0ef5eb3f51b6c526547abf0b8d54f27d1015be311bff82716267",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/mbpp-277/mbpp_gate/traced_native_tokens.npy": "726e356a130792014eefc11ca06c5fdb9154fac997ec3130816c1051804b845a",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/mbpp-277/mbpp_gate/debugger_tokens.npy": "6b9ddd4738057d171be4063fe50276891cfccbb6c5dfb81b06cebc44278039db",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/mbpp-277/mbpp_gate/debugger_events.npz": "31719fef01d7781b0f136c7c7533fb86f3e0b9b1f1e5f0aa73a331f23e241468"
+  },
+  "tokenizer_sha256": "9f318ac4dc02f8580e3f65ff0b37286e7c3d1e5d664737bb2c8ca812b5453162",
+  "cases": 4,
+  "eligible_cases": 0,
+  "scope": "CPU tests of the imposed inputs; archival screen uses only unchanged historical MBPP outputs."
+}

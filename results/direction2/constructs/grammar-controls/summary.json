@@ -1,0 +1,289 @@
+{
+  "plan_sha256": "8095efe49b57dadb3c2e2acd056133cd65726bee2d61a5182e63840fed8238cd",
+  "code_sha256": "02f9817ee0c3bdc3004bd61638b8bad0f314497682d6b1fda61dd5e9354df262",
+  "table_sha256": "c44d37bf12a8b20d4b656d5e9a6a70183f5a93e0e118190ba5ad44f3f0c6c8ec",
+  "cases": {
+    "clip_low": {
+      "whole": {
+        "block": "    if y < 0:\n        y = 0\n",
+        "tokens": [
+          140,
+          584,
+          570,
+          655,
+          236743,
+          236771,
+          236787,
+          107,
+          144,
+          236762,
+          578,
+          236743,
+          236771,
+          107
+        ],
+        "block_width": 14,
+        "same_layout": true,
+        "same_token_multiset": true,
+        "examples": [
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "changed_rows": 14,
+        "same_changed_positions": true,
+        "norm": 8.24073382574251,
+        "signed_relative_norm_error": 0.0,
+        "differing_whole_positions": [],
+        "qualified": true
+      },
+      "equivalent": {
+        "block": "    if 0 > y:\n        y = 0\n",
+        "tokens": [
+          140,
+          584,
+          236743,
+          236771,
+          1890,
+          570,
+          236787,
+          107,
+          144,
+          236762,
+          578,
+          236743,
+          236771,
+          107
+        ],
+        "block_width": 14,
+        "same_layout": true,
+        "same_token_multiset": false,
+        "examples": [
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "changed_rows": 14,
+        "same_changed_positions": true,
+        "norm": 8.115122490679298,
+        "signed_relative_norm_error": -0.015242736595960142,
+        "differing_whole_positions": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "qualified": true
+      },
+      "wrong_operand_order": {
+        "block": "    if 0 < y:\n        y = 0\n",
+        "tokens": [
+          140,
+          584,
+          236743,
+          236771,
+          655,
+          570,
+          236787,
+          107,
+          144,
+          236762,
+          578,
+          236743,
+          236771,
+          107
+        ],
+        "block_width": 14,
+        "same_layout": true,
+        "same_token_multiset": true,
+        "examples": [
+          "failed",
+          "passed",
+          "failed"
+        ],
+        "changed_rows": 14,
+        "same_changed_positions": true,
+        "norm": 8.138809629220994,
+        "signed_relative_norm_error": -0.012368339844095407,
+        "differing_whole_positions": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "qualified": true
+      },
+      "wrong_comparison": {
+        "block": "    if y > 0:\n        y = 0\n",
+        "tokens": [
+          140,
+          584,
+          570,
+          1890,
+          236743,
+          236771,
+          236787,
+          107,
+          144,
+          236762,
+          578,
+          236743,
+          236771,
+          107
+        ],
+        "block_width": 14,
+        "same_layout": true,
+        "same_token_multiset": false,
+        "examples": [
+          "failed",
+          "passed",
+          "failed"
+        ],
+        "changed_rows": 14,
+        "same_changed_positions": true,
+        "norm": 8.221980684643011,
+        "signed_relative_norm_error": -0.0022756639755694146,
+        "differing_whole_positions": [
+          25
+        ],
+        "qualified": true
+      }
+    },
+    "clip_high": {
+      "whole": {
+        "block": "    if y > limit:\n        y = limit\n",
+        "tokens": [
+          140,
+          584,
+          570,
+          1890,
+          4576,
+          236787,
+          107,
+          144,
+          236762,
+          578,
+          4576,
+          107
+        ],
+        "block_width": 12,
+        "same_layout": true,
+        "same_token_multiset": true,
+        "examples": [
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "changed_rows": 15,
+        "same_changed_positions": true,
+        "norm": 8.60896600361184,
+        "signed_relative_norm_error": 0.0,
+        "differing_whole_positions": [],
+        "qualified": true
+      },
+      "equivalent": {
+        "block": "    if limit < y:\n        y = limit\n",
+        "tokens": [
+          140,
+          584,
+          4576,
+          655,
+          570,
+          236787,
+          107,
+          144,
+          236762,
+          578,
+          4576,
+          107
+        ],
+        "block_width": 12,
+        "same_layout": true,
+        "same_token_multiset": false,
+        "examples": [
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "changed_rows": 16,
+        "same_changed_positions": false,
+        "norm": 9.194928790291033,
+        "signed_relative_norm_error": 0.0680642467903063,
+        "differing_whole_positions": [
+          26,
+          27,
+          28
+        ],
+        "qualified": false
+      },
+      "wrong_operand_order": {
+        "block": "    if limit > y:\n        y = limit\n",
+        "tokens": [
+          140,
+          584,
+          4576,
+          1890,
+          570,
+          236787,
+          107,
+          144,
+          236762,
+          578,
+          4576,
+          107
+        ],
+        "block_width": 12,
+        "same_layout": true,
+        "same_token_multiset": true,
+        "examples": [
+          "failed",
+          "failed",
+          "failed"
+        ],
+        "changed_rows": 16,
+        "same_changed_positions": false,
+        "norm": 9.17396895114386,
+        "signed_relative_norm_error": 0.06562959445942465,
+        "differing_whole_positions": [
+          26,
+          28
+        ],
+        "qualified": false
+      },
+      "wrong_comparison": {
+        "block": "    if y < limit:\n        y = limit\n",
+        "tokens": [
+          140,
+          584,
+          570,
+          655,
+          4576,
+          236787,
+          107,
+          144,
+          236762,
+          578,
+          4576,
+          107
+        ],
+        "block_width": 12,
+        "same_layout": true,
+        "same_token_multiset": false,
+        "examples": [
+          "failed",
+          "failed",
+          "failed"
+        ],
+        "changed_rows": 15,
+        "same_changed_positions": true,
+        "norm": 8.631297978480166,
+        "signed_relative_norm_error": 0.0025940368284596196,
+        "differing_whole_positions": [
+          27
+        ],
+        "qualified": true
+      }
+    }
+  },
+  "scope": "Prepared inputs, native token embeddings and fixed functional examples."
+}

@@ -1,0 +1,20 @@
+{
+  "protocol": "direction2-dose-matched-v1",
+  "previous_study": "outputs/direction2-paired-quote-20261202-084108",
+  "pilot": "configs/direction2_pilot.json",
+  "primary_case": "mbpp:277",
+  "primary_processes": 2,
+  "step": 2,
+  "horizon": 5,
+  "arms": ["quote", "lexical"],
+  "quote": {"source": 42, "token": 12234, "neighbors": [2060, 642, 107], "min_anchor_probability": 0.01},
+  "lexical": {"search_rows": [36, 49], "min_anchor_probability": 0.025, "identifier_min_length": 2, "neighbors": 3},
+  "dose": {"ceiling": 0.1, "capacity_fraction": 0.8, "grid_min": 0.7, "grid_max": 1.3, "grid_size": 65, "between_tolerance_fraction": 0.05, "target_tolerance_fraction": 0.10, "absolute_tolerance_floor": 0.0005},
+  "score": {"center_offsets": [-5, -4, -3, -2, 3, 4, 5, 6], "tie_tolerance": 1e-12},
+  "conditional_cases": ["mbpp:248", "mbpp:445"],
+  "advance_rule": "For an arm, both primary processes must be eligible and pass every control. In each process both pooled margins must favor the requested direction and at least two of three individual neighbor tokens must favor the requested direction in both branches. Only qualifying arms proceed to the two fixed independent prompts. Both prompts must qualify to support a larger replication. Ineligible and time-censored units remain visible.",
+  "scope": "SC-only, native first canvas. Each directional stimulus is the repeated forward arm of its own five-branch probe. Both probes start at the same breakpoint. The two incidental reverse branches have unmatched doses and are auxiliary controls.",
+  "start": "2026-12-02T14:51:32-05:00",
+  "gpu_deadline": "2026-12-02T20:35:00-05:00",
+  "report_deadline": "2026-12-02T20:50:00-05:00"
+}

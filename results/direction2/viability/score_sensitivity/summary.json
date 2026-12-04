@@ -1,0 +1,137 @@
+{
+  "ordered_comparisons": [
+    {
+      "fraction": 0,
+      "comparisons": 6,
+      "detected": 0,
+      "pooled": 0
+    },
+    {
+      "fraction": 0.01,
+      "comparisons": 6,
+      "detected": 6,
+      "pooled": 6
+    },
+    {
+      "fraction": 0.025,
+      "comparisons": 6,
+      "detected": 6,
+      "pooled": 6
+    },
+    {
+      "fraction": 0.05,
+      "comparisons": 6,
+      "detected": 6,
+      "pooled": 6
+    },
+    {
+      "fraction": 0.1,
+      "comparisons": 6,
+      "detected": 6,
+      "pooled": 6
+    },
+    {
+      "fraction": 0.2,
+      "comparisons": 6,
+      "detected": 6,
+      "pooled": 6
+    },
+    {
+      "fraction": 0.35,
+      "comparisons": 6,
+      "detected": 6,
+      "pooled": 6
+    },
+    {
+      "fraction": 0.5,
+      "comparisons": 6,
+      "detected": 6,
+      "pooled": 6
+    },
+    {
+      "fraction": 1.0,
+      "comparisons": 6,
+      "detected": 6,
+      "pooled": 6
+    }
+  ],
+  "real": [
+    {
+      "probe": "prior_process_1",
+      "odd_to_ideal_shift_slope": 0.00037184163072711066,
+      "odd_energy_aligned_with_gradient": 1.3684176270820465e-05,
+      "shared_rms": 0.023923894323031634,
+      "odd_rms": 0.019113046207922715
+    },
+    {
+      "probe": "prior_process_2",
+      "odd_to_ideal_shift_slope": 0.001360471015772485,
+      "odd_energy_aligned_with_gradient": 0.00019261569536196155,
+      "shared_rms": 0.02326972138810463,
+      "odd_rms": 0.018639089169930723
+    },
+    {
+      "probe": "prior_process_3",
+      "odd_to_ideal_shift_slope": 0.001360471015772485,
+      "odd_energy_aligned_with_gradient": 0.00019261569536196155,
+      "shared_rms": 0.02326972138810463,
+      "odd_rms": 0.018639089169930723
+    },
+    {
+      "probe": "pilot_t2_quote_half",
+      "odd_to_ideal_shift_slope": 2.6503069953747625e-05,
+      "odd_energy_aligned_with_gradient": 0.00039351968734621613,
+      "shared_rms": 0.00020977509669296168,
+      "odd_rms": 0.00019263944251936136
+    },
+    {
+      "probe": "pilot_t2_return_half",
+      "odd_to_ideal_shift_slope": 1.1443003746845862e-05,
+      "odd_energy_aligned_with_gradient": 0.003242455612620225,
+      "shared_rms": 0.0001351413818338985,
+      "odd_rms": 4.0992366460243955e-05
+    },
+    {
+      "probe": "pilot_t4_return_half",
+      "odd_to_ideal_shift_slope": 1.0560833721011299e-07,
+      "odd_energy_aligned_with_gradient": 2.252277218249508e-05,
+      "shared_rms": 4.542360352459509e-06,
+      "odd_rms": 4.542360352459633e-06
+    },
+    {
+      "probe": "pilot_t2_quote_full",
+      "odd_to_ideal_shift_slope": 0.001360471015772485,
+      "odd_energy_aligned_with_gradient": 0.00019261569536196155,
+      "shared_rms": 0.02326972138810463,
+      "odd_rms": 0.018639089169930723
+    },
+    {
+      "probe": "pilot_t2_return_full",
+      "odd_to_ideal_shift_slope": -0.0013272724145645999,
+      "odd_energy_aligned_with_gradient": 0.0018338365333478448,
+      "shared_rms": 0.006296090092725893,
+      "odd_rms": 0.005126051861433598
+    },
+    {
+      "probe": "manual_quote_half",
+      "odd_to_ideal_shift_slope": -4.780020454146765e-08,
+      "odd_energy_aligned_with_gradient": 6.347434569727923e-07,
+      "shared_rms": 5.642213718904789e-06,
+      "odd_rms": 8.659199783090688e-06
+    }
+  ],
+  "source_sha256": "94346b341b332b7044c368d690145e2210861a6ac347203eee96c77cfd1f1bc8",
+  "zero_detected": 0,
+  "first_all": 0.01,
+  "self_control": {
+    "0": 0,
+    "0.01": 3,
+    "0.025": 3,
+    "0.05": 3,
+    "0.1": 3,
+    "0.2": 3,
+    "0.35": 3,
+    "0.5": 3,
+    "1.0": 3
+  }
+}

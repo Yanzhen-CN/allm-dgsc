@@ -1,0 +1,39 @@
+{
+  "job": "14245019",
+  "state": "DEADLINE",
+  "workers": {
+    "1": "unstarted",
+    "2": "unstarted"
+  },
+  "validated_units": 0,
+  "observed_branch_steps": 0,
+  "prepared_cases": [],
+  "prepared_measured": 0,
+  "prepared_planned": 4,
+  "distinct_prepared_prompts": 2,
+  "missing_prepared": [
+    [
+      1,
+      "clip_high"
+    ],
+    [
+      1,
+      "clip_low"
+    ],
+    [
+      2,
+      "clip_high"
+    ],
+    [
+      2,
+      "clip_low"
+    ]
+  ],
+  "decision": "No validated prepared-conditional comparison. The intervention question remains open.",
+  "archived_mbpp464_eligible": 0,
+  "archived_mbpp464_processes": 3,
+  "archive_summary_sha256": "ea214f4d56d8766326222ecc8ae4910a55b3dbe70d7d7ffcbc7438531c01c2ce",
+  "summary_sha256": "aa070ca69a78a450d30450cd01c02bc3ec05a82eb2a95f07ffa9d028350587f5",
+  "closure_sha256": "aa6127fc56ff587a74ab6cef8eacf88120d73001bb447b6ec4644239a1a43142",
+  "source_sha256": "a05283ae8060b528751beaaab56cd4e6720541a815c0d96c307433e18f7f7e53"
+}

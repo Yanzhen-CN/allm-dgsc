@@ -1,0 +1,29 @@
+{
+  "protocol": "direction2-paired-quote-v1",
+  "pilot": "configs/direction2_pilot.json",
+  "item": "t2_quote_full",
+  "processes": 3,
+  "launcher": "scripts/direction2_paired_quote.sbatch",
+  "reference_loading": "outputs/direction2-first-step-20261201-221330/job-14224524/loading/loading_validation.json",
+  "previous_freeze": "outputs/direction2-first-step-20261201-221330/frozen.json",
+  "primary_measurement": {
+    "phase": "next_model_prediction",
+    "completed_step": 3,
+    "neighbor_tokens": [2060, 642, 107],
+    "positions": [37, 38, 39, 40, 45, 46, 47, 48],
+    "candidate_offsets": [-1, 0, 1],
+    "definition": "Per token, center the step-3 edited and baseline spatial profiles across these eight positions. For each direction k=-1,+1, fit a single fraction a in [0,1] interpolating between B(x) and B(x-k), pooling squared probability differences equally across all 24 entries. The margin is the smaller RMSE of zero and the opposite fitted shift, minus the RMSE of the intended fitted shift. Also report both fitted fractions, full-row RMSE values, raw probability changes and per-token components. A 1e-12 probability-unit margin is the numerical tie tolerance.",
+    "tie_tolerance": 1e-12,
+    "recurrence_rule": "After all three primary slots are accounted for with passed gates, both directions must favor their intended shift by more than the tie tolerance in every eligible process, with at least two eligible processes. This is a descriptive rule for proceeding to two new prompts."
+  },
+  "holdout": {
+    "source": "https://raw.githubusercontent.com/google-research/google-research/f82046ba5aabbbb427dbfd38a254d26bff08b533/mbpp/sanitized-mbpp.json",
+    "source_sha256": "ca95deaa9a01ef0a6f439f88bcf0dd3db3563d22f22aad6cae04ebb9a8d8c8e9",
+    "selection_seed": 4953,
+    "batch_index": 9,
+    "expected_batch": ["mbpp:248", "mbpp:445", "mbpp:273", "mbpp:238"],
+    "focus_indices": [0, 1],
+    "seed": 100009,
+    "selection_rule": "First two focus cases in the next original four-member batch in the seeded test-plan order. Repeat the same eligibility rule, positions, dose, horizon, controls and measurement for each."
+  }
+}
