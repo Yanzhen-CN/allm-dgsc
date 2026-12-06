@@ -1,0 +1,218 @@
+{
+  "branches/explicit_reset_once/agent-delivery-P7.npz": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/agent-delivery-P7.npz",
+    "original_sha256": "c6df08753917c9fb7f243225c445ff9c839550d65f44a0060bd9229099f487e5"
+  },
+  "branches/explicit_reset_once/agent-delivery-P7_steps.csv": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/agent-delivery-P7_steps.csv",
+    "original_sha256": "e422ba5b5b1af5c95260f5374a5740f4fed9fd404a2e1dfc573e531b2a3af2f1"
+  },
+  "branches/explicit_reset_once/agent-delivery-P7_tokens.csv.gz": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/agent-delivery-P7_tokens.csv",
+    "original_sha256": "e154d7c0b575bf794dbdcc86dc81ddc5df1a072e223460b3f36fc4999809cd0c"
+  },
+  "branches/explicit_reset_once/branch.json": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/branch.json",
+    "original_sha256": "5759e38e59c0b2bfc3690fa733743c65f77109c6f11a78efe45640a8e2a35792"
+  },
+  "branches/explicit_reset_once/semantic_steps.csv": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/semantic_steps.csv",
+    "original_sha256": "2e2191cbe4fc68a91f9da65d5686bfae12bed64c459d4803e7b3a2c009a4f1d9"
+  },
+  "branches/explicit_reset_once/validation.json": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/validation.json",
+    "original_sha256": "13b095b8b41bda0d168e50e2f758fc95e64c37befc20fff60a6728bbcb765e91"
+  },
+  "branches/explicit_reuse/agent-delivery-P7.npz": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/agent-delivery-P7.npz",
+    "original_sha256": "4de6471481dc43562fa32132bb8213559900c8a8166b11e325e581ca948d3e43"
+  },
+  "branches/explicit_reuse/agent-delivery-P7_steps.csv": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/agent-delivery-P7_steps.csv",
+    "original_sha256": "e6af331a7fc564243a6fa10e07079f67029da2acc8885b09c92553b4a909ebcf"
+  },
+  "branches/explicit_reuse/agent-delivery-P7_tokens.csv.gz": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/agent-delivery-P7_tokens.csv",
+    "original_sha256": "ceddb0013b4f4b9339aa783a95e2091a59e62a56bba6e084cbf283b0c72bb9e7"
+  },
+  "branches/explicit_reuse/branch.json": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/branch.json",
+    "original_sha256": "649d1dd982c9ecafade148b138d64caf70c68ecdf2d17ad8fed790bfb05a2bac"
+  },
+  "branches/explicit_reuse/semantic_steps.csv": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/semantic_steps.csv",
+    "original_sha256": "2e2191cbe4fc68a91f9da65d5686bfae12bed64c459d4803e7b3a2c009a4f1d9"
+  },
+  "branches/explicit_reuse/validation.json": {
+    "source": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/validation.json",
+    "original_sha256": "27eee13656553f9b379936913bd327459c9e68865ab1fda6fa3cf9802fcdf419"
+  },
+  "branches/late_reset_once/agent-delivery-P7.npz": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/agent-delivery-P7.npz",
+    "original_sha256": "a53a35402a06fe7c0992ef7ccd66b39d313d20de436b204c72d853ece3c52bd3"
+  },
+  "branches/late_reset_once/agent-delivery-P7_steps.csv": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/agent-delivery-P7_steps.csv",
+    "original_sha256": "19073e355f72c3658ca6f219b3e4d57c747964095972bd27558883156b45b22a"
+  },
+  "branches/late_reset_once/agent-delivery-P7_tokens.csv.gz": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/agent-delivery-P7_tokens.csv",
+    "original_sha256": "16a503d7c9f95ae49bb9e65ad18fc5282199604b996e1058610ea516c149130a"
+  },
+  "branches/late_reset_once/branch.json": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/branch.json",
+    "original_sha256": "35af068b7b0075e1dd4f3c45b4670c8680a9cb33afc7ffb0f4f00a5a3626bc1b"
+  },
+  "branches/late_reset_once/semantic_steps.csv": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/semantic_steps.csv",
+    "original_sha256": "e57209f7b65f7ee21b474e74d2ead67e9c0943adbb7dc541774aa8a2ca654699"
+  },
+  "branches/late_reset_once/validation.json": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/validation.json",
+    "original_sha256": "db8b146770fe9214c0a478360a7a9086dde587799176ce6f06b5048058ecb28f"
+  },
+  "branches/late_reuse/agent-delivery-P7.npz": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/agent-delivery-P7.npz",
+    "original_sha256": "0347d81257ee824d2fadfb97099525db72e9ab452c3c48ecc2ea8fe41d695f2b"
+  },
+  "branches/late_reuse/agent-delivery-P7_steps.csv": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/agent-delivery-P7_steps.csv",
+    "original_sha256": "387358fe9223e60eff0a0a3cce2c3a5fb982d7be9ff85a0efa0c0fa319668054"
+  },
+  "branches/late_reuse/agent-delivery-P7_tokens.csv.gz": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/agent-delivery-P7_tokens.csv",
+    "original_sha256": "bc82d9ad6c78fac11fc094f07a8981bd9eccdada1333ad3b19780270a7739d0f"
+  },
+  "branches/late_reuse/branch.json": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/branch.json",
+    "original_sha256": "ef8c7e4061a9dc67366f632645cb319d175ee243e4d3ab6f0cdbc239a9ac9b75"
+  },
+  "branches/late_reuse/semantic_steps.csv": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/semantic_steps.csv",
+    "original_sha256": "e57209f7b65f7ee21b474e74d2ead67e9c0943adbb7dc541774aa8a2ca654699"
+  },
+  "branches/late_reuse/validation.json": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/validation.json",
+    "original_sha256": "1f0c62a972c923c9fcb7f9461c1636cac4d1636ec08f524ca582fbddbc3126c6"
+  },
+  "branches/late_unchanged/agent-delivery-P7.npz": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/agent-delivery-P7.npz",
+    "original_sha256": "2f2f2d93a1eb44fd6da031d9d4623df35bc9ea282d226189eaf4fa0a158c2c2c"
+  },
+  "branches/late_unchanged/agent-delivery-P7_steps.csv": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/agent-delivery-P7_steps.csv",
+    "original_sha256": "12940221a91b798817c6abd06c0b4128fc10fa47b2279d6549e4191e02454c86"
+  },
+  "branches/late_unchanged/agent-delivery-P7_tokens.csv.gz": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/agent-delivery-P7_tokens.csv",
+    "original_sha256": "69663faeebaa7c9634bd3398b3a26fd6d61c1eb28eaf577bf9589636d2bdc612"
+  },
+  "branches/late_unchanged/branch.json": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/branch.json",
+    "original_sha256": "67a29cb45fc87afb3729bd67a942ed87e6038572708fe60a32b8f22a15a6bc82"
+  },
+  "branches/late_unchanged/semantic_steps.csv": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/semantic_steps.csv",
+    "original_sha256": "d6b8472bd69b27cd3d19965a9f4732c442250a7633a391b9e20eac2ac40171a2"
+  },
+  "branches/late_unchanged/validation.json": {
+    "source": "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/validation.json",
+    "original_sha256": "29c16072b084b635fb2f1e6a5c67b58b039f2f1104fc24f2cabb201ef38e86fa"
+  },
+  "branches/agent_delivery_open_reset_control-step2-open_reset_once/agent-delivery-P7.npz": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/agent-delivery-P7.npz",
+    "original_sha256": "2dc1c9cb76e7b7a3bd261a7b5bfb1a0930f36964bf1e050e09417b718db55807"
+  },
+  "branches/agent_delivery_open_reset_control-step2-open_reset_once/agent-delivery-P7_steps.csv": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/agent-delivery-P7_steps.csv",
+    "original_sha256": "5ea8350c2b94224e4a10da22c30bc16167a1830355de1ec2387496afa0a66740"
+  },
+  "branches/agent_delivery_open_reset_control-step2-open_reset_once/agent-delivery-P7_tokens.csv.gz": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/agent-delivery-P7_tokens.csv",
+    "original_sha256": "6daffeffe3ae7818f63c703f444e0054adca8e7a2fc52385a73f7487e0df6af4"
+  },
+  "branches/agent_delivery_open_reset_control-step2-open_reset_once/branch.json": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/branch.json",
+    "original_sha256": "0becfec7a142d1b373f09e883799a735442813c01eb4aa245ffd9da308a74d6d"
+  },
+  "branches/agent_delivery_open_reset_control-step2-open_reset_once/semantic_steps.csv": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/semantic_steps.csv",
+    "original_sha256": "7d16782e090c7fec84f1e9489a96fcb3f1b8e177e2a4bbd43a04b285b102a8ec"
+  },
+  "branches/agent_delivery_open_reset_control-step2-open_reset_once/validation.json": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/validation.json",
+    "original_sha256": "3785fe003bb116945fca46fc88bcf23f725d2f72dbcd74e9b3ae86bf68dc9863"
+  },
+  "branches/agent_delivery_open_reset_control-step3-open_reset_once/agent-delivery-P7.npz": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/agent-delivery-P7.npz",
+    "original_sha256": "b9714412b0ed42ae919862e493eb61576b4764d182b51c13083d3ca191a22014"
+  },
+  "branches/agent_delivery_open_reset_control-step3-open_reset_once/agent-delivery-P7_steps.csv": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/agent-delivery-P7_steps.csv",
+    "original_sha256": "3dc639a10d66dc8e9db5a7970d5e54942d3294472404e2893ff3bae3285f68ff"
+  },
+  "branches/agent_delivery_open_reset_control-step3-open_reset_once/agent-delivery-P7_tokens.csv.gz": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/agent-delivery-P7_tokens.csv",
+    "original_sha256": "8b5324015611a7565faa67fc132ab610f88990e6fe87b6c5468f5d5b4eec78ff"
+  },
+  "branches/agent_delivery_open_reset_control-step3-open_reset_once/branch.json": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/branch.json",
+    "original_sha256": "a6ef28510946fae3b94b3decda7fa4b8dc4745f3f048651842aa82442f2d7de3"
+  },
+  "branches/agent_delivery_open_reset_control-step3-open_reset_once/semantic_steps.csv": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/semantic_steps.csv",
+    "original_sha256": "d6b8472bd69b27cd3d19965a9f4732c442250a7633a391b9e20eac2ac40171a2"
+  },
+  "branches/agent_delivery_open_reset_control-step3-open_reset_once/validation.json": {
+    "source": "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/validation.json",
+    "original_sha256": "f76088320ae3168c76c0137ee7291c18b50ed0da013620bcb0b52797d1ecb88e"
+  },
+  "branches/reset_once/agent-delivery-P7.npz": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/agent-delivery-P7.npz",
+    "original_sha256": "8e056d30cbe0fef6e7a19df146e7999895ec0cf324759ca5a205e17e7974d582"
+  },
+  "branches/reset_once/agent-delivery-P7_steps.csv": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/agent-delivery-P7_steps.csv",
+    "original_sha256": "8a4dbb2952c149ecd981d5828100e63f34681bf3b676483bdc7f8f59c7eaf97c"
+  },
+  "branches/reset_once/agent-delivery-P7_tokens.csv.gz": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/agent-delivery-P7_tokens.csv",
+    "original_sha256": "c6b1dea0c5ab581af4e7b718160727db017620d5fb97717bbc8587f697751a89"
+  },
+  "branches/reset_once/branch.json": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/branch.json",
+    "original_sha256": "092b680693ce9b36f5f5068041023a1f46967a17e9e6eaedb47112fdd1ce43d7"
+  },
+  "branches/reset_once/semantic_steps.csv": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/semantic_steps.csv",
+    "original_sha256": "b5919929427b9e0f0c6943d4c6acc0e4d546cfef5599a23c69e68667e8b6c20b"
+  },
+  "branches/reset_once/validation.json": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/validation.json",
+    "original_sha256": "9c127e2a4425f58cc122b09c9e3f30f6c38a88beb3132ea98f4d61ce24ec75b4"
+  },
+  "branches/reuse_control/agent-delivery-P7.npz": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/agent-delivery-P7.npz",
+    "original_sha256": "280fe5f2caffa9380bf3dae1a8cf43a74949bd5546cf7a07a00e935e8307e2e4"
+  },
+  "branches/reuse_control/agent-delivery-P7_steps.csv": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/agent-delivery-P7_steps.csv",
+    "original_sha256": "f57914904a5c9b81aa07bd50f347e359701246d9b30464bf31dd479dc728343d"
+  },
+  "branches/reuse_control/agent-delivery-P7_tokens.csv.gz": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/agent-delivery-P7_tokens.csv",
+    "original_sha256": "428c2f340e3186f6ea7bec2aa656cfa873e47856191564d82a9bad59a7497a6f"
+  },
+  "branches/reuse_control/branch.json": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/branch.json",
+    "original_sha256": "abfe81ae305ffae8035241d247491e24ab023a9c2ad6ca7eafb1b71cf3b6533d"
+  },
+  "branches/reuse_control/semantic_steps.csv": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/semantic_steps.csv",
+    "original_sha256": "0c6c851d9cbb331527e35603a264e925fc1408b4c89848e3ccaeef22a3ae77c5"
+  },
+  "branches/reuse_control/validation.json": {
+    "source": "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/validation.json",
+    "original_sha256": "6dfd8a24feb6d41b0ed429bd5fcee8bcb83590ab2ba4455371354f76ab7d2674"
+  }
+}

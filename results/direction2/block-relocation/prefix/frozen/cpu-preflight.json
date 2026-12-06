@@ -1,0 +1,386 @@
+{
+  "status": "passed",
+  "observed": "untreated step 2 and imposed inputs only",
+  "checkpoint_tokenizer_sha256": "9f318ac4dc02f8580e3f65ff0b37286e7c3d1e5d664737bb2c8ca812b5453162",
+  "protocol_sha256": "ffab12433489ed127d4ffe78aa1da4f8bf4ae85cfd93bcc6daf42294553be784",
+  "screens": [
+    {
+      "historical_worker": 1,
+      "eligibility": {
+        "eligible": true,
+        "checks": {
+          "active_at_breakpoint": true,
+          "prefix_exact": true,
+          "unique_fence_and_header": true,
+          "fits_both_layouts": true
+        },
+        "prefix": [
+          100,
+          45518,
+          107,
+          101,
+          2717,
+          6719,
+          107,
+          2063,
+          13650,
+          236779,
+          11480,
+          236769,
+          236781,
+          236764,
+          4576,
+          1473,
+          107
+        ],
+        "fence_rows": [
+          4
+        ],
+        "reasons": []
+      },
+      "layouts": {
+        "row_zero": {
+          "block_source": 18,
+          "destination": 24,
+          "filler_start": 18,
+          "block_tokens": 12,
+          "filler_tokens": 6,
+          "common_write_start": 0,
+          "common_write_end_exclusive": 41,
+          "native_rows_changed": 40,
+          "arms": {
+            "scaffold": {
+              "changed_rows": [],
+              "function": "def clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "self_copy": {
+              "changed_rows": [],
+              "function": "def clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "keyword_and_declaration": {
+              "changed_rows": [
+                19,
+                20,
+                21,
+                22,
+                23,
+                25
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n",
+              "isolated_examples": "failed"
+            },
+            "block_and_declaration": {
+              "changed_rows": [
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "repeat_combined": {
+              "changed_rows": [
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n",
+              "isolated_examples": "passed"
+            }
+          }
+        },
+        "native_prefix": {
+          "block_source": 22,
+          "destination": 28,
+          "filler_start": 22,
+          "block_tokens": 12,
+          "filler_tokens": 6,
+          "common_write_start": 17,
+          "common_write_end_exclusive": 45,
+          "native_rows_changed": 25,
+          "arms": {
+            "scaffold": {
+              "changed_rows": [],
+              "function": "def clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "self_copy": {
+              "changed_rows": [],
+              "function": "def clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "keyword_and_declaration": {
+              "changed_rows": [
+                23,
+                24,
+                25,
+                26,
+                27,
+                29
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n",
+              "isolated_examples": "failed"
+            },
+            "block_and_declaration": {
+              "changed_rows": [
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "repeat_combined": {
+              "changed_rows": [
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n",
+              "isolated_examples": "passed"
+            }
+          }
+        }
+      }
+    },
+    {
+      "historical_worker": 2,
+      "eligibility": {
+        "eligible": true,
+        "checks": {
+          "active_at_breakpoint": true,
+          "prefix_exact": true,
+          "unique_fence_and_header": true,
+          "fits_both_layouts": true
+        },
+        "prefix": [
+          100,
+          45518,
+          107,
+          101,
+          2717,
+          6719,
+          107,
+          2063,
+          13650,
+          236779,
+          11480,
+          236769,
+          236781,
+          236764,
+          4576,
+          1473,
+          107
+        ],
+        "fence_rows": [
+          4
+        ],
+        "reasons": []
+      },
+      "layouts": {
+        "row_zero": {
+          "block_source": 18,
+          "destination": 24,
+          "filler_start": 18,
+          "block_tokens": 12,
+          "filler_tokens": 6,
+          "common_write_start": 0,
+          "common_write_end_exclusive": 41,
+          "native_rows_changed": 40,
+          "arms": {
+            "scaffold": {
+              "changed_rows": [],
+              "function": "def clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "self_copy": {
+              "changed_rows": [],
+              "function": "def clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "keyword_and_declaration": {
+              "changed_rows": [
+                19,
+                20,
+                21,
+                22,
+                23,
+                25
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n",
+              "isolated_examples": "failed"
+            },
+            "block_and_declaration": {
+              "changed_rows": [
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "repeat_combined": {
+              "changed_rows": [
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n",
+              "isolated_examples": "passed"
+            }
+          }
+        },
+        "native_prefix": {
+          "block_source": 22,
+          "destination": 28,
+          "filler_start": 22,
+          "block_tokens": 12,
+          "filler_tokens": 6,
+          "common_write_start": 17,
+          "common_write_end_exclusive": 45,
+          "native_rows_changed": 25,
+          "arms": {
+            "scaffold": {
+              "changed_rows": [],
+              "function": "def clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "self_copy": {
+              "changed_rows": [],
+              "function": "def clip_high(x, limit):\n    y = x\n    if y > limit:\n        y = limit\n    spare = 0\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "keyword_and_declaration": {
+              "changed_rows": [
+                23,
+                24,
+                25,
+                26,
+                27,
+                29
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n",
+              "isolated_examples": "failed"
+            },
+            "block_and_declaration": {
+              "changed_rows": [
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n",
+              "isolated_examples": "passed"
+            },
+            "repeat_combined": {
+              "changed_rows": [
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+              ],
+              "function": "def clip_high(x, limit):\n    y = x\n    dummy = 0\n    if y > limit:\n        y = limit\n    return y\n",
+              "isolated_examples": "passed"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

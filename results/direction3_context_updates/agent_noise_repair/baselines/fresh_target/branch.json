@@ -1,0 +1,66 @@
+{
+  "case_id": "agent:delivery-P7",
+  "seed": 300000,
+  "actual_total_steps": 4,
+  "canvases": 1,
+  "steps_per_canvas": "[4]",
+  "stop_reasons": "[\"adaptive\"]",
+  "steps_csv": "agent-delivery-P7_steps.csv",
+  "tokens_csv": "agent-delivery-P7_tokens.csv",
+  "decoded_canvas": "<|channel>thought\n<channel|>```json\n{\n  \"package\": \"P7\",\n  \"route\": [\"S\", \"B\", \"G\"],\n  \"actions\": [\n    [\"move\", \"B\"],\n    [\"move\", \"G\"],\n    [\"deliver\", \"P7\"]\n  ]\n}\n```<turn|>",
+  "scope": "canvas0",
+  "edits": [],
+  "focus_adaptive_stop": true,
+  "stop_reason": "adaptive",
+  "semantic_score": {
+    "correct": true,
+    "parseable": true,
+    "answer": "S>B>G",
+    "required_field_accuracy": 1.0,
+    "unaffected_field_accuracy": 1.0,
+    "details": {
+      "parseable": true,
+      "correct": true,
+      "answer": "S>B>G",
+      "required_field_accuracy": 1.0,
+      "unaffected_field_accuracy": 1.0,
+      "status": "passed",
+      "tool_trace": [
+        {
+          "index": 0,
+          "tool": "move",
+          "argument": "B",
+          "before": "S",
+          "after": "B",
+          "result": "ok"
+        },
+        {
+          "index": 1,
+          "tool": "move",
+          "argument": "G",
+          "before": "B",
+          "after": "G",
+          "result": "ok"
+        },
+        {
+          "index": 2,
+          "tool": "deliver",
+          "argument": "P7",
+          "before": "G",
+          "after": "G",
+          "result": "ok"
+        }
+      ],
+      "minimum_cost": 4,
+      "executed_route": [
+        "S",
+        "B",
+        "G"
+      ],
+      "executed_cost": 4,
+      "delivered": true
+    },
+    "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+  },
+  "semantic_output_view": "Native EOS-masked view; raw canvas and token traces are preserved."
+}

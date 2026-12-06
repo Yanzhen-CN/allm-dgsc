@@ -1,0 +1,38 @@
+{
+  "selected_cases": [
+    "gsm480_alternating_context",
+    "agent_delivery_road_closure"
+  ],
+  "completed_branches": 8,
+  "distinct_prompts": 2,
+  "entire_run_review": {
+    "validated_branch_records": 8,
+    "distinct_source_prompts": 2,
+    "undelivered_branch_records": 0,
+    "case_outcomes": {
+      "gsm480_alternating_context": "completed",
+      "agent_delivery_road_closure": "completed"
+    },
+    "pending_requests": 2,
+    "attempts": [
+      {
+        "folder": "agent_delivery_road_closure-attempt-01",
+        "status": "completed",
+        "summary_file": "agent_delivery_road_closure-attempt-01\\summary.json"
+      },
+      {
+        "folder": "agent_delivery_sc_boundary-attempt-01",
+        "status": "no_summary",
+        "summary_file": null
+      },
+      {
+        "folder": "gsm480_alternating_context-attempt-01",
+        "status": "completed",
+        "summary_file": "gsm480_alternating_context-attempt-01\\summary.json"
+      }
+    ],
+    "limitation": "Configurations/retries are not independent samples. Step correctness follows the active context. Entropy/reopening cover the raw whole canvas. Final-number/function scoring does not establish full-reasoning correctness. Inspect skipped/failed attempts separately; no success rate is computed."
+  },
+  "source_run": "revision-cycles-14262421",
+  "evidence": "All journal artifact hashes and branch validation were checked before export."
+}

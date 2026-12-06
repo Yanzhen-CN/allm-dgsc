@@ -1,0 +1,8 @@
+test_duplicate_and_failed_or_unverified_predecessor_block_submission (test_launch.LaunchTests.test_duplicate_and_failed_or_unverified_predecessor_block_submission) ... ok
+test_registration_keeps_original_native_sources_and_sc_protocol (test_launch.LaunchTests.test_registration_keeps_original_native_sources_and_sc_protocol) ... ok
+test_serial_dependency_while_prior_active (test_launch.LaunchTests.test_serial_dependency_while_prior_active) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK

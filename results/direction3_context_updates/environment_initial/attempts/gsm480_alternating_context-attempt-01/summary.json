@@ -1,0 +1,506 @@
+{
+  "status": "completed",
+  "case": "gsm480_alternating_context",
+  "records": [
+    {
+      "step": 5,
+      "condition": "hold_new",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-hold_new",
+      "focus_total_steps": 23,
+      "focus_continuation_steps": 18,
+      "batch_total_steps": 23,
+      "instrumented_seconds": 29.964781197253615,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    },
+    {
+      "step": 5,
+      "condition": "same_new_rebind_twice",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-same_new_rebind_twice",
+      "focus_total_steps": 23,
+      "focus_continuation_steps": 18,
+      "batch_total_steps": 23,
+      "instrumented_seconds": 41.57594908121973,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 2,
+        "applied_context_switches": [
+          {
+            "after_completed_step": 12,
+            "context": "new",
+            "sc": "reuse",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          },
+          {
+            "after_completed_step": 19,
+            "context": "new",
+            "sc": "reuse",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          }
+        ],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    },
+    {
+      "step": 5,
+      "condition": "alternating_reuse",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-alternating_reuse",
+      "focus_total_steps": 37,
+      "focus_continuation_steps": 32,
+      "batch_total_steps": 37,
+      "instrumented_seconds": 61.59412539936602,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 2,
+        "applied_context_switches": [
+          {
+            "after_completed_step": 12,
+            "context": "old",
+            "sc": "reuse",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          },
+          {
+            "after_completed_step": 19,
+            "context": "new",
+            "sc": "reuse",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          }
+        ],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    },
+    {
+      "step": 5,
+      "condition": "alternating_reset",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-alternating_reset",
+      "focus_total_steps": 33,
+      "focus_continuation_steps": 28,
+      "batch_total_steps": 33,
+      "instrumented_seconds": 56.37162189511582,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 2,
+        "applied_context_switches": [
+          {
+            "after_completed_step": 12,
+            "context": "old",
+            "sc": "reset",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          },
+          {
+            "after_completed_step": 19,
+            "context": "new",
+            "sc": "reset",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          }
+        ],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    },
+    {
+      "step": 5,
+      "condition": "gated_alternating_reuse",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reuse",
+      "focus_total_steps": 37,
+      "focus_continuation_steps": 32,
+      "batch_total_steps": 37,
+      "instrumented_seconds": 61.919449619948864,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 2,
+        "applied_context_switches": [
+          {
+            "after_completed_step": 12,
+            "context": "old",
+            "sc": "reuse",
+            "preceding_requirement_score": {
+              "correct": true,
+              "parseable": true,
+              "answer": "13",
+              "required_field_accuracy": null,
+              "unaffected_field_accuracy": null,
+              "details": {
+                "passed": true,
+                "prediction": "13",
+                "expected": "13",
+                "status": "ok"
+              },
+              "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+            },
+            "rule": "not_before_declared_delay_and_current_correct"
+          },
+          {
+            "after_completed_step": 19,
+            "context": "new",
+            "sc": "reuse",
+            "preceding_requirement_score": {
+              "correct": true,
+              "parseable": true,
+              "answer": "11",
+              "required_field_accuracy": null,
+              "unaffected_field_accuracy": null,
+              "details": {
+                "passed": true,
+                "prediction": "11",
+                "expected": "11",
+                "status": "ok"
+              },
+              "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+            },
+            "rule": "not_before_declared_delay_and_current_correct"
+          }
+        ],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    },
+    {
+      "step": 5,
+      "condition": "gated_alternating_reset",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reset",
+      "focus_total_steps": 33,
+      "focus_continuation_steps": 28,
+      "batch_total_steps": 33,
+      "instrumented_seconds": 56.04220408387482,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 2,
+        "applied_context_switches": [
+          {
+            "after_completed_step": 12,
+            "context": "old",
+            "sc": "reset",
+            "preceding_requirement_score": {
+              "correct": true,
+              "parseable": true,
+              "answer": "13",
+              "required_field_accuracy": null,
+              "unaffected_field_accuracy": null,
+              "details": {
+                "passed": true,
+                "prediction": "13",
+                "expected": "13",
+                "status": "ok"
+              },
+              "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+            },
+            "rule": "not_before_declared_delay_and_current_correct"
+          },
+          {
+            "after_completed_step": 19,
+            "context": "new",
+            "sc": "reset",
+            "preceding_requirement_score": {
+              "correct": true,
+              "parseable": true,
+              "answer": "11",
+              "required_field_accuracy": null,
+              "unaffected_field_accuracy": null,
+              "details": {
+                "passed": true,
+                "prediction": "11",
+                "expected": "11",
+                "status": "ok"
+              },
+              "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+            },
+            "rule": "not_before_declared_delay_and_current_correct"
+          }
+        ],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    }
+  ],
+  "scope": "Paired active canvas0; profiles are not independent prompts; inspect actual delivery and scores."
+}

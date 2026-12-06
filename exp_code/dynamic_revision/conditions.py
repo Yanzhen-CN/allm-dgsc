@@ -1,6 +1,8 @@
 """Fixed-rule interventions. Region, dose and pulse count are design factors."""
 import re
 import time
+import dataclasses
+import numpy as np
 from .rules import apply_sc_recipe
 
 
@@ -16,11 +18,24 @@ def validate_conditions(case):
         edit = condition.get('edit')
         if edit:
             site = case.get('edit_site')
-            if not site or not 0 <= site['position'] < 256 or site['old_token'] == site['new_token']:
+            noise=edit['kind']=='initial_noise'
+            if noise:
+                replay=case.get('noise_replay',{})
+                sites=replay.get('sites',[])
+                if (not 1<=len(sites)<=8 or len({s['position'] for s in sites})!=len(sites)
+                    or any(type(s['position']) is not int or not 0<=s['position']<256
+                           or any(type(s[k]) is not int or not 0<=s[k]<262144 for k in ('old_token_id','noise_token_id'))
+                           or s['old_token_id']==s['noise_token_id'] for s in sites)
+                    or case['update_steps']!=[replay.get('source_step')]
+                    or not re.fullmatch(r'[0-9a-f]{64}',replay.get('source_state_trace_sha256',''))
+                    or type(replay.get('require_accepted',True)) is not bool
+                    or edit.get('pulses',1)!=1):
+                    raise ValueError('Initial-noise edit needs exact source identity and unique registered sites')
+            elif not site or not 0 <= site['position'] < 256 or site['old_token'] == site['new_token']:
                 raise ValueError('A declared, distinct candidate pair is required')
-            if condition['sc'] != 'reuse':
+            if condition['sc'] != 'reuse' and not noise:
                 raise ValueError('Do not combine reset with a logit-based recipe')
-            if edit['kind'] not in ('zero','swap','mix','canvas','joint'):
+            if edit['kind'] not in ('zero','swap','mix','canvas','joint','initial_noise'):
                 raise ValueError('Unsupported operator; no implicit suffix or shift adapter')
             if edit.get('scope','target') not in ('target','window','distant'):
                 raise ValueError('Unknown support region')
@@ -30,7 +45,7 @@ def validate_conditions(case):
                 raise ValueError('Mixture alpha must be in (0,1]')
             if edit.get('toward','new') not in ('old','new'):
                 raise ValueError('Unknown mixture content')
-            if any(not 0 <= site[k] < 262144 for k in ('old_token','new_token')):
+            if not noise and any(not 0 <= site[k] < 262144 for k in ('old_token','new_token')):
                 raise ValueError('Candidate outside model vocabulary')
         schedule = condition.get('context_schedule', [])
         if schedule:
@@ -72,6 +87,25 @@ def apply_condition_edit(engine, case, condition, focus):
     edit = condition.get('edit')
     if not edit:
         return []
+    if edit['kind']=='initial_noise':
+        before=engine.state
+        if before.step<1 or engine.finished or bool(before.done[focus]):
+            raise ValueError('Initial-noise replay requires an active started sample')
+        sites=case['noise_replay']['sites']
+        indices=np.asarray([s['position'] for s in sites])
+        tokens=np.asarray([s['noise_token_id'] for s in sites],dtype=before.canvas.dtype)
+        if (len(set(indices.tolist()))!=len(sites) or
+            any(not 0<=s['position']<engine.sampler.canvas_length or
+                not 0<=s['noise_token_id']<engine.sampler.text_vocab_size or
+                int(before.canvas[focus,s['position']])!=s['old_token_id'] for s in sites)):
+            raise ValueError('Initial-noise sites do not match the live source')
+        canvas=before.canvas.at[focus,indices].set(tokens)
+        record=dict(kind='restore_initial_noise',after_step_number=before.step,
+            first_affected_step_number=before.step+1,batch=focus,sites=sites,
+            rng_time_done_and_sc_unchanged=True,source='Registered unedited first-step input noise; no answer token supplied')
+        engine.state=dataclasses.replace(before,canvas=canvas)
+        engine.edits.append(record)
+        return [record]
     site = case['edit_site']
     position = site['position']
     before, edits = engine.state, list(engine.edits)

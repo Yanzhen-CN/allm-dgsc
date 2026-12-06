@@ -1,0 +1,59 @@
+{
+  "selected_cases": [
+    "agent_delivery_sc_boundary",
+    "agent_delivery_late_boundary",
+    "agent_delivery_open_reset_control",
+    "agent_delivery_explicit_notice"
+  ],
+  "completed_branches": 9,
+  "distinct_prompts": 1,
+  "entire_run_review": {
+    "validated_branch_records": 17,
+    "distinct_source_prompts": 2,
+    "undelivered_branch_records": 0,
+    "case_outcomes": {
+      "gsm480_alternating_context": "completed",
+      "agent_delivery_road_closure": "completed",
+      "agent_delivery_sc_boundary": "completed",
+      "agent_delivery_late_boundary": "completed",
+      "agent_delivery_open_reset_control": "completed",
+      "agent_delivery_explicit_notice": "completed"
+    },
+    "pending_requests": 0,
+    "attempts": [
+      {
+        "folder": "agent_delivery_explicit_notice-attempt-01",
+        "status": "completed",
+        "summary_file": "agent_delivery_explicit_notice-attempt-01\\summary.json"
+      },
+      {
+        "folder": "agent_delivery_late_boundary-attempt-01",
+        "status": "completed",
+        "summary_file": "agent_delivery_late_boundary-attempt-01\\summary.json"
+      },
+      {
+        "folder": "agent_delivery_open_reset_control-attempt-01",
+        "status": "completed",
+        "summary_file": "agent_delivery_open_reset_control-attempt-01\\summary.json"
+      },
+      {
+        "folder": "agent_delivery_road_closure-attempt-01",
+        "status": "completed",
+        "summary_file": "agent_delivery_road_closure-attempt-01\\summary.json"
+      },
+      {
+        "folder": "agent_delivery_sc_boundary-attempt-01",
+        "status": "completed",
+        "summary_file": "agent_delivery_sc_boundary-attempt-01\\summary.json"
+      },
+      {
+        "folder": "gsm480_alternating_context-attempt-01",
+        "status": "completed",
+        "summary_file": "gsm480_alternating_context-attempt-01\\summary.json"
+      }
+    ],
+    "limitation": "Configurations/retries are not independent samples. Step correctness follows the active context. Entropy/reopening cover the raw whole canvas. Final-number/function scoring does not establish full-reasoning correctness. Inspect skipped/failed attempts separately; no success rate is computed."
+  },
+  "source_run": "revision-cycles-14262421",
+  "evidence": "All journal artifact hashes and branch validation were checked before export."
+}

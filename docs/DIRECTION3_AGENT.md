@@ -3,7 +3,9 @@
 Implementation: `exp_code/dynamic_revision/agent_world.py`.
 Registered plan: `configs/dynamic_revision_environment.json`.
 This adds two delivery branches after the six math-cycle configurations,
-on two focal prompts total. No delivery-model result is claimed yet.
+on two focal prompts total. The core and exploratory follow-ups are now complete. See
+[results](../results/direction3_context_updates/agent_noise_repair/README.md)
+and [exact prompts](DIRECTION3_PROMPT_EXAMPLES.md).
 
 ## Task
 
@@ -22,7 +24,7 @@ route and executed actions. Merely printing a changed route is insufficient.
 It records each tool result, route cost, goal completion, package/goal preservation
 and the parseable route at each denoising step. No generated code is executed.
 
-## Paired experiment
+## Original registered paired experiment (core only)
 
 Fresh open-road and closed-road generations must both stop naturally and pass
 their execution oracle. Source replay/native-output parity must pass before
@@ -37,8 +39,8 @@ At source step2, restore the same full state for two conditions:
 Inspect the final executable route, correction steps and unchanged package/goal.
 Do not reset the canvas or bypass native stopping. Continuous repeated updates
 are studied in the mathematical example; this agent case only illustrates the
-same adaptation capability with an executable plan. No agent-specific SC edits,
-reset conditions or timing grid are included.
+same adaptation capability with an executable plan. This original core has no SC/timing grid; exploratory follow-ups are
+separately recorded in the result archives.
 
 ## What the evidence would support
 

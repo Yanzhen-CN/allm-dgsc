@@ -277,5 +277,55 @@ class ConditionIntegrationTests(RevisionIntegrationTests):
             np.testing.assert_array_equal(x['after'][0],y['after'][0])
         self.assertEqual(delivery['continuation_scope'],'focus_adaptive_stop')
 
+    def noise_fixture(self,original,engine):
+        from exp_code.dynamic_revision.run import engine_signature
+        initial=np.asarray(original.engine.recorder.events[0]['before'][0])
+        current=np.asarray(engine.state.canvas[0])
+        positions=np.flatnonzero(initial!=current)[:2]
+        self.assertEqual(len(positions),2)
+        return dict(focus=0,update_steps=[1],noise_replay=dict(source_step=1,
+            source_state_trace_sha256=engine_signature(original.engine),require_accepted=False,
+            sites=[dict(position=int(p),old_token_id=int(current[p]),noise_token_id=int(initial[p])) for p in positions]))
+
+    def test_initial_noise_replay_changes_only_registered_canvas_sites(self):
+        original,updated,engine=self.branch()
+        case=self.noise_fixture(original,engine)
+        from exp_code.dynamic_revision.known_cases import breakpoint_check
+        self.assertTrue(breakpoint_check(case,original.engine,'base')['eligible'])
+        before=engine.state
+        apply_condition_edit(engine,case,dict(edit=dict(kind='initial_noise')),0)
+        expected=np.asarray(before.canvas).copy()
+        for site in case['noise_replay']['sites']:expected[0,site['position']]=site['noise_token_id']
+        np.testing.assert_array_equal(engine.state.canvas,expected)
+        for field in ('sc_embeddings','sc_logits','rng','done'):
+            self.assertIs(getattr(engine.state,field),getattr(before,field))
+        self.assertEqual(engine.state.step,before.step)
+        case['noise_replay']['sites'][0]['noise_token_id']=(case['noise_replay']['sites'][0]['noise_token_id']+1)%32
+        self.assertFalse(breakpoint_check(case,original.engine,'base')['eligible'])
+
+    def test_initial_noise_after_sc_reset_advances_and_repeats_exactly(self):
+        original,updated,unused=self.branch()
+        from exp_code.dynamic_revision.run import engine_signature
+        signatures=[]
+        for _ in range(2):
+            engine=fork_context(original.engine,updated,
+                                mode='active',policy='reset',snapshot='base')
+            self.assertIsNone(engine.state.sc_logits)
+            case=self.noise_fixture(original,engine)
+            apply_condition_edit(engine,case,dict(edit=dict(kind='initial_noise')),0)
+            self.assertIsNone(engine.state.sc_logits)
+            engine.step();signatures.append(engine_signature(engine))
+        self.assertEqual(signatures[0],signatures[1])
+
+    def test_invalid_noise_site_leaves_state_and_edits_unchanged(self):
+        original,updated,engine=self.branch()
+        case=self.noise_fixture(original,engine)
+        case['noise_replay']['sites'][1]['old_token_id']=(case['noise_replay']['sites'][1]['old_token_id']+1)%32
+        before=engine.state;edits=list(engine.edits)
+        with self.assertRaises(ValueError):
+            apply_condition_edit(engine,case,dict(edit=dict(kind='initial_noise')),0)
+        self.assertIs(engine.state,before)
+        self.assertEqual(engine.edits,edits)
+
 
 if __name__ == '__main__':unittest.main()

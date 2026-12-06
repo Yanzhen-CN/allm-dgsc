@@ -1,124 +1,88 @@
-# Direction 3: live context revision
+# Direction 3: execution and findings
 
-Updated December5, 2026. Job14243614 ended by Slurm TIMEOUT at
-00:35:48 after2:00:20. It was not voluntarily released; extension was denied.
-All32 completed branch records on two prompts are downloaded and archived.
-There were35 pending requests in the earlier67-request plan at the deadline.
+H100 job **14262421** reached its three-hour Slurm limit at 22:03 EST on December 5, 2026. Its two workers had already completed the registered follow-up. The first worker saved 17 conditions and its recovery worker saved nine. All 26 journal entries passed validation and all 156 referenced artifacts matched their recorded SHA-256 digests. The conditions reuse two focal prompts and seeds. [Archived evidence](../results/direction3_context_updates/README.md) · [Final registered plan](../configs/dynamic_revision_agent_verify.json)
 
-Follow-up srun14262421 was submitted on login001 with an explicit
-`afterany:14243614` dependency: only one active GPU allocation at a time.
-It is pending at this snapshot, not generating. The original job ID, submission
-time and queued request are retained; no duplicate allocation was submitted. It requests one PRO6000/H100,
-three hours (updated in place at00:44 EST). The pending worker is extended to
-`configs/dynamic_revision_environment.json`: six math-cycle configurations followed
-by two simple delivery-agent branches. Old completed cases are not rerun.
-Tmux `allm-revision-cycles`; log `allm-revision-cycles-14262421.log` in the same
-server log directory. A passed CPU gate is checked against deployed source/dependency identities;
-weights load and full-checkpoint native gates still precede actual experiments.
+Job **14278521** was submitted on December 6 as a fresh replication of those 26 conditions. At submission it was pending on priority, with one H100 requested. At 11:31 EST Slurm estimated December 9 at 09:40 EST. The estimate can move with priority and availability. No branch from job 14262421 is imported into this run. Slurm's `burst` partition and QoS allow 14 days. The launcher uses the actual allocation end with the registered three-minute save reserve and exits as soon as the collection and audit finish. The math and delivery prompts, conditions, seeds, sampler and native stopping rules are identical to the published plan. The older job 14243614 is a separate study. [Pre-submission CPU validation and input identities](../results/direction3_validation/followup_preflight_14278521.json)
 
-## Verified results
+## Findings
 
-- [First update cases](../results/direction3_context_updates/round1/README.md):
-  12 completed configurations on two prompts, fixed batch4/seed per prompt.
-  GSM480 updates at steps5/10 produce13 with SC retained or reset once;
-  unchanged-context controls retain11. Full arithmetic and yellow subtotal9
-  were checked. At physical position101, accepted2 at step10 is re-noised at13
-  and accepted as4 at16 (SC retained) or17 (reset once).
-- MBPP277 changes the filter contract from inclusive to strict. Updates at2/4,
-  with SC retained/reset once, pass three new equality-sensitive function tests;
-  unchanged controls retain old behavior. This is not a benchmark score.
-- [Continuous revision](../results/direction3_context_updates/reversal/README.md):
-  four completed registered branches on GSM480. An observed11 at9–10 becomes13
-  at16 after the first prefix update. At17, a correctness-gated second update
-  reverts the original facts; retained SC returns11 at23 and reset-once at22.
-  Both final arithmetic chains are correct. Identical-context rebind fires at17
-  and exactly matches the no-rebind control's full state/trace hash.
+- Fixed-time math updates after5/12/19 produce observed13->11->13. Retained
+  SC stabilizes those answers at9/17/28; boundary resets at9/18/25. The initial
+  old11 is not yet visible before5. Same-context rebind and gated counterparts
+  match their controls exactly. Final arithmetic and unchanged yellow9 checked.
+- A simple delivery task changes ONLY A->G's open flag. Early state replacement
+  retains an obsolete A plan; one SC reset enables B. Late state replacement,
+  late SC reset alone, and an explicit notice all fail after a valid plan exists.
+- At that SAME late source, two-site initial noise PLUS one global focal SC
+  reset produces B and valid delivery. Each alone fails. Open-road controls
+  recover A, and an exact joint repeat matches full state/trace. All eight
+  factorial cells run in the same recovery worker, preserving native time,
+  RNG and stopping; no correct B token is inserted.
 
-These are two studied prompts, not16 independent samples. Some final outputs
-contain stray header/trailing tokens. Final-answer/function checks do not imply
-complete-response quality. Entropy is measured over all256 raw canvas positions.
-No claim that SC itself reasons or that unchanged effects establish hidden-feature
-dominance is supported. The evidence supports a concrete example of repeated
-context-driven revision without restarting the generation.
+[Evidence index](../results/direction3_context_updates/README.md) and
+[exact prompt pairs](DIRECTION3_PROMPT_EXAMPLES.md). Agent actions execute in
+sandbox state copies after generation. This is a controlled application
+illustration and a limitation of bare updates, not broad reliability or a live
+agent benchmark. SC reset clears all focal feedback once; only canvas noise
+is localized to positions23/40.
 
-## Execution and recovery
+## Record counts and recovery
 
-Started December4,22:35:28 EST. Driver550.54.14,50,501,973,564 logical parameter
-bytes; original batch memberships, RNG state and native time are preserved.
-Checkpoint manifest identity is recorded in each session; the launcher did not
-re-hash all checkpoint payloads. Execution checkout HEAD3142a99 has recorded
-source overlays; source hashes and archived matching source bytes identify the
-actual implementation, rather than that HEAD alone.
+Initial worker: eight core branches plus nine exploratory controls =17.
+An idle plan requested the new noise operator before its loaded validator
+supported it. The uncaught command exception ended Python; GPU remained in
+its allocation shell. Recovery reloaded weights once and verified all17
+completed artifact sets. The console now catches ordinary command errors and
+retains its model object. CPU14271983 passed32 mechanism/oracle checks;
+the console guard has a separate passing regression test.
 
-The original parity gate was corrected to compare native EOS-masked outputs;
-raw token traces were retained. Both original and updated fresh baselines pass
-native-output parity and restored-state/trace gates. Inactive KV is parked on
-host; captured logits stay on host until needed. Dead callback cycles were fixed.
-The first worker later hit the32GB host-memory limit, leaving four completed
-branches intact. Recovery1 verified those hashes and regenerated the exact source
-state/trace before completing12 total branches. A terminal interrupt mistakenly
-ended that process; GPU allocation remained active. Recovery2 verified all12
-prior branches, passed16 actual tiny-model integration tests in26.085s, then
-completed the continuous-revision case. Cooperative pause is now file-triggered
-at case boundaries; terminal Ctrl-C must not be used for resident plan changes.
+Recovery worker: five selective-noise branches (including exact repeat), then
+four same-worker no-noise controls =9. Source state/trace, old/new prefix KV,
+checkpoint identity and hardware match; native output/replay gates pass again.
+The native original agent plan is valid at3, stops4; successful joint repair
+is valid at4 and stops5. Failed and delayed continuations remain recorded.
 
-- tmux `allm-revision-one` on submission host2402-login-001.
-- Checkout `/insomnia001/depts/edu/users/yc4953/projects/allm-dgsc-revision-suite-20261203`.
-- Current output `outputs/revision-recovery-14243614-2` in that checkout.
-- Current log `/insomnia001/depts/edu/users/yc4953/logs/allm-revision-recovery-14243614-2.log`.
-- Older epochs: `outputs/revision-suite-14243614` and
-  `outputs/revision-recovery-14243614-1`. Valid results are reused, never replaced.
-- Local raw copies: `outputs/direction3-h100-14243614/server/`.
+## Original data and the replication
 
-The original position104 did not match the H100 baseline; its ineligible attempt
-is archived. Position101 was selected from the native trace before perturbation
-outcomes. Continuous-update timing was registered after observing the initial
-repair, before running the reversal outcomes.
+The original and recovery journals are in `outputs/revision-cycles-14262421/` and `outputs/revision-noise-recovery-14262421/` under the original revision-suite checkout. Job 14243614 ended at its two-hour limit with 32 archived branch records. Its broader unfinished inventory is outside the scope of the December 6 replication.
 
-## Continuous environmental updates (registered, no semantic result yet)
+For job **14278521**, Slurm writes stdout and stderr into the study directory. The batch runner journals each completed condition. On exit it verifies the artifact digests, validation records, state signatures and the full registered set of case, step and condition triples. Read `status.json`, `review.json` and `branches.csv` alongside Slurm accounting. Once allocated, `preflight.json` records the physical GPU, its free memory, the driver, package versions, interpreter and the allocation end. [Batch script](../scripts/direction3_followup.sbatch) · [Input and completion checks](../scripts/direction3_followup.py)
 
-The new sequence changes the paint fact `4 ->8 ->4 ->8`, with target answers
-`11 ->13 ->11 ->13`. Primary fixed-clock events occur after steps5,12,19.
-Six branches: hold updated context; rebind identical new context twice; alternating
-facts with SC retained/reset once at each subsequent event; and two auxiliary
-correctness-gated versions. The primary schedule does not wait for a correct
-answer. All branches respect native adaptive stopping; unreceived updates and
-transient inconsistencies are outcomes, not silently repaired by restarting.
-Two actual JAX CPU tiny-model checks passed in31.093s: two switches preserve
-time/cache continuity, and two identical-context rebinds exactly match the
-uninterrupted state/trace. These are mechanism checks, not semantic results.
+```bash
+study=/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction3-followup-20261206-112229-cHWD
+squeue --start -j 14278521 -o '%i %T %S %R'
+sacct -X -j 14278521 -o JobID,State,ExitCode,Elapsed,NodeList
+ls "$study"
+# Once Slurm starts the worker
+tail -n 30 "$study/slurm-14278521.out" "$study/slurm-14278521.err"
+```
 
-## Earlier block remainder
+### Reproduce the worker
 
-Active plan `configs/dynamic_revision_reversal.json` contains67 conditional
-requests on six prompts, not67 completed or independent samples. Of the27 paired SC/canvas/context
-controls on GSM480,16 completed before the budget guard stopped new branches;
-see [partial block](../results/direction3_context_updates/sc_controls/README.md).
-Its ten original-context local SC/canvas interventions all retain final11. The11
-updated-context content-edit conditions were not reached; their effects remain
-unknown. Additional existing math/code prompts remain pending. MBPP content-edit conditions await
-current-token alignment and are not counted as executed. Suffix information-region
-updates and SC-induced-error followed by an explicit correction remain follow-ups.
-No duplicate GPU request or recurring monitor was created; SLLM is untouched.
+Job 14278521 uses a snapshot of commit `5467d3631ff4ab6ad4b90d37e27f0b60ff13054e`. All 238 experiment and model Python source hashes match the original recovery process. The reference and replication environments report JAX/jaxlib 0.11.2, Flax 0.12.10 and NumPy 2.5.4. The original ran Python 3.12.15 and the replication uses 3.12.16. The preflight checks the declared checkpoint manifest and its internal digest. It records the scope of that identity check separately from payload verification. The original three-hour application timer is the only plan value the batch wrapper replaces. [Reference process identity](../results/direction3_context_updates/agent_noise_repair/provenance/session.json)
 
-## Simple agent illustration (pending)
+From this review branch, prepare a fresh directory with the published source before running the worker. Use the existing job for the current replication. The final command below is for a future independent run after checking both collaborators' queues for an equivalent job.
 
-See [agent design](DIRECTION3_AGENT.md). One delivery task, one step2 update,
-two matched branches: unchanged state versus A->G closed, with SC retained.
-The same ongoing plan should reroute S->A->G to S->B->G. The sandbox executes
-emitted move/deliver actions on copied state and checks legal delivery with the
-original package and goal. No live external tools or agent-specific SC/timing
-grid is added. The new oracle and adapter pass40 local checks; server CPU gate
-14262566 passed29 checks in75.090s (job elapsed1:53) on ins014. Deployed
-source/dependency identities match that gate exactly; the queued job was released
-after staging. The earlier gate14262542 is retained as a separate record. This is not a model-level agent success claim.
-
-## Launcher control-flow verification
-
-`tests/check_revision_launcher.sh` runs the actual deployed launcher with a
-mocked GPU query/worker only. All three probes pass: normal worker return,
-worker exit137, and source-gate failure. Real source/dependency identities and
-worker CLI arguments are checked; an interactive dummy recovery shell is retained,
-and the failed gate never starts a worker. No checkpoint or live GPU allocation
-is used or exited by this probe. Record: `results/direction3_validation/launcher_gate.json`.
-Full-checkpoint loading, native replay and new-case semantics remain GPU gates.
+```bash
+set -e -o pipefail
+repo=$(git rev-parse --show-toplevel)
+cd "$repo"
+pin=5467d3631ff4ab6ad4b90d37e27f0b60ff13054e
+py=/insomnia001/depts/edu/users/wt2358/envs/allm-direction2/bin/python
+checkpoint=/insomnia001/depts/edu/users/yc4953/models/diffusiongemma-26B-A4B-it
+mkdir -p "$repo/outputs"
+study=$(mktemp -d "$repo/outputs/direction3-followup-XXXXXXXX")
+mkdir "$study/source"
+git archive "$pin" configs datasets dg exp_code scripts tests \
+  results/direction3_context_updates/agent_noise_repair/provenance/session.json | tar -xf - -C "$study/source"
+cp scripts/direction3_followup.py scripts/direction3_followup.sbatch "$study/"
+cd "$study/source"
+export PYTHONPATH="$PWD:$PWD/dg:$PWD/tests" JAX_PLATFORMS=cpu PYTHONDONTWRITEBYTECODE=1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+"$py" -B "$study/direction3_followup.py" check --study "$study" --checkpoint "$checkpoint"
+"$py" -B -m unittest -v test_dynamic_revision_protocol test_dynamic_revision_integration \
+  test_known_revision_cases test_revision_suite test_resident_command_failure
+squeue -h -u wt2358,yc4953 -o '%i %u %j %T'
+sbatch --parsable --chdir="$study/source" --output="$study/slurm-%j.out" --error="$study/slurm-%j.err" \
+  "$study/direction3_followup.sbatch" "$study" "$py" "$checkpoint"
+```

@@ -1,0 +1,13 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796515936.280211  709251 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796515938.080897  709251 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+test_both_layouts_have_identical_code_and_relative_treatments (test_alignment.AlignmentTests.test_both_layouts_have_identical_code_and_relative_treatments) ... ok
+test_decision_requires_two_paired_workers_and_layout_specificity (test_alignment.AlignmentTests.test_decision_requires_two_paired_workers_and_layout_specificity) ... ok
+test_native_tiny_loop_all_branches_and_restore_after_failure (test_alignment.AlignmentTests.test_native_tiny_loop_all_branches_and_restore_after_failure) ... ok
+test_requires_untreated_active_unique_exact_prefix_and_room (test_alignment.AlignmentTests.test_requires_untreated_active_unique_exact_prefix_and_room) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 11.328s
+
+OK

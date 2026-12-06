@@ -1,0 +1,27 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796515615.720648  701043 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796515626.565895  701043 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+test_atomic_complete_if_and_disjoint_controls (scripts.direction2_constructs_tests.Constructs.test_atomic_complete_if_and_disjoint_controls) ... ok
+test_centered_family_transfer_and_site_alignment (scripts.direction2_constructs_tests.Constructs.test_centered_family_transfer_and_site_alignment) ... ok
+test_organic_screen_freezes_identity_and_step_on_repeat (scripts.direction2_constructs_tests.Constructs.test_organic_screen_freezes_identity_and_step_on_repeat) ... ok
+test_real_tokenizer_natural_full_span_and_suffix_preserved (scripts.direction2_constructs_tests.Constructs.test_real_tokenizer_natural_full_span_and_suffix_preserved) ... ok
+test_tiny_native_loop_all_sequence_conditions_and_failure_restore (scripts.direction2_constructs_tests.Constructs.test_tiny_native_loop_all_sequence_conditions_and_failure_restore) ... ok
+test_tiny_native_loop_single_binding_balanced_control (scripts.direction2_constructs_tests.Constructs.test_tiny_native_loop_single_binding_balanced_control) ... ok
+test_isolated_function_examples_and_unsupported_code (scripts.direction2_constructs_report_tests.ReportTests.test_isolated_function_examples_and_unsupported_code) ... ok
+test_raw_reanalysis_and_detection_of_missing_observations (scripts.direction2_constructs_report_tests.ReportTests.test_raw_reanalysis_and_detection_of_missing_observations) ... ok
+test_registered_mbpp_function_uses_restricted_dictionary_harness (scripts.direction2_constructs_report_tests.ReportTests.test_registered_mbpp_function_uses_restricted_dictionary_harness) ... ok
+test_batched_host_conversion_eliminates_jax_unstack (test_direction2_decode_transport.DecodeTransportTests.test_batched_host_conversion_eliminates_jax_unstack) ... ok
+test_installation_preserves_restore_result_and_releases_hook (test_direction2_decode_transport.DecodeTransportTests.test_installation_preserves_restore_result_and_releases_hook) ... ok
+test_prior_native_failure_is_reported_before_decode (test_direction2_decode_transport.DecodeTransportTests.test_prior_native_failure_is_reported_before_decode) ... ok
+test_assignment_uses_visible_gpus_and_records_driver (test_direction2_construct_placement.ConstructPlacementTest.test_assignment_uses_visible_gpus_and_records_driver) ... ok
+test_failed_predecessor_keeps_original_policy (test_direction2_construct_placement.ConstructPlacementTest.test_failed_predecessor_keeps_original_policy) ... ok
+test_single_h100_capacity_and_unpinned_assignment (test_direction2_construct_placement.ConstructPlacementTest.test_single_h100_capacity_and_unpinned_assignment) ... ok
+test_startup_diagnostics_cancel_on_native_error (test_direction2_construct_placement.ConstructPlacementTest.test_startup_diagnostics_cancel_on_native_error) ... ok
+test_submission_pins_node_and_typed_pair (test_direction2_construct_placement.ConstructPlacementTest.test_submission_pins_node_and_typed_pair) ... ok
+test_unallocated_deadline_predecessor (test_direction2_construct_placement.ConstructPlacementTest.test_unallocated_deadline_predecessor) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 28.258s
+
+OK

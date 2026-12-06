@@ -1,0 +1,15 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796518406.718527  770033 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796518408.024321  770033 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+test_native_row_maps_preserve_suffix_and_block_semantics (test_block_sc.TransportTests.test_native_row_maps_preserve_suffix_and_block_semantics) ... ok
+test_screen_requires_real_conditional_and_matches_each_row (test_block_sc.TransportTests.test_screen_requires_real_conditional_and_matches_each_row) ... ok
+test_structural_endpoint_and_plot_keep_layouts_separate (test_block_sc.TransportTests.test_structural_endpoint_and_plot_keep_layouts_separate) ... ok
+test_two_member_native_loop_and_independent_raw_replay (test_block_sc.TransportTests.test_two_member_native_loop_and_independent_raw_replay) ... Tiny native first-step SC-only changed top-logit entries native_left 0 of 1024
+Tiny native first-step SC-only changed top-logit entries reserved_right 0 of 1024
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 13.545s
+
+OK

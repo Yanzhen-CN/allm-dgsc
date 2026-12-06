@@ -16,19 +16,19 @@ controls, 31 selected step traces, three figures, and exact execution-source
 provenance. The evidence supports case-level conclusions, not population rates.
 See [method taxonomy](docs/INTERVENTION_TAXONOMY.md) for what counts as an operator.
 
-Direction 2 tested whether shifting self-conditioning predictions changes where
-code appears during generation. The MBPP277 pilot completed five conditions,
-with one eligibility skip. In the whole-conditional follow-up, none of the four
-comparisons across two prompts and two workers retained the shifted conditional.
-[Results and evidence](docs/DIRECTION2_RESULTS.md)
+Direction 2 tested whether moving a model prediction can move code in the
+generated text. The original canvas edit retained the conditional in 0/4
+comparisons. In a later test on one prompt and seed, moving the whole block's
+self-conditioning put the conditional in the requested position through native
+stopping in both fresh workers. [Pilot and earlier studies](docs/DIRECTION2_RESULTS.md)
+and [whole-block controls and decoded outputs](docs/DIRECTION2_BLOCK_SC_RESULTS.md).
 
-Direction 3 now has [two context-update case studies](results/direction3_context_updates/round1/README.md)
-and a [continuous revision example](results/direction3_context_updates/reversal/README.md):
-the same active generation changes `11 -> 13 -> 11` after two context updates.
-Matched controls and full-checkpoint replay gates pass; these are case-level
-observations, not population rates. Further context experiments are queued; a [simple delivery-agent illustration](docs/DIRECTION3_AGENT.md)
-is implemented but has no model result yet. See [suite design](docs/DIRECTION3_SUITE.md)
-and [execution status](docs/DIRECTION3_RUN.md).
+Direction 3 has [context-revision evidence](results/direction3_context_updates/README.md):
+repeated math updates and a simulated delivery agent. In the late agent case,
+context updates alone fail; local canvas noise plus one SC reset enables valid
+rerouting, with unchanged-world and exact-repeat controls. These are case-level
+findings. See [exact prompt pairs](docs/DIRECTION3_PROMPT_EXAMPLES.md) and
+[execution status](docs/DIRECTION3_RUN.md).
 
 ## Layout
 

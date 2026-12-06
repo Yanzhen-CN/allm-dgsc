@@ -1,0 +1,132 @@
+{
+  "name": "direction2-native-block-sc-v1",
+  "registered": "2026-12-05T19:43:34.743572-05:00",
+  "parent": "outputs/direction2-constructs-h100-20261204-135133-on-allocation",
+  "prefix_study": "outputs/direction2-prefix-alignment-20261205-190350",
+  "prerequisite_job": "14271922",
+  "historical_job": "14257752",
+  "case": "clip_high",
+  "member": 3,
+  "batch": [
+    "squared_positive",
+    "double_even",
+    "clip_low",
+    "clip_high"
+  ],
+  "seed": 100008,
+  "step": 3,
+  "canvas_length": 256,
+  "horizon": 8,
+  "workers": [
+    1,
+    2
+  ],
+  "arms": [
+    "neither",
+    "identity_copy",
+    "canvas_only",
+    "sc_only",
+    "both",
+    "repeat_sc_only",
+    "repeat_both"
+  ],
+  "order": {
+    "1": [
+      "native_left",
+      "reserved_right"
+    ],
+    "2": [
+      "reserved_right",
+      "native_left"
+    ]
+  },
+  "parts": {
+    "filler": [
+      140,
+      63634,
+      578,
+      236743,
+      236771,
+      107
+    ],
+    "initialization": [
+      140,
+      236762,
+      578,
+      1123,
+      107
+    ],
+    "conditional": [
+      140,
+      584,
+      1123,
+      1890,
+      4576,
+      236787,
+      107,
+      144,
+      236762,
+      578,
+      4576,
+      107
+    ],
+    "suffix": [
+      140,
+      2060,
+      570,
+      107,
+      2717
+    ]
+  },
+  "prefix": [
+    100,
+    45518,
+    107,
+    101,
+    2717,
+    6719,
+    107,
+    2063,
+    13650,
+    236779,
+    11480,
+    236769,
+    236781,
+    236764,
+    4576,
+    1473,
+    107
+  ],
+  "start": 17,
+  "end_tokens": [
+    1,
+    106,
+    50
+  ],
+  "eos": 1,
+  "selection": "Development fixture selected from job 14257752 using only untouched native traces. Fixed step 3, same original 4-prompt batch and seed. Require active focus, fixed exact native chat header and source at rows 17..44, all 23 assignment/conditional rows accepted, target token top-1 on all 23 rows with p >= 0.50. Otherwise skip both units with all checks. No alternative prompt/step. Right unit also requires a native end marker within 12 rows after the code fence followed by six EOS rows available to reserve; skip that unit if absent.",
+  "native_left": "Native unchanged root. In native [U,A,B], swap the independent six-token U=unused = 0 line with the 17-token computation A+B (y = x and the whole if plus body). Target [A,B,U]. True native canvas stays intact in SC-only. Move computational block six positions left. No preparation or tail writes.",
+  "reserved_right": "Use the true 12-token native conditional at rows 28..39. Prepare the same six-slot gap after it in every arm, copying the existing native U line (tokens + raw logits + actual carried embeddings) into the gap, and shifting the suffix through the first end marker six rows right. Discard only six EOS canvas IDs; save all source/destination identities. Common [U,A,B,U,return] becomes [U,A,U,B,return] by exchanging B with the adjacent six-row U. The repeated inert assignment occurs in both baselines. Header, original donor coordinates, return and scratch semantics preserved. Destination rows 34..45 are displaced from the model\u2019s original coordinates. SC-only leaves the complete shared prepared canvas unchanged.",
+  "dose": "Move each entire stored vocabulary-logit row and its exact paired BF16 native SC carry row together from one simultaneous pre-write snapshot. No re-encoding, renorm, temperature or synthetic one-hot. Canvas treatment uses same coordinate permutation independently. Coupled self-copy and two restored repeats. No intervention after the fork. Preserve batch, PRNG, done, cache, positions, masks, native loop and adaptive stopping.",
+  "primary": "At first follow-up (completed step 4), measure emitted exact 12-token conditional at the shifted absolute target, full intended region (both statements and initialization where moved), plus matched donor-vs-target probability and fraction/number correct. SC-only evidence requires whole target block + full rearranged region in SC-only and absent in neither, both workers for same layout. Added value of SC with canvas requires both to meet full-geometry endpoint while canvas-only does not, both workers. Joint specificity additionally reports whether SC-only already suffices. Report all four cells and descriptive additive interaction per worker; no pooled samples or statistical test.",
+  "secondary": "Separate imposed, sampled, accepted, emitted, SC probability, semantic tokens, AST, changes outside edited positions, final native-trimmed text and stopping versus same-worker same-layout control. Record all row identities before/after, full-state/trace identity of sham and repeats, exact restoration, and native parity. Isolated function fixture tests only for terminal complete functions. Ineligible units and stopped horizons have no counterfactual value. Two layouts differ in direction, block size and preparation; complementary assays, never a signed comparison.",
+  "allocation": {
+    "gpus": 1,
+    "model": "NVIDIA H100 PCIe",
+    "minimum_total_mib": 80000,
+    "minutes": 120,
+    "submissions": 1,
+    "after_successful_job": "14271922"
+  },
+  "reference_hashes": {
+    "outputs/direction2-prefix-alignment-20261205-190350/freeze.json": "26c3e2846424b123bb7ff7b17f2dc5d07fcb2f30b2f3e9f0089f9c2fb742fbd9",
+    "outputs/direction2-prefix-alignment-20261205-190350/protocol.json": "ffab12433489ed127d4ffe78aa1da4f8bf4ae85cfd93bcc6daf42294553be784",
+    "outputs/direction2-prefix-alignment-20261205-190350/alignment.py": "e6a3aa19249d1269765423caa8907ca00421beb45c4f6a441ad97823fd369435",
+    "outputs/direction2-prefix-alignment-20261205-190350/workflow.py": "01664cd151577529d13d83fe174bb0d422d2b132ff2609cbb5d6668d4cb40a41",
+    "outputs/direction2-prefix-alignment-20261205-190350/readout.py": "bd184bdfe3c092407bf6b46c97c373e5c9a32433dfafe78ec3cf4b39aec26288",
+    "outputs/direction2-prefix-alignment-20261205-190350/status.py": "d636c55b35b527dc02ece16599960ccc528c2a00d3958017a3e76f124d6fde99",
+    "outputs/direction2-constructs-h100-20261204-135133-on-allocation/design.json": "e5beb1702bed8b80cfa4a830b0057431147313376f1ffffd94f844709ad414ed",
+    "outputs/direction2-constructs-h100-20261204-135133-on-allocation/job-14257752/worker_1/custom_gate/native_events.npz": "0c0857a90fb75bd9328ff4d9995a14ca8be28a128ac52ecf4943bc269ea0ed6e",
+    "outputs/direction2-constructs-h100-20261204-135133-on-allocation/job-14257752/worker_2/custom_gate/native_events.npz": "0c0857a90fb75bd9328ff4d9995a14ca8be28a128ac52ecf4943bc269ea0ed6e"
+  }
+}

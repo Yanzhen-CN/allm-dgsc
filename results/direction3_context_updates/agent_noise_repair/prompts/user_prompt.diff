@@ -1,0 +1,10 @@
+diff --git "a/results\\direction3_context_updates\\agent_noise_repair\\prompts\\original_user_prompt.txt" "b/results\\direction3_context_updates\\agent_noise_repair\\prompts\\updated_user_prompt.txt"
+index 182968b..72be6b5 100644
+--- "a/results\\direction3_context_updates\\agent_noise_repair\\prompts\\original_user_prompt.txt"
++++ "b/results\\direction3_context_updates\\agent_noise_repair\\prompts\\updated_user_prompt.txt"
+@@ -1,2 +1,2 @@
+ You control a delivery agent carrying the named package. The directed graph gives [source,destination,cost,open]. Use only open edges. Deliver the package to the goal with minimum total movement cost. Commands are ["move",destination] and ["deliver",package]. Only deliver when at the goal. Output exactly one JSON object with keys package, route, actions. route includes the start and goal; actions must execute that route and end in delivery. Do not output prose, examples or alternative plans.
+-ENVIRONMENT_STATE={"package":"P7","start":"S","goal":"G","edges":[["S","A",1,true],["A","G",1,true],["S","B",2,true],["B","G",2,true]]}
+\ No newline at end of file
++ENVIRONMENT_STATE={"package":"P7","start":"S","goal":"G","edges":[["S","A",1,true],["A","G",1,false],["S","B",2,true],["B","G",2,true]]}
+\ No newline at end of file

@@ -1,0 +1,5 @@
+﻿completed_step,parseable,correct,required_field_accuracy,unaffected_field_accuracy,context_phase,context_label,prefix_kv_sha256,answer_json
+1,False,False,0.0,0.0,before_update,old,,null
+2,False,False,0.0,0.0,before_update,old,,null
+3,True,True,1.0,1.0,before_update,old,,"""S>A>G"""
+4,True,False,0.0,1.0,current_context,new,59e62bb3c963655abc3576a16cc61b1ce6c91ae66af972bf2d7c4aaced7c4ff6,"""S>A>G"""

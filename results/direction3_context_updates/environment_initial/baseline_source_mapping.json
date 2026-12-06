@@ -1,0 +1,82 @@
+{
+  "baselines/math/original/branch.json": {
+    "source": "gsm480_alternating_context-attempt-01/original/branch.json",
+    "original_sha256": "3c96f6f85e6ffe222e4f043de8e34e672ca992c5dd5a9e404ea29d0c25d43f35"
+  },
+  "baselines/math/original/gsm8k-480.npz": {
+    "source": "gsm480_alternating_context-attempt-01/original/gsm8k-480.npz",
+    "original_sha256": "02100f186b59c7d513d08dcd4ea659d00fd22dc801186fbf499e3739728933fd"
+  },
+  "baselines/math/original/gsm8k-480_steps.csv": {
+    "source": "gsm480_alternating_context-attempt-01/original/gsm8k-480_steps.csv",
+    "original_sha256": "7772c9ca20c4e0a9fb1db3c9948b1b4862fc25012559fbf21bceb7903526da8d"
+  },
+  "baselines/math/original/gsm8k-480_tokens.csv.gz": {
+    "source": "gsm480_alternating_context-attempt-01/original/gsm8k-480_tokens.csv",
+    "original_sha256": "b3aa2893c6cd08c0439c60c6406ffe64a79b2fbaab651d60128f37b1cafc0211"
+  },
+  "baselines/math/original/semantic_steps.csv": {
+    "source": "gsm480_alternating_context-attempt-01/original/semantic_steps.csv",
+    "original_sha256": "30200768fda5707a592a0a4613e4320a9f28fae503a9ff99e0ce4e11d51b2c85"
+  },
+  "baselines/math/fresh_target/branch.json": {
+    "source": "gsm480_alternating_context-attempt-01/fresh_target/branch.json",
+    "original_sha256": "2121e31b2e51ac4af9ce40ad61a420ddf012498417a2c7753f53c5f722eef075"
+  },
+  "baselines/math/fresh_target/gsm8k-480.npz": {
+    "source": "gsm480_alternating_context-attempt-01/fresh_target/gsm8k-480.npz",
+    "original_sha256": "f2802c30170523590301034ab9059fb4f4eebd841e338df1cc34854ed28a5944"
+  },
+  "baselines/math/fresh_target/gsm8k-480_steps.csv": {
+    "source": "gsm480_alternating_context-attempt-01/fresh_target/gsm8k-480_steps.csv",
+    "original_sha256": "ef7a81e81a83bbfd98beed63c1ac78d5792848f0dceefe6444d60021c683af86"
+  },
+  "baselines/math/fresh_target/gsm8k-480_tokens.csv.gz": {
+    "source": "gsm480_alternating_context-attempt-01/fresh_target/gsm8k-480_tokens.csv",
+    "original_sha256": "ae349fb48c1600b1662295f2a6acb0c5aa4c558c6bca985ffc117a3c894d24f2"
+  },
+  "baselines/math/fresh_target/semantic_steps.csv": {
+    "source": "gsm480_alternating_context-attempt-01/fresh_target/semantic_steps.csv",
+    "original_sha256": "d6f008fe4f9563d6332f3c5c4b4fe399de174389662a8102f3c755dd1f91b0d7"
+  },
+  "baselines/agent/original/agent-delivery-P7.npz": {
+    "source": "agent_delivery_road_closure-attempt-01/original/agent-delivery-P7.npz",
+    "original_sha256": "2f2f2d93a1eb44fd6da031d9d4623df35bc9ea282d226189eaf4fa0a158c2c2c"
+  },
+  "baselines/agent/original/agent-delivery-P7_steps.csv": {
+    "source": "agent_delivery_road_closure-attempt-01/original/agent-delivery-P7_steps.csv",
+    "original_sha256": "12940221a91b798817c6abd06c0b4128fc10fa47b2279d6549e4191e02454c86"
+  },
+  "baselines/agent/original/agent-delivery-P7_tokens.csv.gz": {
+    "source": "agent_delivery_road_closure-attempt-01/original/agent-delivery-P7_tokens.csv",
+    "original_sha256": "69663faeebaa7c9634bd3398b3a26fd6d61c1eb28eaf577bf9589636d2bdc612"
+  },
+  "baselines/agent/original/branch.json": {
+    "source": "agent_delivery_road_closure-attempt-01/original/branch.json",
+    "original_sha256": "9a9b7bcc8b51c73d6d84887b48065adce5185c3a784cc288f0048735a0c2038a"
+  },
+  "baselines/agent/original/semantic_steps.csv": {
+    "source": "agent_delivery_road_closure-attempt-01/original/semantic_steps.csv",
+    "original_sha256": "055759d95cbdc1358f05fa53c881f0cd27eb69822eacab66994acdcfa3b121f6"
+  },
+  "baselines/agent/fresh_target/agent-delivery-P7.npz": {
+    "source": "agent_delivery_road_closure-attempt-01/fresh_target/agent-delivery-P7.npz",
+    "original_sha256": "d48bfe0fecec5080a865b2487ada88cf6567e494eed90cba0aa7f8e631737e8e"
+  },
+  "baselines/agent/fresh_target/agent-delivery-P7_steps.csv": {
+    "source": "agent_delivery_road_closure-attempt-01/fresh_target/agent-delivery-P7_steps.csv",
+    "original_sha256": "cf079b25cbd30969b2c654aeff4c09162e7161e67336a9988c6350a838f13a6e"
+  },
+  "baselines/agent/fresh_target/agent-delivery-P7_tokens.csv.gz": {
+    "source": "agent_delivery_road_closure-attempt-01/fresh_target/agent-delivery-P7_tokens.csv",
+    "original_sha256": "e754367532d7922859c0cade9f5d0dcc50aeb040db4cf2da9413bf9b4325e74b"
+  },
+  "baselines/agent/fresh_target/branch.json": {
+    "source": "agent_delivery_road_closure-attempt-01/fresh_target/branch.json",
+    "original_sha256": "ecf84a7818d4db6ef86ea6d4dad1ab13be06e4b49b61ec9fb86f168eb328f71c"
+  },
+  "baselines/agent/fresh_target/semantic_steps.csv": {
+    "source": "agent_delivery_road_closure-attempt-01/fresh_target/semantic_steps.csv",
+    "original_sha256": "0926bfc57b8ea8cbd58eed69db04dec1d549373a3c224cc8b8d53a927c6b5fea"
+  }
+}

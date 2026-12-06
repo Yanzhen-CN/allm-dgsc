@@ -1,0 +1,9 @@
+test_cpu_gate_requires_a_successful_run (test_workflow.WorkflowTests.test_cpu_gate_requires_a_successful_run) ... ok
+test_duplicate_filter_ignores_unrelated_jobs (test_workflow.WorkflowTests.test_duplicate_filter_ignores_unrelated_jobs) ... ok
+test_only_known_legacy_error_can_pass_with_a_nonzero_exit (test_workflow.WorkflowTests.test_only_known_legacy_error_can_pass_with_a_nonzero_exit) ... ok
+test_registration_preserves_all_scientific_inputs_and_uses_allocation_deadline (test_workflow.WorkflowTests.test_registration_preserves_all_scientific_inputs_and_uses_allocation_deadline) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+OK

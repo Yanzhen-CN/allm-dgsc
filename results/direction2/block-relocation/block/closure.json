@@ -1,0 +1,91 @@
+{
+  "job": "14272003",
+  "time": "2026-12-06T04:37:04.083600-05:00",
+  "state": "COMPLETED",
+  "queue": "",
+  "accounting": "14272003|COMPLETED|0:0|2026-12-06T03:50:32|2026-12-06T04:34:50|00:44:18|ins048",
+  "workflow": "complete",
+  "workers": {
+    "1": {
+      "status": "complete",
+      "gates": {
+        "load_and_original_generation": "passed",
+        "gsm": "passed",
+        "original_mbpp": "passed",
+        "custom_batch": "passed"
+      },
+      "units": {
+        "native_left": {
+          "status": "complete",
+          "checks": {
+            "unmodified_continuation_native": true,
+            "identity_copy_bitwise_equal": true,
+            "repeat_sc_only_bitwise_equal": true,
+            "repeat_both_bitwise_equal": true,
+            "restore": true
+          },
+          "path": "native_left/unit.json"
+        },
+        "reserved_right": {
+          "status": "complete",
+          "checks": {
+            "identity_copy_bitwise_equal": true,
+            "repeat_sc_only_bitwise_equal": true,
+            "repeat_both_bitwise_equal": true,
+            "restore": true
+          },
+          "path": "reserved_right/unit.json"
+        }
+      }
+    },
+    "2": {
+      "status": "complete",
+      "gates": {
+        "load_and_original_generation": "passed",
+        "gsm": "passed",
+        "original_mbpp": "passed",
+        "custom_batch": "passed"
+      },
+      "units": {
+        "reserved_right": {
+          "status": "complete",
+          "checks": {
+            "identity_copy_bitwise_equal": true,
+            "repeat_sc_only_bitwise_equal": true,
+            "repeat_both_bitwise_equal": true,
+            "restore": true
+          },
+          "path": "reserved_right/unit.json"
+        },
+        "native_left": {
+          "status": "complete",
+          "checks": {
+            "unmodified_continuation_native": true,
+            "identity_copy_bitwise_equal": true,
+            "repeat_sc_only_bitwise_equal": true,
+            "repeat_both_bitwise_equal": true,
+            "restore": true
+          },
+          "path": "native_left/unit.json"
+        }
+      }
+    }
+  },
+  "verified_completion": true,
+  "decision": {
+    "native_left": {
+      "workers": 2,
+      "sc_sufficient": 2,
+      "sc_adds_to_canvas": 2,
+      "joint_only": 0
+    },
+    "reserved_right": {
+      "workers": 2,
+      "sc_sufficient": 0,
+      "sc_adds_to_canvas": 2,
+      "joint_only": 2
+    }
+  },
+  "summary": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-block-sc-20261205-194334/job-14272003/analysis-final/summary.json",
+  "summary_sha256": "804df26ffd34a9f767f6f3a22412501848592c1d1080c526e5dcc7b826da1310"
+}

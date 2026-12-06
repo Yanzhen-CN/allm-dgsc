@@ -1,0 +1,91 @@
+{
+  "protocol": "direction2-prefix-alignment-v1",
+  "registered_at": "2026-12-05T19:03:50.228156-05:00",
+  "parent": "outputs/direction2-constructs-h100-20261204-135133-on-allocation",
+  "parent_job": 14257752,
+  "reference_hashes": {
+    "design.json": "e5beb1702bed8b80cfa4a830b0057431147313376f1ffffd94f844709ad414ed",
+    "launch_freeze.json": "b4a1e9214c6cce19f5f17d1486446577d434449a37ad1c75cb2289ba93053d83",
+    "collection_freeze.json": "90ab724169b7921de364e758c086ec0d1cd0fd89be43db90d9aa4490ee1ef57a",
+    "execution.json": "b8ed11dd6b1184abf2125562d0e9965413b287e474533054e8f78977b8af5e87",
+    "closure.json": "fd1a270958eb7e4025ffbe8254ceac3a6392f2b1169cf037844487e96bb264fe",
+    "job-14257752/analysis-primary/summary.json": "111c511449dacf991cdecca0d42a692a422be7877b0f53c0553d79266af5cbbf",
+    "interim-worker1-20261205-124808/location-comparison.json": "204e837275ce4bd60ab8137e40d8e494c263ed89094d6bbeddf533cc39c54d74",
+    "job-14257752/worker_1/sequence_clip_high/geometry.json": "3048e46772b8cfb53014137e671db56f926b82e7477a7cdc4fec77b5e55dec3b",
+    "job-14257752/worker_2/sequence_clip_high/geometry.json": "3048e46772b8cfb53014137e671db56f926b82e7477a7cdc4fec77b5e55dec3b"
+  },
+  "question": "Does preserving the native chat prefix, code fence and function header allow the six-token conditional move to survive on clip_high?",
+  "case": "clip_high",
+  "member": 3,
+  "seed": 100008,
+  "batch": [
+    "squared_positive",
+    "double_even",
+    "clip_low",
+    "clip_high"
+  ],
+  "completed_step": 2,
+  "canvas_length": 256,
+  "horizon": 8,
+  "full_native_prefix": [
+    100,
+    45518,
+    107,
+    101,
+    2717,
+    6719,
+    107,
+    2063,
+    13650,
+    236779,
+    11480,
+    236769,
+    236781,
+    236764,
+    4576,
+    1473,
+    107
+  ],
+  "fence_row": 4,
+  "first_def_row": 7,
+  "header_end_exclusive": 17,
+  "offset": 4,
+  "shift": 6,
+  "eligibility": "Untreated focus active after completed step 2, native prefix bytes/tokens exactly match the registered 17-token prefix, fenced header occurs uniquely at row 4, both layouts and full source/destination fit. If ineligible skip both layouts for the worker. No replacement of case, offset or step.",
+  "layouts": {
+    "row_zero": "Original prepared fenced function starts at row zero.",
+    "native_prefix": "Retain native rows 0..16. The same prepared function body starts immediately after the native header, four tokens later than in row_zero."
+  },
+  "worker_order": {
+    "1": [
+      "row_zero",
+      "native_prefix"
+    ],
+    "2": [
+      "native_prefix",
+      "row_zero"
+    ]
+  },
+  "branches": [
+    "scaffold",
+    "self_copy",
+    "keyword_and_declaration",
+    "block_and_declaration",
+    "repeat_combined"
+  ],
+  "edits": "Complete branch moves saved if and body six tokens right into the spare assignment and writes the original six-token dummy = 0 line into vacated slots. Keyword control moves only if with identical filler. Each layout has its own scaffold, physical self-copy and full-edit repeat. Each layout starts from the identical native state, cache and PRNG. Native stopping applies.",
+  "primary": "At the first native follow-up (completed step 3), emitted canvas has every moved block token and every filler token in their registered rows. The full edit passes only if its scaffold and keyword-plus-filler controls both lack the joint event. Repeat and self-copy and full restoration required.",
+  "decision": "Evaluate each prompt-worker layout once. Alignment-specific retention requires both valid workers to pass in native_prefix and fail in row_zero. An aligned pass in both but an original-layout pass is not specific to alignment. Two eligible aligned failures close this relocation assay. Mixed, ineligible, interrupted or invalid units do not establish replicated success/failure.",
+  "secondary": "Separate imposed tokens, sampled tokens, acceptance, emitted IDs and probabilities at each target row, first-step and later outcomes against same-worker same-layout controls, focus stop/censor, native-trimmed final text, isolated examples, changed rows outside edits. Report physical GPU, fresh-prefill identities and worker drift.",
+  "scope": "One prompt, one seed with two fresh sequential processes in one H100 allocation. The other three batch members remain as in the parent. No sign-reversal, new prompts, new seeds or automated follow-up.",
+  "allocation": {
+    "count": 1,
+    "type": "h100",
+    "partition": "burst",
+    "qos": "burst",
+    "account": "edu",
+    "cpus": 16,
+    "memory": "72G",
+    "maximum_minutes": 120
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "baselines/original/agent-delivery-P7.npz": {
+    "original_file": "original/agent-delivery-P7.npz",
+    "sha256": "2f2f2d93a1eb44fd6da031d9d4623df35bc9ea282d226189eaf4fa0a158c2c2c"
+  },
+  "baselines/original/agent-delivery-P7_steps.csv": {
+    "original_file": "original/agent-delivery-P7_steps.csv",
+    "sha256": "12940221a91b798817c6abd06c0b4128fc10fa47b2279d6549e4191e02454c86"
+  },
+  "baselines/original/agent-delivery-P7_tokens.csv.gz": {
+    "original_file": "original/agent-delivery-P7_tokens.csv",
+    "sha256": "69663faeebaa7c9634bd3398b3a26fd6d61c1eb28eaf577bf9589636d2bdc612"
+  },
+  "baselines/original/branch.json": {
+    "original_file": "original/branch.json",
+    "sha256": "9a9b7bcc8b51c73d6d84887b48065adce5185c3a784cc288f0048735a0c2038a"
+  },
+  "baselines/original/semantic_steps.csv": {
+    "original_file": "original/semantic_steps.csv",
+    "sha256": "055759d95cbdc1358f05fa53c881f0cd27eb69822eacab66994acdcfa3b121f6"
+  },
+  "baselines/fresh_target/agent-delivery-P7.npz": {
+    "original_file": "fresh_target/agent-delivery-P7.npz",
+    "sha256": "d48bfe0fecec5080a865b2487ada88cf6567e494eed90cba0aa7f8e631737e8e"
+  },
+  "baselines/fresh_target/agent-delivery-P7_steps.csv": {
+    "original_file": "fresh_target/agent-delivery-P7_steps.csv",
+    "sha256": "cf079b25cbd30969b2c654aeff4c09162e7161e67336a9988c6350a838f13a6e"
+  },
+  "baselines/fresh_target/agent-delivery-P7_tokens.csv.gz": {
+    "original_file": "fresh_target/agent-delivery-P7_tokens.csv",
+    "sha256": "e754367532d7922859c0cade9f5d0dcc50aeb040db4cf2da9413bf9b4325e74b"
+  },
+  "baselines/fresh_target/branch.json": {
+    "original_file": "fresh_target/branch.json",
+    "sha256": "ecf84a7818d4db6ef86ea6d4dad1ab13be06e4b49b61ec9fb86f168eb328f71c"
+  },
+  "baselines/fresh_target/semantic_steps.csv": {
+    "original_file": "fresh_target/semantic_steps.csv",
+    "sha256": "0926bfc57b8ea8cbd58eed69db04dec1d549373a3c224cc8b8d53a927c6b5fea"
+  }
+}

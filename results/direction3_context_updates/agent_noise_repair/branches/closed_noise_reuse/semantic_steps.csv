@@ -1,0 +1,7 @@
+﻿completed_step,parseable,correct,required_field_accuracy,unaffected_field_accuracy,context_phase,context_label,prefix_kv_sha256,answer_json
+1,False,False,0.0,0.0,before_update,old,,null
+2,False,False,0.0,0.0,before_update,old,,null
+3,True,True,1.0,1.0,before_update,old,,"""S>A>G"""
+4,True,False,0.0,1.0,current_context,new,648e9485130e13ab23e2fb20e098632f1bb4fd5e6118e1e6da8bdc3ce1b924d0,"""S>इंदौर>G"""
+5,True,False,0.0,1.0,current_context,new,648e9485130e13ab23e2fb20e098632f1bb4fd5e6118e1e6da8bdc3ce1b924d0,"""S>A>G"""
+6,True,False,0.0,1.0,current_context,new,648e9485130e13ab23e2fb20e098632f1bb4fd5e6118e1e6da8bdc3ce1b924d0,"""S>A>G"""

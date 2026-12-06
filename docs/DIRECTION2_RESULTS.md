@@ -10,6 +10,7 @@ The frozen positional pilot completed **five of six conditions** on MBPP277. It 
 | [Matched-dose study](DIRECTION2_VIABILITY_RESULTS.md) | Four primary dose-matching skips and one validated centered quote pair | One prompt |
 | [Whole-conditional and binding study](DIRECTION2_CONSTRUCTS_RESULTS.md) | H100 job 14257752 ran all four prepared conditional comparisons. None retained the six-token shift and its `dummy = 0` filler at the first native step. The reverse-sign follow-up did not trigger. | Two clipping prompts, each repeated in two workers with the same seed |
 | [Retrospective H100 screen and expired allocation](DIRECTION2_CONSTRUCTS_OVERNIGHT.md) | 0/3 archived MBPP464 processes offered the target block. Earlier job 14245019 expired before allocation and produced zero intervention observations. | One archived prompt screened for eligibility |
+| [Prefix alignment and whole-block self-conditioning](DIRECTION2_BLOCK_SC_RESULTS.md) | Step 2 had 0/4 complete relocations after the canvas edit. At step 3 moving self-conditioning alone or with the canvas preserved the rearrangement through native stopping in both layouts and both workers. | One clipping prompt, one seed, two fresh workers per study |
 
 ## Original pilot
 
