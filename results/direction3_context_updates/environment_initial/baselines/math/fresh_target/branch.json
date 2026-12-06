@@ -1,0 +1,30 @@
+{
+  "case_id": "gsm8k:480",
+  "seed": 0,
+  "actual_total_steps": 17,
+  "canvases": 1,
+  "steps_per_canvas": "[17]",
+  "stop_reasons": "[\"adaptive\"]",
+  "steps_csv": "gsm8k-480_steps.csv",
+  "tokens_csv": "gsm8k-480_tokens.csv",
+  "decoded_canvas": "<|channel>thought\n<channel|>To find out how many tubes of paint Jasper has, we first need to determine how many of each color he has based on the information given about Ben.\n\n**Step 1: Determine how many tubes of blue paint Jasper has.**\nBen has 8 tubes of blue paint. Jasper has half as many tubes of blue paint as Ben.\n$8 \\div 2 = 4$ tubes of blue paint.\n\n**Step 2: Determine how many tubes of yellow paint Jasper has.**\nBen has 3 tubes of yellow paint. Jasper has three times as many tubes of yellow paint as Ben.\n$3 \\times 3 = 9$ tubes of yellow paint.\n\n**Step 3: Calculate the total number of tubes Jasper has.**\nAdd the blue paint tubes and yellow paint tubes together:\n$4 + 9 = 13$ tubes.\n\nJasper has 13 tubes of paint.\n\n#### 13<turn|>",
+  "scope": "canvas0",
+  "edits": [],
+  "focus_adaptive_stop": true,
+  "stop_reason": "adaptive",
+  "semantic_score": {
+    "correct": true,
+    "parseable": true,
+    "answer": "13",
+    "required_field_accuracy": null,
+    "unaffected_field_accuracy": null,
+    "details": {
+      "passed": true,
+      "prediction": "13",
+      "expected": "13",
+      "status": "ok"
+    },
+    "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+  },
+  "semantic_output_view": "Native EOS-masked view; raw canvas and token traces are preserved."
+}

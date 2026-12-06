@@ -134,6 +134,18 @@ def breakpoint_check(case, source, snapshot):
     state, events = source.snapshots[snapshot][:2]
     if bool(state.done[focus]):
         return dict(eligible=False, reason='focus_already_stopped')
+    replay=case.get('noise_replay')
+    if replay:
+        if (state.step!=replay['source_step'] or not events or
+            engine_signature(source)!=replay['source_state_trace_sha256']):
+            return dict(eligible=False,reason='noise_replay_source_identity_mismatch')
+        for site in replay['sites']:
+            pos=site['position']
+            if (int(state.canvas[focus,pos])!=site['old_token_id'] or
+                int(events[0]['before'][focus,pos])!=site['noise_token_id'] or
+                (replay.get('require_accepted',True) and not bool(events[-1]['accepted'][focus,pos]))):
+                return dict(eligible=False,reason='noise_replay_site_or_initial_noise_mismatch',position=pos)
+        return dict(eligible=True,reason='exact_source_and_initial_noise_matched',sites=replay['sites'])
     anchor = case.get('final_anchor')
     if not anchor:
         return dict(eligible=True, reason='fixed_clock; no semantic acceptance claim')

@@ -29,6 +29,12 @@ Matched controls and full-checkpoint replay gates pass; these are case-level
 observations, not population rates. Further context experiments are queued; a [simple delivery-agent illustration](docs/DIRECTION3_AGENT.md)
 is implemented but has no model result yet. See [suite design](docs/DIRECTION3_SUITE.md)
 and [execution status](docs/DIRECTION3_RUN.md).
+Direction 3 has [context-revision evidence](results/direction3_context_updates/README.md):
+repeated math updates and a simulated delivery agent. In the late agent case,
+context updates alone fail; local canvas noise plus one SC reset enables valid
+rerouting, with unchanged-world and exact-repeat controls. These are case-level
+findings. See [exact prompt pairs](docs/DIRECTION3_PROMPT_EXAMPLES.md) and
+[execution status](docs/DIRECTION3_RUN.md).
 
 ## Layout
 

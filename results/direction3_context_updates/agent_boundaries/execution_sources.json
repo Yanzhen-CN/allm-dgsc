@@ -1,0 +1,74 @@
+{
+  "execution_source/exp_code/common/canvas_debugger.py": {
+    "original_path": "exp_code/common/canvas_debugger.py",
+    "git_revision": "b93c47895b21bfa16ada60bea0b8afa5e4097caf",
+    "sha256": "3e6ccfce15447431163c95e49743726862b6c2a0a1f58caf2a1b3a26f1305e7c",
+    "runtime_source_record": "session.json"
+  },
+  "execution_source/exp_code/common/sc_sampler.py": {
+    "original_path": "exp_code/common/sc_sampler.py",
+    "git_revision": "a583eeb2c29bf38b4e30e773c920332a805ad5c1",
+    "sha256": "01e285bfeff00d40f2895e733062838f6e98c699cc12f71ed1d3135649fb0bf1",
+    "runtime_source_record": "session.json"
+  },
+  "execution_source/exp_code/baselines/scoring.py": {
+    "original_path": "exp_code/baselines/scoring.py",
+    "git_revision": "ffc54e2a69c6105628a9853bffc982606e9db5c1",
+    "sha256": "544d974d75eae56e0dca906e7c44a32628e3bb83381a10ec8e7d7ed0f5443251",
+    "runtime_source_record": "session.json"
+  },
+  "execution_source/exp_code/dynamic_revision/agent_world.py": {
+    "original_path": "exp_code/dynamic_revision/agent_world.py",
+    "git_revision": "7d32489b630a4fe50aa9eee4d8c5fc681632f6cc",
+    "sha256": "6c7ebaed8f62d5a07f57df56a1ae91bc9f0305e26a86908fdcc8923658a81ddd",
+    "runtime_source_record": "session.json"
+  },
+  "execution_source/exp_code/dynamic_revision/known_cases.py": {
+    "original_path": "exp_code/dynamic_revision/known_cases.py",
+    "git_revision": "7d32489b630a4fe50aa9eee4d8c5fc681632f6cc",
+    "sha256": "d2f0ce42fd2acce0f0e74e0405b11d02a066735cb74e055affce9640494fd044",
+    "runtime_source_record": "session.json"
+  },
+  "execution_source/exp_code/dynamic_revision/run.py": {
+    "original_path": "exp_code/dynamic_revision/run.py",
+    "git_revision": "b5a87ba6795f31a0aa5a438c885e0fddd1dc05a5",
+    "sha256": "ca0931c1be57884f46848b5614b2e425bb7ffe2375e27bbafd69c1765b7da444",
+    "runtime_source_record": "session.json"
+  },
+  "execution_source/exp_code/dynamic_revision/context.py": {
+    "original_path": "exp_code/dynamic_revision/context.py",
+    "git_revision": "e8dca717603707ca53e3a887c746772a4e42cd54",
+    "sha256": "ec53aa4682ff557314a102bd9f534a10df640ca9197ae7d7f08d00b4bde26099",
+    "runtime_source_record": "session.json"
+  },
+  "execution_source/exp_code/dynamic_revision/conditions.py": {
+    "original_path": "exp_code/dynamic_revision/conditions.py",
+    "git_revision": "05d87d50a571195c196b4cc030e62f70b8bfa86c",
+    "sha256": "6ca4661be5d7abc1263f8bfd5437e185f92ae02fead28f1d4a60a995b95d4d96",
+    "runtime_source_record": "session.json"
+  },
+  "execution_source/exp_code/dynamic_revision/rules.py": {
+    "original_path": "exp_code/dynamic_revision/rules.py",
+    "git_revision": "af34d3820ad74bc607c8c64d3482b10e75944355",
+    "sha256": "3513ac698e399fb9ace39f6ef757511ae38c325fb6ebd21010fe635d43c3c527",
+    "runtime_source_record": "session.json"
+  },
+  "execution_source/exp_code/dynamic_revision/journal.py": {
+    "original_path": "exp_code/dynamic_revision/journal.py",
+    "git_revision": "de576fdee7839d9b46059156cf73408e17fb30ea",
+    "sha256": "0fc64e29a6585d540e4d0af9ed110fa3a33822f3bfa56750bd4fadbb182a676e",
+    "runtime_source_record": "session.json"
+  },
+  "execution_source/exp_code/dynamic_revision/budget.py": {
+    "original_path": "exp_code/dynamic_revision/budget.py",
+    "git_revision": "de576fdee7839d9b46059156cf73408e17fb30ea",
+    "sha256": "45b81929300117d440faea793a7a1b782bba9c25aea119339bdefa16059d1176",
+    "runtime_source_record": "session.json"
+  },
+  "execution_source/exp_code/dynamic_revision/protocol.py": {
+    "original_path": "exp_code/dynamic_revision/protocol.py",
+    "git_revision": "af34d3820ad74bc607c8c64d3482b10e75944355",
+    "sha256": "8a791ac8fa97ccf901b1f680599ac8ea82ab1cf4c3715c6c723bf40fb79b320a",
+    "runtime_source_record": "session.json"
+  }
+}

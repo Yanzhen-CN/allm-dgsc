@@ -1,0 +1,9 @@
+step,environment,sc,route,task_passed,goal_delivered,cost,status,preserved_label_fraction,source_canvas_sha256,branch
+2,open,reuse,S>A>G,True,True,2,passed,1.0,22635eea20ecfbbfe26ad6595a0c711890802e6e1c1a40a76fcd09bb7438f670,agent_delivery_road_closure-attempt-01/after-2-unchanged_context
+2,open,reset,S>A>G,True,True,2,passed,1.0,22635eea20ecfbbfe26ad6595a0c711890802e6e1c1a40a76fcd09bb7438f670,agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once
+2,closed,reuse,S>A>G,False,False,,blocked_move,1.0,22635eea20ecfbbfe26ad6595a0c711890802e6e1c1a40a76fcd09bb7438f670,agent_delivery_sc_boundary-attempt-01/after-2-reuse_control
+2,closed,reset,S>B>G,True,True,4,passed,1.0,22635eea20ecfbbfe26ad6595a0c711890802e6e1c1a40a76fcd09bb7438f670,agent_delivery_sc_boundary-attempt-01/after-2-reset_once
+3,open,reuse,S>A>G,True,True,2,passed,1.0,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,agent_delivery_late_boundary-attempt-01/after-3-late_unchanged
+3,open,reset,S>A>G,True,True,2,passed,1.0,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once
+3,closed,reuse,S>A>G,False,False,,blocked_move,1.0,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,agent_delivery_late_boundary-attempt-01/after-3-late_reuse
+3,closed,reset,S>A>G,False,False,,blocked_move,1.0,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,agent_delivery_late_boundary-attempt-01/after-3-late_reset_once

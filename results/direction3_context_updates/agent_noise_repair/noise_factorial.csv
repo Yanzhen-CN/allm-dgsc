@@ -1,0 +1,9 @@
+context,canvas_initial_noise,sc_policy,route,goal_valid,native_stop,goal_delivered,executed_cost,source_canvas_sha256,archive_dir
+new,False,reset,S>A>G,False,4,False,,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,branches/closed_keep_canvas_reset
+new,False,reuse,S>A>G,False,4,False,,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,branches/closed_keep_canvas_reuse
+old,False,reset,S>A>G,True,4,True,2,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,branches/open_keep_canvas_reset
+old,False,reuse,S>A>G,True,4,True,2,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,branches/open_keep_canvas_reuse
+new,True,reset,S>B>G,True,5,True,4,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,branches/closed_noise_reset
+new,True,reuse,S>A>G,False,6,False,,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,branches/closed_noise_reuse
+old,True,reset,S>A>G,True,5,True,2,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,branches/open_noise_reset
+old,True,reuse,S>A>G,True,5,True,2,2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6,branches/open_noise_reuse

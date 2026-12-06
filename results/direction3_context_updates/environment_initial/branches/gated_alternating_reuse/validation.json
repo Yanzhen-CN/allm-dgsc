@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "complete": true,
+  "state_sha256": "15ffc76c8d7475f4d3b9fb207d2ca0579b11214315e19af374774da2ea40772a",
+  "delivery": {
+    "requested_pulses": 0,
+    "applied_pulses": 0,
+    "final_context": "new",
+    "requested_context_switches": 2,
+    "applied_context_switches": [
+      {
+        "after_completed_step": 12,
+        "context": "old",
+        "sc": "reuse",
+        "preceding_requirement_score": {
+          "correct": true,
+          "parseable": true,
+          "answer": "13",
+          "required_field_accuracy": null,
+          "unaffected_field_accuracy": null,
+          "details": {
+            "passed": true,
+            "prediction": "13",
+            "expected": "13",
+            "status": "ok"
+          },
+          "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+        },
+        "rule": "not_before_declared_delay_and_current_correct"
+      },
+      {
+        "after_completed_step": 19,
+        "context": "new",
+        "sc": "reuse",
+        "preceding_requirement_score": {
+          "correct": true,
+          "parseable": true,
+          "answer": "11",
+          "required_field_accuracy": null,
+          "unaffected_field_accuracy": null,
+          "details": {
+            "passed": true,
+            "prediction": "11",
+            "expected": "11",
+            "status": "ok"
+          },
+          "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+        },
+        "rule": "not_before_declared_delay_and_current_correct"
+      }
+    ],
+    "context_schedule_complete": true,
+    "continuation_scope": "focus_adaptive_stop",
+    "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+  },
+  "same_context_equivalence": null
+}

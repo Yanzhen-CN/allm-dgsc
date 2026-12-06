@@ -1,0 +1,6 @@
+{
+  "parent": "/insomnia001/depts/edu/users/yc4953/projects/allm-dgsc-revision-suite-20261203/outputs/revision-cycles-14262421",
+  "verified_completed_requests": 17,
+  "inherited_pending": 5,
+  "policy": "Weights reloaded after process death. States regenerated; native gates and available prior state/trace identity are checked."
+}

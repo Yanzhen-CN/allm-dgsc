@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "complete": true,
+  "state_sha256": "a94084ea2d49fa50833da7285382f3452d4cd8c8911ac5ea7654241601026764",
+  "delivery": {
+    "requested_pulses": 0,
+    "applied_pulses": 0,
+    "final_context": "new",
+    "requested_context_switches": 2,
+    "applied_context_switches": [
+      {
+        "after_completed_step": 12,
+        "context": "old",
+        "sc": "reset",
+        "preceding_requirement_score": null,
+        "rule": "declared_delay"
+      },
+      {
+        "after_completed_step": 19,
+        "context": "new",
+        "sc": "reset",
+        "preceding_requirement_score": null,
+        "rule": "declared_delay"
+      }
+    ],
+    "context_schedule_complete": true,
+    "continuation_scope": "focus_adaptive_stop",
+    "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+  },
+  "same_context_equivalence": null
+}

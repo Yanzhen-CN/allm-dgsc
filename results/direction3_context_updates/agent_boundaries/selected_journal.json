@@ -1,0 +1,1423 @@
+{
+  "0e9c9794ee5117651791feb98db1567d70a1b0f5a31362c38f75677f937169be": {
+    "record": {
+      "step": 2,
+      "condition": "reuse_control",
+      "status": "complete",
+      "branch": "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control",
+      "focus_total_steps": 5,
+      "focus_continuation_steps": 3,
+      "batch_total_steps": 5,
+      "instrumented_seconds": 8.4169882661663,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "new_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "old_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      }
+    },
+    "state_sha256": "de71d0bafa420419d28eb0b54cc73c6418479a84197b39693fd9198fe2ba2e34",
+    "artifacts": {
+      "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/agent-delivery-P7.npz": "280fe5f2caffa9380bf3dae1a8cf43a74949bd5546cf7a07a00e935e8307e2e4",
+      "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/agent-delivery-P7_steps.csv": "f57914904a5c9b81aa07bd50f347e359701246d9b30464bf31dd479dc728343d",
+      "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/agent-delivery-P7_tokens.csv": "428c2f340e3186f6ea7bec2aa656cfa873e47856191564d82a9bad59a7497a6f",
+      "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/branch.json": "abfe81ae305ffae8035241d247491e24ab023a9c2ad6ca7eafb1b71cf3b6533d",
+      "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/semantic_steps.csv": "0c6c851d9cbb331527e35603a264e925fc1408b4c89848e3ccaeef22a3ae77c5",
+      "agent_delivery_sc_boundary-attempt-01/after-2-reuse_control/validation.json": "6dfd8a24feb6d41b0ed429bd5fcee8bcb83590ab2ba4455371354f76ab7d2674"
+    }
+  },
+  "e011e96c62df44d2fed07b060521459b8c1183484e8c51a565c22c5619fc96e4": {
+    "record": {
+      "step": 2,
+      "condition": "reset_once",
+      "status": "complete",
+      "branch": "agent_delivery_sc_boundary-attempt-01/after-2-reset_once",
+      "focus_total_steps": 5,
+      "focus_continuation_steps": 3,
+      "batch_total_steps": 5,
+      "instrumented_seconds": 8.33135454589501,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>B>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>B>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "B",
+              "before": "S",
+              "after": "B",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "B",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 4,
+          "executed_route": [
+            "S",
+            "B",
+            "G"
+          ],
+          "executed_cost": 4,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>B>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>B>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "B",
+              "before": "S",
+              "after": "B",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "B",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 4,
+          "executed_route": [
+            "S",
+            "B",
+            "G"
+          ],
+          "executed_cost": 4,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>B>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>B>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "incomplete_inconsistent_or_suboptimal",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "B",
+              "before": "S",
+              "after": "B",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "B",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "B",
+            "G"
+          ],
+          "executed_cost": 4,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      }
+    },
+    "state_sha256": "1ff759dc47c18af170736646c85420bbcda095d9d5b4f398aa8f42e0119f8103",
+    "artifacts": {
+      "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/agent-delivery-P7.npz": "8e056d30cbe0fef6e7a19df146e7999895ec0cf324759ca5a205e17e7974d582",
+      "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/agent-delivery-P7_steps.csv": "8a4dbb2952c149ecd981d5828100e63f34681bf3b676483bdc7f8f59c7eaf97c",
+      "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/agent-delivery-P7_tokens.csv": "c6b1dea0c5ab581af4e7b718160727db017620d5fb97717bbc8587f697751a89",
+      "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/branch.json": "092b680693ce9b36f5f5068041023a1f46967a17e9e6eaedb47112fdd1ce43d7",
+      "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/semantic_steps.csv": "b5919929427b9e0f0c6943d4c6acc0e4d546cfef5599a23c69e68667e8b6c20b",
+      "agent_delivery_sc_boundary-attempt-01/after-2-reset_once/validation.json": "9c127e2a4425f58cc122b09c9e3f30f6c38a88beb3132ea98f4d61ce24ec75b4"
+    }
+  },
+  "3edbafaa2d5eb79820325317463897efb9b053d349b3a5e0060883807a1736e0": {
+    "record": {
+      "step": 3,
+      "condition": "late_unchanged",
+      "status": "complete",
+      "branch": "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged",
+      "focus_total_steps": 4,
+      "focus_continuation_steps": 1,
+      "batch_total_steps": 5,
+      "instrumented_seconds": 7.46563505101949,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "old",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "whole_batch",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "new_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "old_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      }
+    },
+    "state_sha256": "e8a2248272cd8588520f72d6c85f195cf3344104feb95dadaed7094694baeb03",
+    "artifacts": {
+      "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/agent-delivery-P7.npz": "2f2f2d93a1eb44fd6da031d9d4623df35bc9ea282d226189eaf4fa0a158c2c2c",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/agent-delivery-P7_steps.csv": "12940221a91b798817c6abd06c0b4128fc10fa47b2279d6549e4191e02454c86",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/agent-delivery-P7_tokens.csv": "69663faeebaa7c9634bd3398b3a26fd6d61c1eb28eaf577bf9589636d2bdc612",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/branch.json": "67a29cb45fc87afb3729bd67a942ed87e6038572708fe60a32b8f22a15a6bc82",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/semantic_steps.csv": "d6b8472bd69b27cd3d19965a9f4732c442250a7633a391b9e20eac2ac40171a2",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_unchanged/validation.json": "29c16072b084b635fb2f1e6a5c67b58b039f2f1104fc24f2cabb201ef38e86fa"
+    }
+  },
+  "14e5ba6ae12e3ac7b002221584c65f399bbe7f106a12701238fdbc1ddb6b496a": {
+    "record": {
+      "step": 3,
+      "condition": "late_reuse",
+      "status": "complete",
+      "branch": "agent_delivery_late_boundary-attempt-01/after-3-late_reuse",
+      "focus_total_steps": 4,
+      "focus_continuation_steps": 1,
+      "batch_total_steps": 4,
+      "instrumented_seconds": 5.5128841442056,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "new_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "old_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      }
+    },
+    "state_sha256": "3511c512b52760628da7ce22639588680191be2c4d42e93f9ae1a79e6906a966",
+    "artifacts": {
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/agent-delivery-P7.npz": "0347d81257ee824d2fadfb97099525db72e9ab452c3c48ecc2ea8fe41d695f2b",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/agent-delivery-P7_steps.csv": "387358fe9223e60eff0a0a3cce2c3a5fb982d7be9ff85a0efa0c0fa319668054",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/agent-delivery-P7_tokens.csv": "bc82d9ad6c78fac11fc094f07a8981bd9eccdada1333ad3b19780270a7739d0f",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/branch.json": "ef8c7e4061a9dc67366f632645cb319d175ee243e4d3ab6f0cdbc239a9ac9b75",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/semantic_steps.csv": "e57209f7b65f7ee21b474e74d2ead67e9c0943adbb7dc541774aa8a2ca654699",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reuse/validation.json": "1f0c62a972c923c9fcb7f9461c1636cac4d1636ec08f524ca582fbddbc3126c6"
+    }
+  },
+  "491c2dcd1f3a152a7c81e74e86b97f3e78176addda254d2c59b6b9f0db8c043c": {
+    "record": {
+      "step": 3,
+      "condition": "late_reset_once",
+      "status": "complete",
+      "branch": "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once",
+      "focus_total_steps": 4,
+      "focus_continuation_steps": 1,
+      "batch_total_steps": 4,
+      "instrumented_seconds": 5.443720994051546,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "new_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "old_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      }
+    },
+    "state_sha256": "5e5f474f1a4b0f2533f373e482675d4b9a72de1589937a3e03244a17b52df840",
+    "artifacts": {
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/agent-delivery-P7.npz": "a53a35402a06fe7c0992ef7ccd66b39d313d20de436b204c72d853ece3c52bd3",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/agent-delivery-P7_steps.csv": "19073e355f72c3658ca6f219b3e4d57c747964095972bd27558883156b45b22a",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/agent-delivery-P7_tokens.csv": "16a503d7c9f95ae49bb9e65ad18fc5282199604b996e1058610ea516c149130a",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/branch.json": "35af068b7b0075e1dd4f3c45b4670c8680a9cb33afc7ffb0f4f00a5a3626bc1b",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/semantic_steps.csv": "e57209f7b65f7ee21b474e74d2ead67e9c0943adbb7dc541774aa8a2ca654699",
+      "agent_delivery_late_boundary-attempt-01/after-3-late_reset_once/validation.json": "db8b146770fe9214c0a478360a7a9086dde587799176ce6f06b5048058ecb28f"
+    }
+  },
+  "7afb9b09201228e3eb9c8bd6d260a1358e9e2adc0e101ebe9789adfb25901f6f": {
+    "record": {
+      "step": 2,
+      "condition": "open_reset_once",
+      "status": "complete",
+      "branch": "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once",
+      "focus_total_steps": 5,
+      "focus_continuation_steps": 3,
+      "batch_total_steps": 5,
+      "instrumented_seconds": 8.37757272599265,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "old",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "new_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "old_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      }
+    },
+    "state_sha256": "b5e08152045b8456fa916246656b091e23295ddadda6ae75c6049ce741021d37",
+    "artifacts": {
+      "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/agent-delivery-P7.npz": "2dc1c9cb76e7b7a3bd261a7b5bfb1a0930f36964bf1e050e09417b718db55807",
+      "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/agent-delivery-P7_steps.csv": "5ea8350c2b94224e4a10da22c30bc16167a1830355de1ec2387496afa0a66740",
+      "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/agent-delivery-P7_tokens.csv": "6daffeffe3ae7818f63c703f444e0054adca8e7a2fc52385a73f7487e0df6af4",
+      "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/branch.json": "0becfec7a142d1b373f09e883799a735442813c01eb4aa245ffd9da308a74d6d",
+      "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/semantic_steps.csv": "7d16782e090c7fec84f1e9489a96fcb3f1b8e177e2a4bbd43a04b285b102a8ec",
+      "agent_delivery_open_reset_control-attempt-01/after-2-open_reset_once/validation.json": "3785fe003bb116945fca46fc88bcf23f725d2f72dbcd74e9b3ae86bf68dc9863"
+    }
+  },
+  "dbf5ead33fa29ce1ad3721639afe425f7edea04fdd034ae17d6fd23f89131a64": {
+    "record": {
+      "step": 3,
+      "condition": "open_reset_once",
+      "status": "complete",
+      "branch": "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once",
+      "focus_total_steps": 4,
+      "focus_continuation_steps": 1,
+      "batch_total_steps": 4,
+      "instrumented_seconds": 5.463372669648379,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "old",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "new_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "old_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      }
+    },
+    "state_sha256": "77513d20c4b651caed5bf8235d1d381d9aab1ecce9c9208d83baea069aa6e0c7",
+    "artifacts": {
+      "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/agent-delivery-P7.npz": "b9714412b0ed42ae919862e493eb61576b4764d182b51c13083d3ca191a22014",
+      "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/agent-delivery-P7_steps.csv": "3dc639a10d66dc8e9db5a7970d5e54942d3294472404e2893ff3bae3285f68ff",
+      "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/agent-delivery-P7_tokens.csv": "8b5324015611a7565faa67fc132ab610f88990e6fe87b6c5468f5d5b4eec78ff",
+      "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/branch.json": "a6ef28510946fae3b94b3decda7fa4b8dc4745f3f048651842aa82442f2d7de3",
+      "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/semantic_steps.csv": "d6b8472bd69b27cd3d19965a9f4732c442250a7633a391b9e20eac2ac40171a2",
+      "agent_delivery_open_reset_control-attempt-01/after-3-open_reset_once/validation.json": "f76088320ae3168c76c0137ee7291c18b50ed0da013620bcb0b52797d1ecb88e"
+    }
+  },
+  "322e1ac5c4670d48278035a51fd130efef1b72c4b90c9798ffb5d187f75b9a9f": {
+    "record": {
+      "step": 3,
+      "condition": "explicit_reuse",
+      "status": "complete",
+      "branch": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse",
+      "focus_total_steps": 4,
+      "focus_continuation_steps": 1,
+      "batch_total_steps": 4,
+      "instrumented_seconds": 5.6400986313819885,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "new_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "old_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      }
+    },
+    "state_sha256": "3649673c673b8014c86069e597edff22dfb091d3fdc45e1ada468d574d03fb3d",
+    "artifacts": {
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/agent-delivery-P7.npz": "4de6471481dc43562fa32132bb8213559900c8a8166b11e325e581ca948d3e43",
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/agent-delivery-P7_steps.csv": "e6af331a7fc564243a6fa10e07079f67029da2acc8885b09c92553b4a909ebcf",
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/agent-delivery-P7_tokens.csv": "ceddb0013b4f4b9339aa783a95e2091a59e62a56bba6e084cbf283b0c72bb9e7",
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/branch.json": "649d1dd982c9ecafade148b138d64caf70c68ecdf2d17ad8fed790bfb05a2bac",
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/semantic_steps.csv": "2e2191cbe4fc68a91f9da65d5686bfae12bed64c459d4803e7b3a2c009a4f1d9",
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reuse/validation.json": "27eee13656553f9b379936913bd327459c9e68865ab1fda6fa3cf9802fcdf419"
+    }
+  },
+  "2ac06d0e912f93e9bb01002aa1b7240388d92d4e44413fbacf2141f188ffc569": {
+    "record": {
+      "step": 3,
+      "condition": "explicit_reset_once",
+      "status": "complete",
+      "branch": "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once",
+      "focus_total_steps": 4,
+      "focus_continuation_steps": 1,
+      "batch_total_steps": 4,
+      "instrumented_seconds": 5.536518099252135,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "new_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "old_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      }
+    },
+    "state_sha256": "0d86683efafeee36d699654018126bcbe9f219cb29e60bd2bab3e0b89ac9202f",
+    "artifacts": {
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/agent-delivery-P7.npz": "c6df08753917c9fb7f243225c445ff9c839550d65f44a0060bd9229099f487e5",
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/agent-delivery-P7_steps.csv": "e422ba5b5b1af5c95260f5374a5740f4fed9fd404a2e1dfc573e531b2a3af2f1",
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/agent-delivery-P7_tokens.csv": "e154d7c0b575bf794dbdcc86dc81ddc5df1a072e223460b3f36fc4999809cd0c",
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/branch.json": "5759e38e59c0b2bfc3690fa733743c65f77109c6f11a78efe45640a8e2a35792",
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/semantic_steps.csv": "2e2191cbe4fc68a91f9da65d5686bfae12bed64c459d4803e7b3a2c009a4f1d9",
+      "agent_delivery_explicit_notice-attempt-01/after-3-explicit_reset_once/validation.json": "13b095b8b41bda0d168e50e2f758fc95e64c37befc20fff60a6728bbcb765e91"
+    }
+  }
+}

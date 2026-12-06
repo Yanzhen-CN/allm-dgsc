@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "job_id": "14271983",
+  "tests": 32,
+  "unittest_seconds": 91.023,
+  "elapsed_seconds": 133,
+  "host": "ins096",
+  "backend": "JAX CPU real tiny model and agent oracle",
+  "source_files_sha256": {
+    "exp_code/dynamic_revision/conditions.py": "3b2d5147feccc260a56156d09cdbc85088c7c308d2c9cb3e90d190cb9aa5152d",
+    "exp_code/dynamic_revision/known_cases.py": "6276d36e4bdc1063b810dfe98cce60b35d96fd8e92b086bb11181bc17be33a66",
+    "exp_code/common/canvas_debugger.py": "3e6ccfce15447431163c95e49743726862b6c2a0a1f58caf2a1b3a26f1305e7c",
+    "tests/test_dynamic_revision_integration.py": "01988d4abeb82cc63f77b5c47b7c107906aa2fe498d2b34ef5a94f6c2ab36814"
+  },
+  "scope": "Noise state invariants, source guard, reset-with-noise native step, exact replay, rollback and existing context/agent checks. CLI exception guard separately passed local tests; no semantic full-checkpoint claim."
+}

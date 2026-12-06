@@ -1,0 +1,26 @@
+{
+  "seed": 0,
+  "prompts": [
+    "There are 27 unicorns left in the world.  One third of them are in the Scottish Highlands.  Two thirds of the Scottish unicorns are female.  How many female Scottish unicorns are there?\nSolve step by step. End with \"#### <numeric answer>\" on a separate line.",
+    "John and DeSean bought a bag of marshmallows to make s'mores together. The bag has 35 marshmallows. Each S'more uses one marshmallow. If John makes 9 S'mores, DeSean makes 9 S'mores, and they dropped 3 marshmallows on the ground, how many S'mores can each kid have with the marshmallows left in the bag?\nSolve step by step. End with \"#### <numeric answer>\" on a separate line.",
+    "Nick is choosing between two jobs. Job A pays $15 an hour for 2000 hours a year, and is in a state with a 20% total tax rate. Job B pays $42,000 a year and is in a state that charges $6,000 in property tax and a 10% tax rate on net income after property tax. How much more money will Nick make at the job with a higher net pay rate, compared to the other job?\nSolve step by step. End with \"#### <numeric answer>\" on a separate line.",
+    "Ben has 8 tubes of blue paint and 3 tubes of yellow paint. Jasper has half as many tubes of blue paint as Ben, and three times as many tubes of yellow paint as Ben. How many tubes of paint does Jasper have?\nSolve step by step. End with \"#### <numeric answer>\" on a separate line."
+  ],
+  "rendered_prompts": [
+    "<|turn>user\nThere are 27 unicorns left in the world.  One third of them are in the Scottish Highlands.  Two thirds of the Scottish unicorns are female.  How many female Scottish unicorns are there?\nSolve step by step. End with \"#### <numeric answer>\" on a separate line.<turn|>\n<|turn>model\n",
+    "<|turn>user\nJohn and DeSean bought a bag of marshmallows to make s'mores together. The bag has 35 marshmallows. Each S'more uses one marshmallow. If John makes 9 S'mores, DeSean makes 9 S'mores, and they dropped 3 marshmallows on the ground, how many S'mores can each kid have with the marshmallows left in the bag?\nSolve step by step. End with \"#### <numeric answer>\" on a separate line.<turn|>\n<|turn>model\n",
+    "<|turn>user\nNick is choosing between two jobs. Job A pays $15 an hour for 2000 hours a year, and is in a state with a 20% total tax rate. Job B pays $42,000 a year and is in a state that charges $6,000 in property tax and a 10% tax rate on net income after property tax. How much more money will Nick make at the job with a higher net pay rate, compared to the other job?\nSolve step by step. End with \"#### <numeric answer>\" on a separate line.<turn|>\n<|turn>model\n",
+    "<|turn>user\nBen has 8 tubes of blue paint and 3 tubes of yellow paint. Jasper has half as many tubes of blue paint as Ben, and three times as many tubes of yellow paint as Ben. How many tubes of paint does Jasper have?\nSolve step by step. End with \"#### <numeric answer>\" on a separate line.<turn|>\n<|turn>model\n"
+  ],
+  "prompt_token_sha256": "133cf00776dd05563f8d853ec339e37011ff42c00b9aa451b6ee1dad31312d51",
+  "prefix_kv_sha256": "e8ab808b7552bca661c67495e3189bb6dd72a08daf484f9a1acd4397265ea241",
+  "canvas_start_positions": [
+    69,
+    105,
+    134,
+    77
+  ],
+  "prefill_seconds": 0.9551184861920774,
+  "cache_logical_bytes": 3692954080,
+  "cache_protocol": "Full prefill with last_state=None; cache hashing excluded from prefill timer"
+}
