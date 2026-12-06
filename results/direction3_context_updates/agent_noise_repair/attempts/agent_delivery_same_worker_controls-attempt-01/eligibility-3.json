@@ -1,0 +1,16 @@
+{
+  "eligible": true,
+  "reason": "exact_source_and_initial_noise_matched",
+  "sites": [
+    {
+      "position": 23,
+      "old_token_id": 236776,
+      "noise_token_id": 152913
+    },
+    {
+      "position": 40,
+      "old_token_id": 236776,
+      "noise_token_id": 22277
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source": "Actual archived Context metadata; no paraphrase",
+  "focus": 3,
+  "source_case": "agent:delivery-P7",
+  "original_canvas_start": 166,
+  "updated_canvas_start": 166,
+  "original_prefix_kv_sha256": "87ddc8a8d8ca79fdf4b352ab93df0bb116c99466c3a720a1d48eabcc8b15e7f1",
+  "updated_prefix_kv_sha256": "648e9485130e13ab23e2fb20e098632f1bb4fd5e6118e1e6da8bdc3ce1b924d0",
+  "sole_user_prompt_change": "A->G edge open flag true to false; all other user-prompt text is unchanged",
+  "files_sha256": {
+    "original_user_prompt.txt": "b40f327bc5fca3dd0a7859ed6980a1c7c237fcefcd869c56ead77ca89685b5b0",
+    "updated_user_prompt.txt": "96707a32bc5c12ce3241a40ccdd700b983d67957f7356aef86d7e447924cb494",
+    "original_rendered_prompt.txt": "d86b3dc6c7eb00df7cb950319714b7927ad70a07e0f63e82602db6440ae9005b",
+    "updated_rendered_prompt.txt": "ce83a569af3f856f586ad6020452f5699adc408264bf4031ab00b4f089bad38f"
+  }
+}

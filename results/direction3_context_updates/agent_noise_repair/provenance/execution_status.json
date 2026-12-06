@@ -1,0 +1,33 @@
+{
+  "status": "planned_cases_finished",
+  "case_status": {
+    "gsm480_alternating_context": true,
+    "agent_delivery_road_closure": true,
+    "agent_delivery_sc_boundary": true,
+    "agent_delivery_late_boundary": true,
+    "agent_delivery_open_reset_control": true,
+    "agent_delivery_explicit_notice": true,
+    "agent_delivery_selective_noise": true
+  },
+  "pending": [],
+  "pending_conditions": {
+    "gsm480_alternating_context": [],
+    "agent_delivery_road_closure": [],
+    "agent_delivery_sc_boundary": [],
+    "agent_delivery_late_boundary": [],
+    "agent_delivery_open_reset_control": [],
+    "agent_delivery_explicit_notice": [],
+    "agent_delivery_selective_noise": []
+  },
+  "outcomes": {
+    "gsm480_alternating_context": "completed",
+    "agent_delivery_road_closure": "completed",
+    "agent_delivery_sc_boundary": "completed",
+    "agent_delivery_late_boundary": "completed",
+    "agent_delivery_open_reset_control": "completed",
+    "agent_delivery_explicit_notice": "completed",
+    "agent_delivery_selective_noise": "completed"
+  },
+  "model_executed": true,
+  "interpretation": "Inspect each eligibility record; finished is not successful revision."
+}
