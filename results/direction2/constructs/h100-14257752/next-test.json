@@ -1,0 +1,159 @@
+{
+  "decision": "not_triggered",
+  "summary_sha256": "111c511449dacf991cdecca0d42a692a422be7877b0f53c0553d79266af5cbbf",
+  "prepared": {
+    "measured": 4,
+    "distinct_prompts": 2,
+    "target_units": 4,
+    "criterion_met": 0,
+    "across_both_processes_and_planned_cases": false,
+    "instances": [
+      {
+        "worker": 1,
+        "case": "clip_high",
+        "next_joint": false,
+        "first_whole_tokens": 0,
+        "first_keyword_tokens": 0,
+        "block_tokens": 12,
+        "next_joint_scaffold": false,
+        "next_joint_keyword": false,
+        "last_joint": false,
+        "native_stop_joint": false,
+        "final_ast_order": false,
+        "end_step": 5,
+        "stop": "adaptive",
+        "case_criterion": false
+      },
+      {
+        "worker": 1,
+        "case": "clip_low",
+        "next_joint": false,
+        "first_whole_tokens": 0,
+        "first_keyword_tokens": 0,
+        "block_tokens": 14,
+        "next_joint_scaffold": false,
+        "next_joint_keyword": false,
+        "last_joint": false,
+        "native_stop_joint": false,
+        "final_ast_order": false,
+        "end_step": 6,
+        "stop": "adaptive",
+        "case_criterion": false
+      },
+      {
+        "worker": 2,
+        "case": "clip_high",
+        "next_joint": false,
+        "first_whole_tokens": 0,
+        "first_keyword_tokens": 0,
+        "block_tokens": 12,
+        "next_joint_scaffold": false,
+        "next_joint_keyword": false,
+        "last_joint": false,
+        "native_stop_joint": false,
+        "final_ast_order": false,
+        "end_step": 5,
+        "stop": "adaptive",
+        "case_criterion": false
+      },
+      {
+        "worker": 2,
+        "case": "clip_low",
+        "next_joint": false,
+        "first_whole_tokens": 0,
+        "first_keyword_tokens": 0,
+        "block_tokens": 14,
+        "next_joint_scaffold": false,
+        "next_joint_keyword": false,
+        "last_joint": false,
+        "native_stop_joint": false,
+        "final_ast_order": false,
+        "end_step": 6,
+        "stop": "adaptive",
+        "case_criterion": false
+      }
+    ]
+  },
+  "natural_binding": {
+    "measured": 0,
+    "distinct_prompts": 0,
+    "target_units": 4,
+    "criterion_met": 0,
+    "across_both_processes_and_planned_cases": null,
+    "instances": []
+  },
+  "controlled_binding": {
+    "measured": 4,
+    "distinct_prompts": 2,
+    "target_units": 4,
+    "criterion_met": 0,
+    "across_both_processes_and_planned_cases": false,
+    "instances": [
+      {
+        "worker": 1,
+        "case": "double_even",
+        "toward_alternative": 0.1379166596045916,
+        "toward_original": 0.032263459333400094,
+        "forward_individual": [
+          0.05210004682646405,
+          0.22373327238271917
+        ],
+        "reverse_individual": [
+          0.024583455937655072,
+          0.03994346272914512
+        ],
+        "case_criterion": false,
+        "both_sites_correct": false
+      },
+      {
+        "worker": 1,
+        "case": "squared_positive",
+        "toward_alternative": 0.0008099667842294874,
+        "toward_original": 0.0001996868365258059,
+        "forward_individual": [
+          0.0021961041617433374,
+          -0.0005761705932843626
+        ],
+        "reverse_individual": [
+          1.7372374781162792e-05,
+          0.000382001298270449
+        ],
+        "case_criterion": false,
+        "both_sites_correct": false
+      },
+      {
+        "worker": 2,
+        "case": "double_even",
+        "toward_alternative": 0.1379166596045916,
+        "toward_original": 0.032263459333400094,
+        "forward_individual": [
+          0.05210004682646405,
+          0.22373327238271917
+        ],
+        "reverse_individual": [
+          0.024583455937655072,
+          0.03994346272914512
+        ],
+        "case_criterion": false,
+        "both_sites_correct": false
+      },
+      {
+        "worker": 2,
+        "case": "squared_positive",
+        "toward_alternative": 0.0008099667842294874,
+        "toward_original": 0.0001996868365258059,
+        "forward_individual": [
+          0.0021961041617433374,
+          -0.0005761705932843626
+        ],
+        "reverse_individual": [
+          1.7372374781162792e-05,
+          0.000382001298270449
+        ],
+        "case_criterion": false,
+        "both_sites_correct": false
+      }
+    ]
+  },
+  "first_step_rows": 304
+}

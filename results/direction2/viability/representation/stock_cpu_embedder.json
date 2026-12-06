@@ -1,0 +1,79 @@
+{
+  "stock_exact_replay": true,
+  "backend": "cpu",
+  "devices": [
+    "cpu:0"
+  ],
+  "dtype": "bfloat16",
+  "shape": [
+    262144,
+    2816
+  ],
+  "table_sha256": "c44d37bf12a8b20d4b656d5e9a6a70183f5a93e0e118190ba5ad44f3f0c6c8ec",
+  "stock_source_sha256": "55dee2ef3397b3e12631bd000d34d62ac1cdcf1b511c5fb945a73e8975f0bda1",
+  "input_rows_sha256": "5e091e1581f97123e0b646607d28f3ea41d2cdd95c696f3dcd6ec6b3603d7162",
+  "arms": {
+    "quote": {
+      "stock_vs_high_precision_softmax_baseline_unequal": 0,
+      "methods": {
+        "original": {
+          "sham_unequal_elements": 0,
+          "total_elements": 5632,
+          "sham_relative_l2": 0.0,
+          "right": {
+            "relative_error": 0.3747481254078632,
+            "cosine": 0.9448997027979199
+          },
+          "left": {
+            "relative_error": 0.15909536871406996,
+            "cosine": 0.9925766939426854
+          }
+        },
+        "centered": {
+          "sham_unequal_elements": 0,
+          "total_elements": 5632,
+          "sham_relative_l2": 0.0,
+          "right": {
+            "relative_error": 0.013024615351190795,
+            "cosine": 0.9999197426119573
+          },
+          "left": {
+            "relative_error": 0.004778787300641481,
+            "cosine": 0.999988858906776
+          }
+        }
+      }
+    },
+    "lexical": {
+      "stock_vs_high_precision_softmax_baseline_unequal": 0,
+      "methods": {
+        "original": {
+          "sham_unequal_elements": 0,
+          "total_elements": 5632,
+          "sham_relative_l2": 0.0,
+          "right": {
+            "relative_error": 0.20229718552537582,
+            "cosine": 0.995325572606087
+          },
+          "left": {
+            "relative_error": 0.150157802635961,
+            "cosine": 0.9900903175378156
+          }
+        },
+        "centered": {
+          "sham_unequal_elements": 0,
+          "total_elements": 5632,
+          "sham_relative_l2": 0.0,
+          "right": {
+            "relative_error": 4.3789657410858075e-05,
+            "cosine": 0.9999999990413598
+          },
+          "left": {
+            "relative_error": 0.006986907148918082,
+            "cosine": 0.9999758438071353
+          }
+        }
+      }
+    }
+  }
+}

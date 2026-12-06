@@ -1,0 +1,122 @@
+{
+  "job_id": "14229213",
+  "checked_utc": "2026-12-02T15:20:26.525663+00:00",
+  "accounting": "14229213|COMPLETED|0:0|00:57:50|2026-12-02T09:15:25|2026-12-02T10:13:15|ins048",
+  "decision": "did_not_recur",
+  "loading_native_generation": "passed",
+  "hardware": "NVIDIA H100 PCIe, GPU-9664374a-8a16-f4f4-d697-955177cb0ed3, 550.54.14, 81559 MiB",
+  "prefill_native": {
+    "process_1": {
+      "status": "passed",
+      "checks": {
+        "fresh_prefill_full_state_cache_trace_equal": true,
+        "instrumentation_tokens_equal": true,
+        "native_vs_breakpoint_full_batch_tokens_equal": true,
+        "native_vs_breakpoint_all_events_equal": true
+      },
+      "native_stop_step": 7
+    },
+    "process_2": {
+      "status": "passed",
+      "checks": {
+        "fresh_prefill_full_state_cache_trace_equal": true,
+        "instrumentation_tokens_equal": true,
+        "native_vs_breakpoint_full_batch_tokens_equal": true,
+        "native_vs_breakpoint_all_events_equal": true
+      },
+      "native_stop_step": 7
+    },
+    "process_3": {
+      "status": "passed",
+      "checks": {
+        "fresh_prefill_full_state_cache_trace_equal": true,
+        "instrumentation_tokens_equal": true,
+        "native_vs_breakpoint_full_batch_tokens_equal": true,
+        "native_vs_breakpoint_all_events_equal": true
+      },
+      "native_stop_step": 7
+    }
+  },
+  "controls": {
+    "process_1": {
+      "raw_files_hashed": 33,
+      "saved": {
+        "baseline_vs_noop": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        },
+        "forward_vs_repeat_forward": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        }
+      },
+      "restored": true,
+      "branch_stops": {
+        "baseline": 7,
+        "noop": 7,
+        "forward": 6,
+        "reverse": 6,
+        "repeat_forward": 6
+      }
+    },
+    "process_2": {
+      "raw_files_hashed": 33,
+      "saved": {
+        "baseline_vs_noop": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        },
+        "forward_vs_repeat_forward": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        }
+      },
+      "restored": true,
+      "branch_stops": {
+        "baseline": 7,
+        "noop": 7,
+        "forward": 6,
+        "reverse": 6,
+        "repeat_forward": 6
+      }
+    },
+    "process_3": {
+      "raw_files_hashed": 33,
+      "saved": {
+        "baseline_vs_noop": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        },
+        "forward_vs_repeat_forward": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        }
+      },
+      "restored": true,
+      "branch_stops": {
+        "baseline": 7,
+        "noop": 7,
+        "forward": 6,
+        "reverse": 6,
+        "repeat_forward": 6
+      }
+    }
+  },
+  "holdout": {
+    "status": "not_triggered"
+  },
+  "frozen_sha256": "9fa0a64f280b8d79418cae563820350fae8b5e45b5036276230359d208183fc9",
+  "status": "passed"
+}

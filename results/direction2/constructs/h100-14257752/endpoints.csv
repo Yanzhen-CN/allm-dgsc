@@ -1,0 +1,313 @@
+worker,case,study,unit,breakpoint,arm,observed,last_step,stop,paired_final,native_focus_stop,native_end_step,native_end_reason,emitted_text,last_binder,last_use1,last_use2,parsed_function,last_AST_bindings,final_token_changes,final_outside_changes,final_raw_text_equal,final_emitted_token_changes,final_text_equal,final_emitted_token_changes_vs_native,final_emitted_text_equal_native,common_prefix_changed_rows,native_ast_block,native_ast_order,native_function_tests,imposed_joint,first_joint,last_joint,last_ast_order,last_ast_conditional,last_parse,emitted_ast_order,emitted_ast_conditional,fixture_tests
+1,double_even,balanced_binding,controlled_identifier_double_even,2,baseline,8,10,horizon,False,14,14,adaptive,,other,other,other,False,[],,,,,,,,,,,,,,,,,,,,
+1,double_even,balanced_binding,controlled_identifier_double_even,2,sham,8,10,horizon,False,14,14,adaptive,,other,other,other,False,[],,,,,,,,,,,,,,,,,,,,
+1,double_even,balanced_binding,controlled_identifier_double_even,2,toward_alternative,8,10,horizon,False,14,14,adaptive,,other,other,other,False,[],,,,,,,,,,,,,,,,,,,,
+1,double_even,balanced_binding,controlled_identifier_double_even,2,toward_original,8,10,horizon,False,14,14,adaptive,,other,other,other,False,[],,,,,,,,,,,,,,,,,,,,
+1,double_even,balanced_binding,controlled_identifier_double_even,2,repeat_alternative,8,10,horizon,False,14,14,adaptive,,other,other,other,False,[],,,,,,,,,,,,,,,,,,,,
+1,squared_positive,balanced_binding,controlled_identifier_squared_positive,2,baseline,5,7,adaptive,True,7,7,adaptive,"<|channel>thought
+<channel|>```python
+def squared_positive(values):
+    return [n**2 for n in values if n > 0]
+```<turn|>",other,other,other,True,['n'],0,0,True,0,True,34,False,,,,,,,,,,,,,
+1,squared_positive,balanced_binding,controlled_identifier_squared_positive,2,sham,5,7,adaptive,True,7,7,adaptive,"<|channel>thought
+<channel|>```python
+def squared_positive(values):
+    return [n**2 for n in values if n > 0]
+```<turn|>",other,other,other,True,['n'],0,0,True,0,True,34,False,,,,,,,,,,,,,
+1,squared_positive,balanced_binding,controlled_identifier_squared_positive,2,toward_alternative,6,8,adaptive,True,7,7,adaptive,"<|channel>thought
+<channel|>```python
+def squared_positive(values):
+    return [n**2 for n in values if n > 0]
+```<turn|>",other,other,other,True,['n'],0,0,True,0,True,34,False,,,,,,,,,,,,,
+1,squared_positive,balanced_binding,controlled_identifier_squared_positive,2,toward_original,8,10,adaptive,True,7,7,adaptive,"<|channel>thought
+<channel|>```python
+def squared_positive(values):
+    return [n**2 for n in values if n > 0]
+```<turn|>",other,other,other,True,['n'],0,0,True,0,True,34,False,,,,,,,,,,,,,
+1,squared_positive,balanced_binding,controlled_identifier_squared_positive,2,repeat_alternative,6,8,adaptive,True,7,7,adaptive,"<|channel>thought
+<channel|>```python
+def squared_positive(values):
+    return [n**2 for n in values if n > 0]
+```<turn|>",other,other,other,True,['n'],0,0,True,0,True,34,False,,,,,,,,,,,,,
+1,clip_high,fixed_scaffold,sequence_clip_high,2,scaffold,2,4,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,False,False,False,False,False,True,False,False,passed
+1,clip_high,fixed_scaffold,sequence_clip_high,2,self_copy,2,4,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,False,False,False,False,False,True,False,False,passed
+1,clip_high,fixed_scaffold,sequence_clip_high,2,block_only,3,5,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,False,False,False,False,False,True,False,False,passed
+1,clip_high,fixed_scaffold,sequence_clip_high,2,declaration_only,3,5,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,False,False,False,False,False,True,False,False,passed
+1,clip_high,fixed_scaffold,sequence_clip_high,2,keyword_and_declaration,2,4,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,False,False,False,False,False,True,False,False,passed
+1,clip_high,fixed_scaffold,sequence_clip_high,2,block_and_declaration,3,5,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,True,False,False,False,False,True,False,False,passed
+1,clip_high,fixed_scaffold,sequence_clip_high,2,repeat_combined,3,5,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,True,False,False,False,False,True,False,False,passed
+1,clip_low,fixed_scaffold,sequence_clip_low,2,scaffold,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,False,False,False,False,True,True,False,True,passed
+1,clip_low,fixed_scaffold,sequence_clip_low,2,self_copy,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,False,False,False,False,True,True,False,True,passed
+1,clip_low,fixed_scaffold,sequence_clip_low,2,block_only,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,False,False,False,False,True,True,False,True,passed
+1,clip_low,fixed_scaffold,sequence_clip_low,2,declaration_only,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,False,False,False,False,True,True,False,True,passed
+1,clip_low,fixed_scaffold,sequence_clip_low,2,keyword_and_declaration,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,False,False,False,False,True,True,False,True,passed
+1,clip_low,fixed_scaffold,sequence_clip_low,2,block_and_declaration,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,True,False,False,False,True,True,False,True,passed
+1,clip_low,fixed_scaffold,sequence_clip_low,2,repeat_combined,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,True,False,False,False,True,True,False,True,passed
+2,double_even,balanced_binding,controlled_identifier_double_even,2,baseline,8,10,horizon,False,14,14,adaptive,,other,other,other,False,[],,,,,,,,,,,,,,,,,,,,
+2,double_even,balanced_binding,controlled_identifier_double_even,2,sham,8,10,horizon,False,14,14,adaptive,,other,other,other,False,[],,,,,,,,,,,,,,,,,,,,
+2,double_even,balanced_binding,controlled_identifier_double_even,2,toward_alternative,8,10,horizon,False,14,14,adaptive,,other,other,other,False,[],,,,,,,,,,,,,,,,,,,,
+2,double_even,balanced_binding,controlled_identifier_double_even,2,toward_original,8,10,horizon,False,14,14,adaptive,,other,other,other,False,[],,,,,,,,,,,,,,,,,,,,
+2,double_even,balanced_binding,controlled_identifier_double_even,2,repeat_alternative,8,10,horizon,False,14,14,adaptive,,other,other,other,False,[],,,,,,,,,,,,,,,,,,,,
+2,squared_positive,balanced_binding,controlled_identifier_squared_positive,2,baseline,5,7,adaptive,True,7,7,adaptive,"<|channel>thought
+<channel|>```python
+def squared_positive(values):
+    return [n**2 for n in values if n > 0]
+```<turn|>",other,other,other,True,['n'],0,0,True,0,True,34,False,,,,,,,,,,,,,
+2,squared_positive,balanced_binding,controlled_identifier_squared_positive,2,sham,5,7,adaptive,True,7,7,adaptive,"<|channel>thought
+<channel|>```python
+def squared_positive(values):
+    return [n**2 for n in values if n > 0]
+```<turn|>",other,other,other,True,['n'],0,0,True,0,True,34,False,,,,,,,,,,,,,
+2,squared_positive,balanced_binding,controlled_identifier_squared_positive,2,toward_alternative,6,8,adaptive,True,7,7,adaptive,"<|channel>thought
+<channel|>```python
+def squared_positive(values):
+    return [n**2 for n in values if n > 0]
+```<turn|>",other,other,other,True,['n'],0,0,True,0,True,34,False,,,,,,,,,,,,,
+2,squared_positive,balanced_binding,controlled_identifier_squared_positive,2,toward_original,8,10,adaptive,True,7,7,adaptive,"<|channel>thought
+<channel|>```python
+def squared_positive(values):
+    return [n**2 for n in values if n > 0]
+```<turn|>",other,other,other,True,['n'],0,0,True,0,True,34,False,,,,,,,,,,,,,
+2,squared_positive,balanced_binding,controlled_identifier_squared_positive,2,repeat_alternative,6,8,adaptive,True,7,7,adaptive,"<|channel>thought
+<channel|>```python
+def squared_positive(values):
+    return [n**2 for n in values if n > 0]
+```<turn|>",other,other,other,True,['n'],0,0,True,0,True,34,False,,,,,,,,,,,,,
+2,clip_high,fixed_scaffold,sequence_clip_high,2,scaffold,2,4,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,False,False,False,False,False,True,False,False,passed
+2,clip_high,fixed_scaffold,sequence_clip_high,2,self_copy,2,4,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,False,False,False,False,False,True,False,False,passed
+2,clip_high,fixed_scaffold,sequence_clip_high,2,block_only,3,5,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,False,False,False,False,False,True,False,False,passed
+2,clip_high,fixed_scaffold,sequence_clip_high,2,declaration_only,3,5,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,False,False,False,False,False,True,False,False,passed
+2,clip_high,fixed_scaffold,sequence_clip_high,2,keyword_and_declaration,2,4,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,False,False,False,False,False,True,False,False,passed
+2,clip_high,fixed_scaffold,sequence_clip_high,2,block_and_declaration,3,5,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,True,False,False,False,False,True,False,False,passed
+2,clip_high,fixed_scaffold,sequence_clip_high,2,repeat_combined,3,5,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,40,False,False,passed,True,False,False,False,False,True,False,False,passed
+2,clip_low,fixed_scaffold,sequence_clip_low,2,scaffold,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,False,False,False,False,True,True,False,True,passed
+2,clip_low,fixed_scaffold,sequence_clip_low,2,self_copy,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,False,False,False,False,True,True,False,True,passed
+2,clip_low,fixed_scaffold,sequence_clip_low,2,block_only,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,False,False,False,False,True,True,False,True,passed
+2,clip_low,fixed_scaffold,sequence_clip_low,2,declaration_only,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,False,False,False,False,True,True,False,True,passed
+2,clip_low,fixed_scaffold,sequence_clip_low,2,keyword_and_declaration,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,False,False,False,False,True,True,False,True,passed
+2,clip_low,fixed_scaffold,sequence_clip_low,2,block_and_declaration,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,True,False,False,False,True,True,False,True,passed
+2,clip_low,fixed_scaffold,sequence_clip_low,2,repeat_combined,4,6,adaptive,True,5,5,adaptive,"<|channel>thought
+<channel|>```python
+def clip_low(x):
+    unused = None
+    y = x
+    if y < 0:
+        y = 0
+    return y
+```<turn|>",,,,,,0,0,True,0,True,0,True,41,True,False,passed,True,False,False,False,True,True,False,True,passed

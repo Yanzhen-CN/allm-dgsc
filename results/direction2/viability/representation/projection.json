@@ -1,0 +1,292 @@
+{
+  "arms": {
+    "quote": {
+      "site": {
+        "eligible": true,
+        "reason": null,
+        "left": 42,
+        "right": 43,
+        "token": 12234,
+        "piece": "\"\"\"",
+        "neighbors": [
+          2060,
+          642,
+          107
+        ],
+        "neighbor_pieces": [
+          "return",
+          " {",
+          "\n"
+        ],
+        "probabilities": [
+          0.30309931296844433,
+          0.11934940301169143
+        ],
+        "canvas_tokens": [
+          131309,
+          212332
+        ],
+        "anchor_on_canvas": false
+      },
+      "outcome": {
+        "nominal": 0.09547952240935315,
+        "capacities": [
+          0.30309931296844433,
+          0.11934940301169143
+        ],
+        "representations": {
+          "original": {
+            "dose": {
+              "eligible": false,
+              "cross_direction_gap": 0.050094600882092374,
+              "mass_imbalance": 0.06887518878043593,
+              "max_departure": 0.03710585578084605,
+              "between_tolerance": 0.004773976120467658,
+              "target_tolerance": 0.009547952240935315
+            },
+            "zero_tv": [
+              0.0,
+              0.0
+            ],
+            "passes": false,
+            "zero_anchor_delta": [
+              0.0,
+              0.0
+            ],
+            "right": {
+              "loss": 0.1325853781901992,
+              "gain": 0.06371018940976327,
+              "target_tv": [
+                0.03740825195961143,
+                0.03327561036649617
+              ]
+            },
+            "left": {
+              "loss": 0.09003515265841763,
+              "gain": 0.11380479029185564,
+              "target_tv": [
+                0.01958270766446763,
+                0.0066612299438081855
+              ]
+            }
+          },
+          "centered": {
+            "dose": {
+              "eligible": true,
+              "cross_direction_gap": 6.599461956650898e-05,
+              "mass_imbalance": 7.698582328842518e-05,
+              "max_departure": 0.00017466655584355562,
+              "between_tolerance": 0.004773976120467658,
+              "target_tolerance": 0.009547952240935315
+            },
+            "zero_tv": [
+              2.4160717929354957e-08,
+              2.4443322772600482e-08
+            ],
+            "passes": true,
+            "zero_anchor_delta": [
+              -1.805935179177709e-09,
+              -7.713492622407614e-10
+            ],
+            "right": {
+              "loss": 0.0956541889651967,
+              "gain": 0.09557720314190828,
+              "target_tv": [
+                0.00017468718132173186,
+                9.770248092764358e-05
+              ]
+            },
+            "left": {
+              "loss": 0.09562766034042018,
+              "gain": 0.09564319776147479,
+              "target_tv": [
+                0.0001636961088857253,
+                0.00014815781387285932
+              ]
+            }
+          }
+        }
+      },
+      "projection": {
+        "original": {
+          "zero_relative_to_baseline": 0.0,
+          "right": {
+            "relative_error": 0.37338803761919453,
+            "cosine": 0.9453857878233709,
+            "ideal_delta_relative_to_base": 0.15134075965995394,
+            "zero_relative_to_ideal_delta": 0.0
+          },
+          "left": {
+            "relative_error": 0.15762252647007388,
+            "cosine": 0.9928128057253528,
+            "ideal_delta_relative_to_base": 0.14975627090474977,
+            "zero_relative_to_ideal_delta": 0.0
+          }
+        },
+        "centered": {
+          "zero_relative_to_baseline": 2.3635171677746863e-08,
+          "right": {
+            "relative_error": 0.006117539185483783,
+            "cosine": 0.9999855383020445,
+            "ideal_delta_relative_to_base": 0.15134075965995394,
+            "zero_relative_to_ideal_delta": 1.5617188476423996e-07
+          },
+          "left": {
+            "relative_error": 0.0015456820045870953,
+            "cosine": 0.9999991071170444,
+            "ideal_delta_relative_to_base": 0.14975627090474977,
+            "zero_relative_to_ideal_delta": 1.578242536019053e-07
+          }
+        }
+      }
+    },
+    "lexical": {
+      "site": {
+        "eligible": true,
+        "reason": null,
+        "left": 45,
+        "right": 46,
+        "token": 2060,
+        "piece": "return",
+        "neighbors": [
+          140,
+          107,
+          236761
+        ],
+        "neighbor_pieces": [
+          "    ",
+          "\n",
+          "."
+        ],
+        "probabilities": [
+          0.35466141062352413,
+          0.15388379284157025
+        ],
+        "canvas_tokens": [
+          34186,
+          190596
+        ],
+        "anchor_on_canvas": false
+      },
+      "outcome": {
+        "nominal": 0.1,
+        "capacities": [
+          0.35466141062352413,
+          0.15388379284157025
+        ],
+        "representations": {
+          "original": {
+            "dose": {
+              "eligible": false,
+              "cross_direction_gap": 0.01264452760544496,
+              "mass_imbalance": 0.02800614127167153,
+              "max_departure": 0.02296083180146341,
+              "between_tolerance": 0.005000000000000001,
+              "target_tolerance": 0.010000000000000002
+            },
+            "zero_tv": [
+              0.0,
+              0.0
+            ],
+            "passes": false,
+            "zero_anchor_delta": [
+              0.0,
+              0.0
+            ],
+            "right": {
+              "loss": 0.10415227602339255,
+              "gain": 0.12296083180146342,
+              "target_tv": [
+                0.006045592099275139,
+                0.025913089975507734
+              ]
+            },
+            "left": {
+              "loss": 0.0915077484179476,
+              "gain": 0.11951388968961912,
+              "target_tv": [
+                0.02122860707455738,
+                0.013234967466696385
+              ]
+            }
+          },
+          "centered": {
+            "dose": {
+              "eligible": true,
+              "cross_direction_gap": 0.00048764108126742034,
+              "mass_imbalance": 0.0005164268052799403,
+              "max_departure": 0.00027538139602856226,
+              "between_tolerance": 0.005000000000000001,
+              "target_tolerance": 0.010000000000000002
+            },
+            "zero_tv": [
+              1.628130877391628e-08,
+              1.4943514926133276e-08
+            ],
+            "passes": true,
+            "zero_anchor_delta": [
+              -1.5005351405861234e-09,
+              -6.106345706857752e-10
+            ],
+            "right": {
+              "loss": 0.10024104540925138,
+              "gain": 0.09972461860397144,
+              "target_tv": [
+                0.00024105925706628098,
+                0.00027539101876293933
+              ]
+            },
+            "left": {
+              "loss": 0.09975340432798396,
+              "gain": 0.10005814253616074,
+              "target_tv": [
+                5.815627031535775e-05,
+                0.0002466123096826942
+              ]
+            }
+          }
+        }
+      },
+      "projection": {
+        "original": {
+          "zero_relative_to_baseline": 0.0,
+          "right": {
+            "relative_error": 0.20177930478293585,
+            "cosine": 0.9954599730184939,
+            "ideal_delta_relative_to_base": 0.1598419835697627,
+            "zero_relative_to_ideal_delta": 0.0
+          },
+          "left": {
+            "relative_error": 0.1490407253624823,
+            "cosine": 0.9902681538926643,
+            "ideal_delta_relative_to_base": 0.1576313050149701,
+            "zero_relative_to_ideal_delta": 0.0
+          }
+        },
+        "centered": {
+          "zero_relative_to_baseline": 1.8638618298097724e-08,
+          "right": {
+            "relative_error": 1.9528193553751016e-05,
+            "cosine": 0.9999999998095634,
+            "ideal_delta_relative_to_base": 0.1598419835697627,
+            "zero_relative_to_ideal_delta": 1.1660652528103131e-07
+          },
+          "left": {
+            "relative_error": 0.0013860223287722856,
+            "cosine": 0.9999992922180886,
+            "ideal_delta_relative_to_base": 0.1576313050149701,
+            "zero_relative_to_ideal_delta": 1.1824185745545678e-07
+          }
+        }
+      }
+    }
+  },
+  "embedding_sha256": "c44d37bf12a8b20d4b656d5e9a6a70183f5a93e0e118190ba5ad44f3f0c6c8ec",
+  "checkpoint": "/insomnia001/depts/edu/users/yc4953/models/diffusiongemma-26B-A4B-it",
+  "shape": [
+    262144,
+    2816
+  ],
+  "native_restored_hash_reference": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-first-step-20261201-221330/job-14224524/process_1/weights",
+  "arithmetic": "BF16 probability operands and BF16 checkpoint, CPU float32 blocked product and accumulation."
+}

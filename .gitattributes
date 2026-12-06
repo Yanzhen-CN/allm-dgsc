@@ -1,3 +1,6 @@
+# Archived evidence is hashed byte for byte, including its original line endings.
+results/direction2/** -text
+results/direction2/**/*.csv whitespace=trailing-space,space-before-tab,cr-at-eol
 # Research evidence must retain byte-identical CSV line endings and token text.
 results/direction3_context_updates/round1/** -text -whitespace
 results/direction3_context_updates/reversal/** -text -whitespace

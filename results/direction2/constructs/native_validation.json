@@ -1,0 +1,423 @@
+{
+  "native_placements": [
+    {
+      "job": 14229213,
+      "node": "ins048",
+      "gpus": [
+        "NVIDIA H100 PCIe"
+      ],
+      "uuids": [
+        "GPU-9664374a-8a16-f4f4-d697-955177cb0ed3"
+      ],
+      "driver": "550.54.14",
+      "native": "passed",
+      "generation_seconds": 152.1043480199296,
+      "native_gates": [
+        {
+          "path": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_1/attempts/1796221273316378554-3334515/mbpp_gate",
+          "native_steps": 48,
+          "focus_stop_step": 7,
+          "checks": {
+            "fresh_prefill_full_state_cache_trace_equal": true,
+            "instrumentation_tokens_equal": true,
+            "native_vs_breakpoint_full_batch_tokens_equal": true,
+            "native_vs_breakpoint_all_events_equal": true
+          }
+        },
+        {
+          "path": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_2/attempts/1796222350219135219-3347236/mbpp_gate",
+          "native_steps": 48,
+          "focus_stop_step": 7,
+          "checks": {
+            "fresh_prefill_full_state_cache_trace_equal": true,
+            "instrumentation_tokens_equal": true,
+            "native_vs_breakpoint_full_batch_tokens_equal": true,
+            "native_vs_breakpoint_all_events_equal": true
+          }
+        },
+        {
+          "path": "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_3/attempts/1796223378079100630-3359559/mbpp_gate",
+          "native_steps": 48,
+          "focus_stop_step": 7,
+          "checks": {
+            "fresh_prefill_full_state_cache_trace_equal": true,
+            "instrumentation_tokens_equal": true,
+            "native_vs_breakpoint_full_batch_tokens_equal": true,
+            "native_vs_breakpoint_all_events_equal": true
+          }
+        }
+      ]
+    },
+    {
+      "job": 14234452,
+      "folder": "outputs/direction2-viability-20261202-145132/job-14234452/primary_1",
+      "node": "ins085",
+      "gpus": [
+        "NVIDIA RTX A6000",
+        "NVIDIA RTX A6000"
+      ],
+      "uuids": [
+        "GPU-11313e36-3217-6472-dc59-c2c65aca5bdb",
+        "GPU-de39e6d2-e73b-13dd-170c-38cbaad67191"
+      ],
+      "driver": "575.57.08",
+      "free_mib": [
+        48536,
+        48536
+      ],
+      "partitioned_arrays": 213,
+      "native": "passed",
+      "native_gates": [
+        {
+          "path": "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/mbpp-277/mbpp_gate",
+          "native_steps": 48,
+          "focus_stop_step": 6,
+          "checks": {
+            "fresh_prefill_full_state_cache_trace_equal": true,
+            "instrumentation_tokens_equal": true,
+            "native_vs_breakpoint_full_batch_tokens_equal": true,
+            "native_vs_breakpoint_all_events_equal": true
+          }
+        }
+      ]
+    },
+    {
+      "job": 14234452,
+      "folder": "outputs/direction2-viability-20261202-145132/job-14234452/primary_2",
+      "node": "ins085",
+      "gpus": [
+        "NVIDIA RTX A6000",
+        "NVIDIA RTX A6000"
+      ],
+      "uuids": [
+        "GPU-11313e36-3217-6472-dc59-c2c65aca5bdb",
+        "GPU-de39e6d2-e73b-13dd-170c-38cbaad67191"
+      ],
+      "driver": "575.57.08",
+      "free_mib": [
+        48536,
+        48536
+      ],
+      "partitioned_arrays": 213,
+      "native": "passed",
+      "native_gates": [
+        {
+          "path": "outputs/direction2-viability-20261202-145132/job-14234452/primary_2/mbpp-277/mbpp_gate",
+          "native_steps": 48,
+          "focus_stop_step": 6,
+          "checks": {
+            "fresh_prefill_full_state_cache_trace_equal": true,
+            "instrumentation_tokens_equal": true,
+            "native_vs_breakpoint_full_batch_tokens_equal": true,
+            "native_vs_breakpoint_all_events_equal": true
+          }
+        }
+      ]
+    },
+    {
+      "job": 14234452,
+      "folder": "outputs/direction2-viability-20261202-145132/job-14234452/centered_confirmation",
+      "node": "ins085",
+      "gpus": [
+        "NVIDIA RTX A6000",
+        "NVIDIA RTX A6000"
+      ],
+      "uuids": [
+        "GPU-11313e36-3217-6472-dc59-c2c65aca5bdb",
+        "GPU-de39e6d2-e73b-13dd-170c-38cbaad67191"
+      ],
+      "driver": "575.57.08",
+      "free_mib": [
+        48536,
+        48536
+      ],
+      "partitioned_arrays": 213,
+      "native": "passed",
+      "native_gates": [
+        {
+          "path": "outputs/direction2-viability-20261202-145132/job-14234452/centered_confirmation/mbpp_gate",
+          "native_steps": 48,
+          "focus_stop_step": 6,
+          "checks": {
+            "fresh_prefill_full_state_cache_trace_equal": true,
+            "instrumentation_tokens_equal": true,
+            "native_vs_breakpoint_full_batch_tokens_equal": true,
+            "native_vs_breakpoint_all_events_equal": true
+          }
+        }
+      ]
+    },
+    {
+      "job": 14237776,
+      "folder": "outputs/direction2-constructs-20261203-051231/job-14237776/worker_1",
+      "node": "ins038",
+      "gpus": [
+        "NVIDIA L40S",
+        "NVIDIA L40S"
+      ],
+      "uuids": [
+        "GPU-4006cc34-bf7b-5205-5b8a-faeeb23c7b37",
+        "GPU-18f2dc76-dcf4-86b9-1055-5c8aa56e7db0"
+      ],
+      "driver": "550.54.14",
+      "free_mib": [
+        45586,
+        45586
+      ],
+      "partitioned_arrays": 213,
+      "native": "failed",
+      "error": "JaxRuntimeError(\"INTERNAL: CUDA error: Failed to add memset node to a CUDA graph: CUDA_ERROR_INVALID_VALUE: invalid argument [executable_name='jit_unstack']\")",
+      "decoder_entry": null,
+      "executable": "jit_unstack"
+    },
+    {
+      "job": 14239375,
+      "folder": "outputs/direction2-constructs-retry-20261203-113112/job-14239375/worker_1",
+      "node": "ins056",
+      "gpus": [
+        "NVIDIA L40S",
+        "NVIDIA L40S"
+      ],
+      "uuids": [
+        "GPU-2a6a6586-e878-54d0-a9ff-0e91d27a9989",
+        "GPU-bba719b9-652e-8744-179a-10d229626ca4"
+      ],
+      "driver": "550.54.14",
+      "free_mib": [
+        45586,
+        45586
+      ],
+      "partitioned_arrays": 213,
+      "native": "failed",
+      "error": "JaxRuntimeError(\"INTERNAL: CUDA error: Failed to add memset node to a CUDA graph: CUDA_ERROR_INVALID_VALUE: invalid argument [executable_name='jit__sample_loop']\")",
+      "decoder_entry": [
+        {
+          "call": 1,
+          "shape": [
+            4,
+            1024
+          ],
+          "stage": "waiting_for_tokens"
+        }
+      ],
+      "executable": "jit__sample_loop"
+    },
+    {
+      "job": 14239565,
+      "folder": "outputs/direction2-constructs-a6000-20261203-124233/job-14239565/worker_1",
+      "node": "ins085",
+      "gpus": [
+        "NVIDIA RTX A6000",
+        "NVIDIA RTX A6000"
+      ],
+      "uuids": [
+        "GPU-29a69241-8e5b-464b-e6f7-2a7d70d11057",
+        "GPU-4b125622-da4e-fc07-dc42-73b480bfad6f"
+      ],
+      "driver": "575.57.08",
+      "free_mib": [
+        48536,
+        48536
+      ],
+      "partitioned_arrays": 213,
+      "native": "time_limited",
+      "error": null,
+      "decoder_entry": null
+    }
+  ],
+  "verified_checkpoint_files": 33,
+  "identical_recorded_package_versions": 279,
+  "selected_versions": {
+    "jax": "0.11.2",
+    "jaxlib": "0.11.2",
+    "jax-cuda12-pjrt": "0.11.2",
+    "jax-cuda12-plugin": "0.11.2",
+    "nvidia-cuda-runtime-cu12": "12.9.79",
+    "nvidia-nccl-cu12": "2.32.6"
+  },
+  "logical_parameter_bytes": 50501973564,
+  "snapshot_counts": [
+    {
+      "time": "2026-12-03T13:21:30.146716-05:00",
+      "nccl": "2.32.6",
+      "ranks": [
+        {
+          "rank": 0,
+          "counts": {
+            "Broadcast": 0,
+            "Reduce": 0,
+            "AllGather": 0,
+            "ReduceScatter": 1,
+            "AllReduce": 263
+          },
+          "error": 0
+        },
+        {
+          "rank": 1,
+          "counts": {
+            "Broadcast": 0,
+            "Reduce": 0,
+            "AllGather": 0,
+            "ReduceScatter": 1,
+            "AllReduce": 263
+          },
+          "error": 0
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T13:22:14.485401-05:00",
+      "nccl": "2.32.6",
+      "ranks": [
+        {
+          "rank": 0,
+          "counts": {
+            "Broadcast": 0,
+            "Reduce": 0,
+            "AllGather": 0,
+            "ReduceScatter": 1,
+            "AllReduce": 263
+          },
+          "error": 0
+        },
+        {
+          "rank": 1,
+          "counts": {
+            "Broadcast": 0,
+            "Reduce": 0,
+            "AllGather": 0,
+            "ReduceScatter": 1,
+            "AllReduce": 263
+          },
+          "error": 0
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T13:28:13.702106-05:00",
+      "nccl": "2.32.6",
+      "ranks": [
+        {
+          "rank": 0,
+          "counts": {
+            "Broadcast": 0,
+            "Reduce": 0,
+            "AllGather": 0,
+            "ReduceScatter": 1,
+            "AllReduce": 263
+          },
+          "error": 0
+        },
+        {
+          "rank": 1,
+          "counts": {
+            "Broadcast": 0,
+            "Reduce": 0,
+            "AllGather": 0,
+            "ReduceScatter": 1,
+            "AllReduce": 263
+          },
+          "error": 0
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T13:35:21.493499-05:00",
+      "nccl": "2.32.6",
+      "ranks": [
+        {
+          "rank": 0,
+          "counts": {
+            "Broadcast": 0,
+            "Reduce": 0,
+            "AllGather": 0,
+            "ReduceScatter": 1,
+            "AllReduce": 263
+          },
+          "error": 0
+        },
+        {
+          "rank": 1,
+          "counts": {
+            "Broadcast": 0,
+            "Reduce": 0,
+            "AllGather": 0,
+            "ReduceScatter": 1,
+            "AllReduce": 263
+          },
+          "error": 0
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T13:46:49.368793-05:00",
+      "nccl": "2.32.6",
+      "ranks": [
+        {
+          "rank": 0,
+          "counts": {
+            "Broadcast": 0,
+            "Reduce": 0,
+            "AllGather": 0,
+            "ReduceScatter": 1,
+            "AllReduce": 263
+          },
+          "error": 0
+        },
+        {
+          "rank": 1,
+          "counts": {
+            "Broadcast": 0,
+            "Reduce": 0,
+            "AllGather": 0,
+            "ReduceScatter": 1,
+            "AllReduce": 263
+          },
+          "error": 0
+        }
+      ]
+    }
+  ],
+  "independent_cpu_collective_checks": 36,
+  "inputs": {
+    "outputs/direction2-paired-quote-20261202-084108/job-14229213/loading/loading_validation.json": "ada4bb0337a708084d128564e5f38abd38594f6f6b26376b06afeb8dd6822460",
+    "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_1/attempts/1796221273316378554-3334515/mbpp_gate/gate.json": "6d3a3d99b38791b58c3d853a2b526daea7f88822a89de89c3b18b5da4ed4d21f",
+    "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_1/attempts/1796221273316378554-3334515/mbpp_gate/prefill_1_full_identity.json": "a66c7f3a90da1e9fc61c9e98a6b53fba23e72cacc900870044ba96d3aa99e320",
+    "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_1/attempts/1796221273316378554-3334515/mbpp_gate/prefill_2_full_identity.json": "a66c7f3a90da1e9fc61c9e98a6b53fba23e72cacc900870044ba96d3aa99e320",
+    "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_2/attempts/1796222350219135219-3347236/mbpp_gate/gate.json": "3d01a6c623299f17bd035286bd659cdbebf5c895ad70901715b8ff1d18b4a12a",
+    "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_2/attempts/1796222350219135219-3347236/mbpp_gate/prefill_1_full_identity.json": "d91d65378580e8983e6bb5b6ec6092eefed6815132e4aaa2633f1314f10f8027",
+    "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_2/attempts/1796222350219135219-3347236/mbpp_gate/prefill_2_full_identity.json": "d91d65378580e8983e6bb5b6ec6092eefed6815132e4aaa2633f1314f10f8027",
+    "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_3/attempts/1796223378079100630-3359559/mbpp_gate/gate.json": "099ab5ba9b6989a03abf71d05173d7767a6666959376d69637ba435efb7b043c",
+    "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_3/attempts/1796223378079100630-3359559/mbpp_gate/prefill_1_full_identity.json": "d91d65378580e8983e6bb5b6ec6092eefed6815132e4aaa2633f1314f10f8027",
+    "outputs/direction2-paired-quote-20261202-084108/job-14229213/process_3/attempts/1796223378079100630-3359559/mbpp_gate/prefill_2_full_identity.json": "d91d65378580e8983e6bb5b6ec6092eefed6815132e4aaa2633f1314f10f8027",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/loading/loading.json": "771b5627920d4a6e14936eedccd00c4ca68e7cd95a9d128a5466e00c94acc188",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/loading/checkpoint.json": "0d0d40f8903d85cf4414b732e5ced858fbb19a4188c82282f18a22b320da3552",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/mbpp-277/mbpp_gate/gate.json": "acb7575d18e811827c178c01312856090ac88769cc29864bbec05e16729c3f7c",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/mbpp-277/mbpp_gate/prefill_1_full_identity.json": "19343ad049d7244eb596fd72baa3d4066120649d5429be507924b3296249de65",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_1/mbpp-277/mbpp_gate/prefill_2_full_identity.json": "19343ad049d7244eb596fd72baa3d4066120649d5429be507924b3296249de65",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_2/loading/loading.json": "536dc389661aa33291aa29aa549e157113b2b60312103b46e6b44a157b17b163",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_2/loading/checkpoint.json": "0d0d40f8903d85cf4414b732e5ced858fbb19a4188c82282f18a22b320da3552",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_2/mbpp-277/mbpp_gate/gate.json": "3e659ca6b25220afca5e33977b5c639bf34fbccb5ec96b818a8f8c6dc2bab827",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_2/mbpp-277/mbpp_gate/prefill_1_full_identity.json": "ade5b4f5ab4b2c4503cef0bdcd098a65155743a3fb055f8a219b5ba18572441a",
+    "outputs/direction2-viability-20261202-145132/job-14234452/primary_2/mbpp-277/mbpp_gate/prefill_2_full_identity.json": "ade5b4f5ab4b2c4503cef0bdcd098a65155743a3fb055f8a219b5ba18572441a",
+    "outputs/direction2-viability-20261202-145132/job-14234452/centered_confirmation/loading/loading.json": "44b09ca3b44e538e5f69581f1ed2662c457aee464e8ac03927ebd44ab6e42dab",
+    "outputs/direction2-viability-20261202-145132/job-14234452/centered_confirmation/loading/checkpoint.json": "0d0d40f8903d85cf4414b732e5ced858fbb19a4188c82282f18a22b320da3552",
+    "outputs/direction2-viability-20261202-145132/job-14234452/centered_confirmation/mbpp_gate/gate.json": "d16f87b645a4df2d1c9efcc18348e1edef20c7c4aa3967111fb6ffa31469e709",
+    "outputs/direction2-viability-20261202-145132/job-14234452/centered_confirmation/mbpp_gate/prefill_1_full_identity.json": "29cf0bbbebb4a78848f46cf790ad778f62e318d65de7bdcf7f2080ff3d48681b",
+    "outputs/direction2-viability-20261202-145132/job-14234452/centered_confirmation/mbpp_gate/prefill_2_full_identity.json": "29cf0bbbebb4a78848f46cf790ad778f62e318d65de7bdcf7f2080ff3d48681b",
+    "outputs/direction2-constructs-20261203-051231/job-14237776/worker_1/loading/loading.json": "ae0b7dd7af6d778a8e8aa60afd24011e4ee13562b63d2ef2defe518367f17330",
+    "outputs/direction2-constructs-20261203-051231/job-14237776/worker_1/loading/checkpoint.json": "0d0d40f8903d85cf4414b732e5ced858fbb19a4188c82282f18a22b320da3552",
+    "outputs/direction2-constructs-retry-20261203-113112/job-14239375/worker_1/loading/loading.json": "209b55ee57694132060b04005263b7eefce9dc551ed0fed7775c57f79cb75711",
+    "outputs/direction2-constructs-retry-20261203-113112/job-14239375/worker_1/loading/checkpoint.json": "0d0d40f8903d85cf4414b732e5ced858fbb19a4188c82282f18a22b320da3552",
+    "outputs/direction2-constructs-retry-20261203-113112/job-14239375/worker_1/decode_transport/calls.json": "5262c3877ce3e29998e8ea229d25e890dedced213d70e49d030f340bd236360a",
+    "outputs/direction2-constructs-a6000-20261203-124233/job-14239565/worker_1/loading/loading.json": "f2c16b7a540e67bb2359c8f6cd98c657b7ea90197a1f2e6f21aa0141ef4b40f2",
+    "outputs/direction2-constructs-a6000-20261203-124233/job-14239565/worker_1/loading/checkpoint.json": "0d0d40f8903d85cf4414b732e5ced858fbb19a4188c82282f18a22b320da3552",
+    "outputs/direction2-constructs-a6000-20261203-124233/job-14239565/recovery.json": "a4e198c0f2436c821f7c37ce36c344d1875ca66d433441507d43c04fe53db9a8",
+    "outputs/direction2-constructs-a6000-20261203-124233/job-14239565/nccl-readiness.json": "671471479854d90bb9dd38ec95c0c1781012a1e541b6e65d8667f1a92fd6a51e",
+    "outputs/direction2-constructs-a6000-20261203-124233/job-14239565/nccl-status-1.json": "b1e68bf15e14fb1bc7887e23b250e2e7b2926aac6b7b244f2a5b10e52813e26c",
+    "outputs/direction2-constructs-a6000-20261203-124233/job-14239565/nccl-status-2.json": "678e727febd1b230fa5b7f36778b8b873396bdf02b41a67670945f5b353011be",
+    "outputs/direction2-constructs-a6000-20261203-124233/job-14239565/nccl-status-3.json": "73df92f6bd6622a6227ef331b7e8f8f7e90fbcb266c6cbacb8c189dc8b1eaa0b",
+    "outputs/direction2-constructs-a6000-20261203-124233/job-14239565/nccl-status-4.json": "93695b2483991a89f2c417c517dacfb21a505d5ef35bbe9d97f98779904cc5ba",
+    "outputs/direction2-constructs-h100-20261203-152744/cpu-collectives/status.json": "25feb5dd35ca10e19d490da0af7ac9873a8dd1fdbc70aad202e8682188d99f8f"
+  }
+}

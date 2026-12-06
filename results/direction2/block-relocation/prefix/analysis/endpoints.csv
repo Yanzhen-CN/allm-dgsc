@@ -1,0 +1,181 @@
+worker,case,study,unit,breakpoint,arm,observed,last_step,stop,paired_final,native_focus_stop,native_end_step,native_end_reason,common_prefix_changed_rows,native_ast_block,native_ast_order,native_function_tests,final_token_changes,final_outside_changes,final_raw_text_equal,final_emitted_token_changes,final_text_equal,emitted_text,final_emitted_token_changes_vs_native,final_emitted_text_equal_native,imposed_joint,first_joint,last_joint,last_ast_order,last_ast_conditional,last_parse,emitted_ast_order,emitted_ast_conditional,fixture_tests
+1,clip_high,row_zero,row_zero,2,scaffold,2,4,adaptive,True,5,5,adaptive,40,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+1,clip_high,row_zero,row_zero,2,self_copy,2,4,adaptive,True,5,5,adaptive,40,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+1,clip_high,row_zero,row_zero,2,keyword_and_declaration,2,4,adaptive,True,5,5,adaptive,40,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+1,clip_high,row_zero,row_zero,2,block_and_declaration,3,5,adaptive,True,5,5,adaptive,40,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,True,False,False,False,False,True,False,False,passed
+1,clip_high,row_zero,row_zero,2,repeat_combined,3,5,adaptive,True,5,5,adaptive,40,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,True,False,False,False,False,True,False,False,passed
+1,clip_high,native_prefix,native_prefix,2,scaffold,2,4,adaptive,True,5,5,adaptive,25,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+1,clip_high,native_prefix,native_prefix,2,self_copy,2,4,adaptive,True,5,5,adaptive,25,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+1,clip_high,native_prefix,native_prefix,2,keyword_and_declaration,2,4,adaptive,True,5,5,adaptive,25,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+1,clip_high,native_prefix,native_prefix,2,block_and_declaration,2,4,adaptive,True,5,5,adaptive,25,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,True,False,False,False,False,True,False,False,passed
+1,clip_high,native_prefix,native_prefix,2,repeat_combined,2,4,adaptive,True,5,5,adaptive,25,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,True,False,False,False,False,True,False,False,passed
+2,clip_high,native_prefix,native_prefix,2,scaffold,2,4,adaptive,True,5,5,adaptive,25,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+2,clip_high,native_prefix,native_prefix,2,self_copy,2,4,adaptive,True,5,5,adaptive,25,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+2,clip_high,native_prefix,native_prefix,2,keyword_and_declaration,2,4,adaptive,True,5,5,adaptive,25,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+2,clip_high,native_prefix,native_prefix,2,block_and_declaration,2,4,adaptive,True,5,5,adaptive,25,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,True,False,False,False,False,True,False,False,passed
+2,clip_high,native_prefix,native_prefix,2,repeat_combined,2,4,adaptive,True,5,5,adaptive,25,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,True,False,False,False,False,True,False,False,passed
+2,clip_high,row_zero,row_zero,2,scaffold,2,4,adaptive,True,5,5,adaptive,40,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+2,clip_high,row_zero,row_zero,2,self_copy,2,4,adaptive,True,5,5,adaptive,40,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+2,clip_high,row_zero,row_zero,2,keyword_and_declaration,2,4,adaptive,True,5,5,adaptive,40,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,False,False,False,False,False,True,False,False,passed
+2,clip_high,row_zero,row_zero,2,block_and_declaration,3,5,adaptive,True,5,5,adaptive,40,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,True,False,False,False,False,True,False,False,passed
+2,clip_high,row_zero,row_zero,2,repeat_combined,3,5,adaptive,True,5,5,adaptive,40,False,False,passed,0,0,True,0,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>",0,True,True,False,False,False,False,True,False,False,passed

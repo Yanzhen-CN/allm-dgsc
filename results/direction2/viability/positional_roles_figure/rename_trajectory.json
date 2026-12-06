@@ -1,0 +1,154 @@
+{
+  "comparison": "pilot_t2_return_half",
+  "branch": "forward",
+  "baseline": "baseline",
+  "focus_sites": [
+    44,
+    46,
+    48,
+    50,
+    57
+  ],
+  "first_followup": 3,
+  "last_joint_step": 6,
+  "both_focus_stopped": true,
+  "records": [
+    {
+      "completed_step": 3,
+      "role_sampled": [],
+      "changed_sampled_elsewhere": [
+        212,
+        222,
+        228,
+        246,
+        252
+      ],
+      "role_accepted": [],
+      "changed_accepted_elsewhere": [
+        37,
+        42,
+        51,
+        58,
+        63
+      ],
+      "role_after": [],
+      "changed_after_elsewhere": [
+        37,
+        42,
+        51,
+        58,
+        63
+      ]
+    },
+    {
+      "completed_step": 4,
+      "role_sampled": [
+        44,
+        46,
+        50,
+        57
+      ],
+      "changed_sampled_elsewhere": [],
+      "role_accepted": [],
+      "changed_accepted_elsewhere": [
+        1,
+        120,
+        134,
+        147,
+        194,
+        198,
+        204,
+        206,
+        209,
+        212,
+        214,
+        215,
+        220,
+        221,
+        222,
+        226,
+        227,
+        232,
+        234,
+        237,
+        240,
+        250,
+        251,
+        252,
+        255
+      ],
+      "role_after": [],
+      "changed_after_elsewhere": [
+        1,
+        120,
+        134,
+        147,
+        194,
+        198,
+        204,
+        206,
+        209,
+        212,
+        214,
+        215,
+        220,
+        221,
+        222,
+        226,
+        227,
+        232,
+        234,
+        237,
+        240,
+        250,
+        251,
+        252,
+        255
+      ]
+    },
+    {
+      "completed_step": 5,
+      "role_sampled": [
+        44,
+        46,
+        48,
+        50,
+        57
+      ],
+      "changed_sampled_elsewhere": [],
+      "role_accepted": [],
+      "changed_accepted_elsewhere": [],
+      "role_after": [
+        44,
+        46,
+        48,
+        50,
+        57
+      ],
+      "changed_after_elsewhere": []
+    },
+    {
+      "completed_step": 6,
+      "role_sampled": [
+        44,
+        46,
+        48,
+        50,
+        57
+      ],
+      "changed_sampled_elsewhere": [],
+      "role_accepted": [],
+      "changed_accepted_elsewhere": [],
+      "role_after": [
+        44,
+        46,
+        48,
+        50,
+        57
+      ],
+      "changed_after_elsewhere": []
+    }
+  ],
+  "source_sha256": "10d76bd191ee68b01f9eafd1f0e5097f280a1598d0a6f9fcc37c4ad411f65221",
+  "plot_source_sha256": "316cc7f494d649324e208014f9607c46ece3d8fd51ddbc0d0ed455bbfcb36083"
+}

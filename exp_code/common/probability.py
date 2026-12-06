@@ -24,8 +24,8 @@ def array_module(value: Any):
   return np
 
 
-def replace_row(array: Any, batch_index: int, position: int, row: Any) -> Any:
-  """Returns `array` with one [vocab] row replaced."""
+def replace_row(array: Any, batch_index: int, position: int | np.ndarray, row: Any) -> Any:
+  """Copy an array and replace the selected vocabulary row or rows of one member."""
   if is_jax_array(array):
     return array.at[batch_index, position, :].set(row)
   result = np.array(array, copy=True)

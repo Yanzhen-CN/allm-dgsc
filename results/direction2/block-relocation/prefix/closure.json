@@ -1,0 +1,80 @@
+{
+  "job": "14271922",
+  "time": "2026-12-06T02:51:06.472358-05:00",
+  "state": "COMPLETED",
+  "queue": "",
+  "accounting": "14271922|COMPLETED|0:0|2026-12-06T02:05:10|2026-12-06T02:49:15|00:44:05|ins048",
+  "workflow": "complete",
+  "workers": {
+    "1": {
+      "status": "complete",
+      "gates": {
+        "load_and_original_generation": "passed",
+        "gsm": "passed",
+        "original_mbpp": "passed",
+        "custom_batch": "passed"
+      },
+      "units": {
+        "row_zero": {
+          "status": "complete",
+          "file": "row_zero/unit.json",
+          "checks": {
+            "sham_terminal_full_equal": true,
+            "sham_all_events_equal": true,
+            "repeat_full_state_trace_observations_equal": true,
+            "restored_common_base": true,
+            "restored_native": true
+          }
+        },
+        "native_prefix": {
+          "status": "complete",
+          "file": "native_prefix/unit.json",
+          "checks": {
+            "sham_terminal_full_equal": true,
+            "sham_all_events_equal": true,
+            "repeat_full_state_trace_observations_equal": true,
+            "restored_common_base": true,
+            "restored_native": true
+          }
+        }
+      }
+    },
+    "2": {
+      "status": "complete",
+      "gates": {
+        "load_and_original_generation": "passed",
+        "gsm": "passed",
+        "original_mbpp": "passed",
+        "custom_batch": "passed"
+      },
+      "units": {
+        "native_prefix": {
+          "status": "complete",
+          "file": "native_prefix/unit.json",
+          "checks": {
+            "sham_terminal_full_equal": true,
+            "sham_all_events_equal": true,
+            "repeat_full_state_trace_observations_equal": true,
+            "restored_common_base": true,
+            "restored_native": true
+          }
+        },
+        "row_zero": {
+          "status": "complete",
+          "file": "row_zero/unit.json",
+          "checks": {
+            "sham_terminal_full_equal": true,
+            "sham_all_events_equal": true,
+            "repeat_full_state_trace_observations_equal": true,
+            "restored_common_base": true,
+            "restored_native": true
+          }
+        }
+      }
+    }
+  },
+  "verified_completion": true,
+  "decision": "no_aligned_retention",
+  "summary": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-prefix-alignment-20261205-190350/job-14271922/analysis-final/summary.json",
+  "summary_sha256": "dafa6b4deef2d7bb1f9e853576b40b309e59abc8006d32cfae96e93f121cd3b2"
+}

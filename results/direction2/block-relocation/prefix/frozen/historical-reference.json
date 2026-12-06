@@ -1,0 +1,238 @@
+{
+  "reference_job": 14257752,
+  "case": "clip_high",
+  "layout": "archived original row-zero only",
+  "fresh_layout_results": 0,
+  "workers": [
+    {
+      "worker": 1,
+      "unit_sha256": "55d261f9fc285f7e626ab3906b925d8d222661620bad03357fae5c1f79712dae",
+      "raw_checks": {
+        "sham_terminal_full_equal": true,
+        "sham_all_events_equal": true,
+        "repeat_full_state_trace_observations_equal": true,
+        "restored_common_base": true,
+        "restored_native": true
+      },
+      "gpu": "NVIDIA H100 PCIe",
+      "checkpoint_sha256": "0d0d40f8903d85cf4414b732e5ced858fbb19a4188c82282f18a22b320da3552",
+      "arms": [
+        {
+          "arm": "scaffold",
+          "first_native_step": 3,
+          "first_joint": false,
+          "counts": {
+            "destination": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 12
+            },
+            "filler": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 6
+            }
+          },
+          "last_step": 4,
+          "stop": "adaptive",
+          "final_text_equal": true
+        },
+        {
+          "arm": "self_copy",
+          "first_native_step": 3,
+          "first_joint": false,
+          "counts": {
+            "destination": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 12
+            },
+            "filler": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 6
+            }
+          },
+          "last_step": 4,
+          "stop": "adaptive",
+          "final_text_equal": true
+        },
+        {
+          "arm": "keyword_and_declaration",
+          "first_native_step": 3,
+          "first_joint": false,
+          "counts": {
+            "destination": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 12
+            },
+            "filler": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 6
+            }
+          },
+          "last_step": 4,
+          "stop": "adaptive",
+          "final_text_equal": true
+        },
+        {
+          "arm": "block_and_declaration",
+          "first_native_step": 3,
+          "first_joint": false,
+          "counts": {
+            "destination": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 12
+            },
+            "filler": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 6
+            }
+          },
+          "last_step": 5,
+          "stop": "adaptive",
+          "final_text_equal": true
+        },
+        {
+          "arm": "repeat_combined",
+          "first_native_step": 3,
+          "first_joint": false,
+          "counts": {
+            "destination": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 12
+            },
+            "filler": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 6
+            }
+          },
+          "last_step": 5,
+          "stop": "adaptive",
+          "final_text_equal": true
+        }
+      ]
+    },
+    {
+      "worker": 2,
+      "unit_sha256": "55d261f9fc285f7e626ab3906b925d8d222661620bad03357fae5c1f79712dae",
+      "raw_checks": {
+        "sham_terminal_full_equal": true,
+        "sham_all_events_equal": true,
+        "repeat_full_state_trace_observations_equal": true,
+        "restored_common_base": true,
+        "restored_native": true
+      },
+      "gpu": "NVIDIA H100 PCIe",
+      "checkpoint_sha256": "0d0d40f8903d85cf4414b732e5ced858fbb19a4188c82282f18a22b320da3552",
+      "arms": [
+        {
+          "arm": "scaffold",
+          "first_native_step": 3,
+          "first_joint": false,
+          "counts": {
+            "destination": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 12
+            },
+            "filler": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 6
+            }
+          },
+          "last_step": 4,
+          "stop": "adaptive",
+          "final_text_equal": true
+        },
+        {
+          "arm": "self_copy",
+          "first_native_step": 3,
+          "first_joint": false,
+          "counts": {
+            "destination": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 12
+            },
+            "filler": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 6
+            }
+          },
+          "last_step": 4,
+          "stop": "adaptive",
+          "final_text_equal": true
+        },
+        {
+          "arm": "keyword_and_declaration",
+          "first_native_step": 3,
+          "first_joint": false,
+          "counts": {
+            "destination": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 12
+            },
+            "filler": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 6
+            }
+          },
+          "last_step": 4,
+          "stop": "adaptive",
+          "final_text_equal": true
+        },
+        {
+          "arm": "block_and_declaration",
+          "first_native_step": 3,
+          "first_joint": false,
+          "counts": {
+            "destination": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 12
+            },
+            "filler": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 6
+            }
+          },
+          "last_step": 5,
+          "stop": "adaptive",
+          "final_text_equal": true
+        },
+        {
+          "arm": "repeat_combined",
+          "first_native_step": 3,
+          "first_joint": false,
+          "counts": {
+            "destination": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 12
+            },
+            "filler": {
+              "sampled_match": 0,
+              "emitted_match": 0,
+              "accepted": 6
+            }
+          },
+          "last_step": 5,
+          "stop": "adaptive",
+          "final_text_equal": true
+        }
+      ]
+    }
+  ]
+}

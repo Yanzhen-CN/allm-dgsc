@@ -16,6 +16,13 @@ controls, 31 selected step traces, three figures, and exact execution-source
 provenance. The evidence supports case-level conclusions, not population rates.
 See [method taxonomy](docs/INTERVENTION_TAXONOMY.md) for what counts as an operator.
 
+Direction 2 tested whether moving a model prediction can move code in the
+generated text. The original canvas edit retained the conditional in 0/4
+comparisons. In a later test on one prompt and seed, moving the whole block's
+self-conditioning put the conditional in the requested position through native
+stopping in both fresh workers. [Pilot and earlier studies](docs/DIRECTION2_RESULTS.md)
+and [whole-block controls and decoded outputs](docs/DIRECTION2_BLOCK_SC_RESULTS.md).
+
 Direction 3 has [context-revision evidence](results/direction3_context_updates/README.md):
 repeated math updates and a simulated delivery agent. In the late agent case,
 context updates alone fail; local canvas noise plus one SC reset enables valid
@@ -40,6 +47,7 @@ allm-dgsc/
   results/
     interim_sc_case_study/    Curated midterm evidence, figures and provenance
     intervention_taxonomy/    Operator / region / design-axis condition mapping
+    direction2/               Positional studies, figures and evidence checksums
   docs/
     PROPOSAL_PLAN.md           Shared prerequisites and proposal mapping
     UPSTREAM.md                Source URL, pinned commit, and integration notes
@@ -90,9 +98,10 @@ case archive includes its four-case input batch, prompts, public tests and real
 generated traces for reproducibility; bulk datasets and weights remain external.
 
 Runtime outputs belong in `outputs/`, which is ignored by Git. Selected evidence
-is tracked under `results/`; verify its checksums with
-`python scripts/archive_interim_results.py --verify`. Keep model weights,
-caches, and large tensors out of the repository.
+is tracked under `results/`. Verify the midterm archive with
+`python scripts/archive_interim_results.py --verify`. For the positional studies,
+use the [Direction 2 pilot replay script](scripts/direction2_replay_pilot.py).
+Keep model weights, caches, and large tensors out of the repository.
 
 ## Development Check
 

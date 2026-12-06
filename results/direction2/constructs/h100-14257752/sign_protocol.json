@@ -1,0 +1,22 @@
+{
+  "registered": "2026-12-04T13:53:56-05:00",
+  "design_sha256": "e5beb1702bed8b80cfa4a830b0057431147313376f1ffffd94f844709ad414ed",
+  "parent_job": 14245019,
+  "primary": "Unchanged seven-arm prepared panel, natural and controlled identifier tests, and conditional natural-block admission; two sequential original workers.",
+  "trigger": "Both original workers complete and fully validated, four distinct worker/fixture pairs. Exact relocated block and filler after the first native step in the complete arm, absent as a joint event from scaffold and keyword control in all four. Incomplete or discrepant data do not qualify.",
+  "design": "One separately gated fresh worker on the same H100, same full custom batch in original order, seed 100008, completed step 2, same native checkpoint, precision, scheduler, RNG and stop. Two fixtures; six branches each. No extra allocation.",
+  "arms": [
+    "scaffold",
+    "self_copy",
+    "block_and_declaration",
+    "repeat_combined",
+    "reversed_sign",
+    "repeat_reversed_sign"
+  ],
+  "alteration": "Only the destination comparison-sign token differs from the intact full move. Both treatments restore the same original native breakpoint and scaffold. Matched changed-row masks and input norms verified on CPU.",
+  "endpoints": "For both controlled fixtures retain first and subsequent emitted full-block-plus-declaration matches for intact and reversed code, sampling and acceptance at the sign row, both token probabilities, stop reason, and isolated per-example outcomes at native stop. Horizon-censored endpoints are separate. Each prompt has one fresh-process comparison.",
+  "if_nonpositive": "Write per-token first native follow-up diagnostic for every validated prepared unit, including all target probabilities, samples, acceptance, and emitted tokens for scaffold, keyword, combined and repeated combined. Never interpret absent steps as null responses.",
+  "time_rule": "Admit only with the actual remaining allocation covering the longer observed time from primary worker start through its second prepared result, plus 60s. If insufficient, record triggered_deferred_walltime.",
+  "grammar_plan_sha256": "8095efe49b57dadb3c2e2acd056133cd65726bee2d61a5182e63840fed8238cd",
+  "grammar_evidence_sha256": "bb08fffb00c310a0696964c5d9eb1ddc02e21d2f6370e04fdae2286d6044d041"
+}

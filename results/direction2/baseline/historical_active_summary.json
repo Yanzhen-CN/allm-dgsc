@@ -1,0 +1,116 @@
+{
+  "scope": "Saved historical native canvas0; no new generation or functional evaluation",
+  "first": "t2_quote_full",
+  "second": "t2_return_full",
+  "batch": [
+    {
+      "batch_index": 0,
+      "case_id": "mbpp:133",
+      "both_active_observations": 48,
+      "native_final_tokens_equal": true,
+      "native_final_token_difference_positions": [],
+      "stop_a": [],
+      "stop_b": [],
+      "first_active_sampled_differences": 37,
+      "first_active_accepted_differences": null,
+      "first_active_callback_after_differences": 37,
+      "first_active_entropy_max_abs_delta": 32
+    },
+    {
+      "batch_index": 1,
+      "case_id": "mbpp:464",
+      "both_active_observations": 29,
+      "native_final_tokens_equal": true,
+      "native_final_token_difference_positions": [],
+      "stop_a": [
+        29
+      ],
+      "stop_b": [
+        29
+      ],
+      "first_active_sampled_differences": null,
+      "first_active_accepted_differences": null,
+      "first_active_callback_after_differences": null,
+      "first_active_entropy_max_abs_delta": null
+    },
+    {
+      "batch_index": 2,
+      "case_id": "mbpp:277",
+      "both_active_observations": 7,
+      "native_final_tokens_equal": true,
+      "native_final_token_difference_positions": [],
+      "stop_a": [
+        7
+      ],
+      "stop_b": [
+        7
+      ],
+      "first_active_sampled_differences": null,
+      "first_active_accepted_differences": 4,
+      "first_active_callback_after_differences": 4,
+      "first_active_entropy_max_abs_delta": 4
+    },
+    {
+      "batch_index": 3,
+      "case_id": "mbpp:59",
+      "both_active_observations": 48,
+      "native_final_tokens_equal": false,
+      "native_final_token_difference_positions": [
+        2,
+        63,
+        84,
+        85,
+        86,
+        87,
+        110,
+        119,
+        121,
+        122,
+        123,
+        124,
+        126,
+        127,
+        128,
+        134,
+        162,
+        163,
+        174,
+        175,
+        176,
+        177,
+        178,
+        215,
+        216,
+        227,
+        228,
+        229,
+        231,
+        239,
+        240,
+        241
+      ],
+      "stop_a": [],
+      "stop_b": [],
+      "first_active_sampled_differences": 32,
+      "first_active_accepted_differences": 32,
+      "first_active_callback_after_differences": 32,
+      "first_active_entropy_max_abs_delta": 32
+    }
+  ],
+  "schedule_and_stopping_fields_equal": {
+    "canvas": true,
+    "step": true,
+    "current": true,
+    "target": true,
+    "active": true,
+    "stop": true
+  },
+  "full_step2_identity_equal": true,
+  "execution_identities_equal": true,
+  "checkpoint_identity_equal": true,
+  "evidence": {
+    "outputs/direction2-recovery-h100-14048218/recovery/quote_full_fresh/attempts/1795329921621408328-585942/mbpp_gate/native_events.npz": "8807bd71da22ac1a04ab4fc5a86541b11eb3842140a0f475a0ea4b7730f02ee4",
+    "outputs/direction2-recovery-h100-14048218/recovery/return_full_released/attempts/1795330839541247039-602195/mbpp_gate/native_events.npz": "973924958f677f6e048316f88cf9a991c8aa6debeb7e7d92e729a475fede5859"
+  },
+  "qualification": "Inactive callback predictions are excluded from active trajectory summaries; they are not a continuing response. Identical step-3 top-k events do not establish complete step-3 state equality."
+}

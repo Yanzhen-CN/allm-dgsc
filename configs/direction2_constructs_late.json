@@ -1,0 +1,19 @@
+{
+  "protocol": "direction2-late-native-if-v1",
+  "case": "mbpp:464",
+  "focus": 1,
+  "seed": 100008,
+  "function": "check_value",
+  "condition": "    if not d:\n        return False\n",
+  "min_step": 9,
+  "max_step": 32,
+  "shift": 6,
+  "horizon": 8,
+  "max_units_per_worker": 1,
+  "worker1_min_remaining_seconds": 4200,
+  "worker2_min_remaining_seconds": 600,
+  "selection": "From the worker's original, parity-verified MBPP batch select the earliest active completed step 9 through 32 with the exact registered whole top-level conditional at its own terminal token-aligned rows, all of those rows accepted, and a parseable matching current function. Require the spelled source, native current and native terminal function to agree on the if AST, the two scratch names to be absent from the current function, and the common prepared and combined functions to reproduce its AST after stripping only those scratch assignments. Save all screening outcomes. No replacement or location scan in edited branches.",
+  "preparation": "Reserve room using only canvas IDs. Shift the suffix following the block six positions right through the end of the 256-token buffer and write spare = 0 in the gap. Require both the current and terminal function to end before the six discarded tail positions. Preserve the original native branch as a separate reference. Save the six displaced raw tail IDs and assess changes outside the direct treatment relative to the shared prepared suffix. All seven parent conditions start on that same context. No writes after the initial intervention.",
+  "rationale": "Selected from historical job 14234452 only. Two of three earlier native processes showed this same complete ten-token conditional on MBPP464. Their first fully accepted steps were 17 and 18. This is a prospective within-prompt confirmation on fresh processes, not an independent prompt.",
+  "admission": "After completeness and release of all main custom-batch units. At least 70 minutes remaining before optional worker-one work, reserving approximately one hour for the second primary worker. At least ten minutes remaining before optional worker-two work. Skip if the native candidate or time is unavailable. No new GPU allocation for this optional arm."
+}

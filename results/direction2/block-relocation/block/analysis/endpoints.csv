@@ -1,0 +1,449 @@
+worker,layout,arm,last_step,stop,exact_region,full_conditional,final_text_equal,final_text,parsed_function,structure,fixture_tests
+1,native_left,neither,5,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'R']}",passed
+1,native_left,identity_copy,5,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'R']}",passed
+1,native_left,canvas_only,6,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'R']}",passed
+1,native_left,sc_only,6,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['A', 'B', 'U', 'R']}",passed
+1,native_left,both,5,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['A', 'B', 'U', 'R']}",passed
+1,native_left,repeat_sc_only,6,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['A', 'B', 'U', 'R']}",passed
+1,native_left,repeat_both,5,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['A', 'B', 'U', 'R']}",passed
+1,reserved_right,neither,5,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'U', 'R']}",passed
+1,reserved_right,identity_copy,5,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'U', 'R']}",passed
+1,reserved_right,canvas_only,5,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'U', 'R']}",passed
+1,reserved_right,sc_only,6,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['U', 'A', 'U', 'B', 'R']}",passed
+1,reserved_right,both,5,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['U', 'A', 'U', 'B', 'R']}",passed
+1,reserved_right,repeat_sc_only,6,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['U', 'A', 'U', 'B', 'R']}",passed
+1,reserved_right,repeat_both,5,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['U', 'A', 'U', 'B', 'R']}",passed
+2,reserved_right,neither,5,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'U', 'R']}",passed
+2,reserved_right,identity_copy,5,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'U', 'R']}",passed
+2,reserved_right,canvas_only,5,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'U', 'R']}",passed
+2,reserved_right,sc_only,6,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['U', 'A', 'U', 'B', 'R']}",passed
+2,reserved_right,both,5,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['U', 'A', 'U', 'B', 'R']}",passed
+2,reserved_right,repeat_sc_only,6,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['U', 'A', 'U', 'B', 'R']}",passed
+2,reserved_right,repeat_both,5,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    unused = 0
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['U', 'A', 'U', 'B', 'R']}",passed
+2,native_left,neither,5,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'R']}",passed
+2,native_left,identity_copy,5,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'R']}",passed
+2,native_left,canvas_only,6,adaptive,False,False,True,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+```<turn|>","def clip_high(x, limit):
+    unused = 0
+    y = x
+    if x > limit:
+        y = limit
+    return y
+","{'conditional': True, 'intended_order': False, 'statements': ['U', 'A', 'B', 'R']}",passed
+2,native_left,sc_only,6,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['A', 'B', 'U', 'R']}",passed
+2,native_left,both,5,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['A', 'B', 'U', 'R']}",passed
+2,native_left,repeat_sc_only,6,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['A', 'B', 'U', 'R']}",passed
+2,native_left,repeat_both,5,adaptive,True,True,False,"<|channel>thought
+<channel|>```python
+def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+```<turn|>","def clip_high(x, limit):
+    y = x
+    if x > limit:
+        y = limit
+    unused = 0
+    return y
+","{'conditional': True, 'intended_order': True, 'statements': ['A', 'B', 'U', 'R']}",passed

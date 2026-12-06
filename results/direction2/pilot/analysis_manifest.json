@@ -1,0 +1,388 @@
+{
+  "items": {
+    "t2_quote_half": {
+      "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-r6000-14034065/batch",
+      "probe": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-r6000-14034065/batch/attempts/1795229003089921328-2969851/items/t2_quote_half/probe",
+      "identity_sha256": "b6292e9eb379d26a4ad596e7d9c2e53e2083c9b034e52cbbb1c87c18e9c8ee64",
+      "analysis": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-completion-20261121-2252/terminal_analysis_1795331982965267822/t2_quote_half",
+      "controls": {
+        "baseline_vs_noop": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        },
+        "forward_vs_repeat_forward": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        }
+      },
+      "branches": {
+        "baseline": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "noop": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "forward": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "reverse": {
+          "completed_step": 7,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 5,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "repeat_forward": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        }
+      },
+      "forward_fewer_steps_identical_output": false
+    },
+    "t2_return_half": {
+      "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-r6000-14034065/batch",
+      "probe": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-r6000-14034065/batch/attempts/1795229003089921328-2969851/items/t2_return_half/probe",
+      "identity_sha256": "b6292e9eb379d26a4ad596e7d9c2e53e2083c9b034e52cbbb1c87c18e9c8ee64",
+      "analysis": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-completion-20261121-2252/terminal_analysis_1795331982965267822/t2_return_half",
+      "controls": {
+        "baseline_vs_noop": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        },
+        "forward_vs_repeat_forward": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        }
+      },
+      "branches": {
+        "baseline": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "noop": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "forward": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": false
+        },
+        "reverse": {
+          "completed_step": 7,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 5,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "repeat_forward": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": false
+        }
+      },
+      "forward_fewer_steps_identical_output": false
+    },
+    "t4_return_half": {
+      "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-r6000-14034065/batch",
+      "probe": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-r6000-14034065/batch/attempts/1795229003089921328-2969851/items/t4_return_half/probe",
+      "identity_sha256": "b6292e9eb379d26a4ad596e7d9c2e53e2083c9b034e52cbbb1c87c18e9c8ee64",
+      "analysis": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-completion-20261121-2252/terminal_analysis_1795331982965267822/t4_return_half",
+      "controls": {
+        "baseline_vs_noop": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        },
+        "forward_vs_repeat_forward": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        }
+      },
+      "branches": {
+        "baseline": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 2,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "noop": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 2,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "forward": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 2,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "reverse": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 2,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "repeat_forward": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 2,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        }
+      },
+      "forward_fewer_steps_identical_output": false
+    },
+    "t2_quote_full": {
+      "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-recovery-h100-14048218/recovery/quote_full_fresh",
+      "probe": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-recovery-h100-14048218/recovery/quote_full_fresh/attempts/1795329921621408328-585942/items/t2_quote_full/probe",
+      "identity_sha256": "277bb018fb2c67841fc3331ffd1344bcf95605d36328925865a3a913234707cd",
+      "analysis": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-completion-20261121-2252/terminal_analysis_1795331982965267822/t2_quote_full",
+      "controls": {
+        "baseline_vs_noop": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        },
+        "forward_vs_repeat_forward": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        }
+      },
+      "branches": {
+        "baseline": {
+          "completed_step": 7,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 5,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "noop": {
+          "completed_step": 7,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 5,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "forward": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "reverse": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "repeat_forward": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        }
+      },
+      "forward_fewer_steps_identical_output": true,
+      "previous_partial_comparison": {
+        "fresh_t2_identity.json": {
+          "previous_sha256": "a66c7f3a90da1e9fc61c9e98a6b53fba23e72cacc900870044ba96d3aa99e320",
+          "current_sha256": "056f564b11271c3c732445e85171d4d218f73f2674e6713b9c59d2884c000042",
+          "json_equal": false
+        },
+        "breakpoint_identity.json": {
+          "previous_sha256": "a66c7f3a90da1e9fc61c9e98a6b53fba23e72cacc900870044ba96d3aa99e320",
+          "current_sha256": "056f564b11271c3c732445e85171d4d218f73f2674e6713b9c59d2884c000042",
+          "json_equal": false
+        },
+        "partial_previous_forward_fewer_steps_identical_output": true,
+        "current_forward_fewer_steps_identical_output": true,
+        "baseline_observations_equal_to_previous_partial": false,
+        "forward_observations_equal_to_previous_partial": false,
+        "interpretation": "Previous probe was incomplete. Cross-process comparison is this same case/seed; no independent examples or controlled runtime benchmark."
+      }
+    },
+    "t2_return_full": {
+      "source": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-recovery-h100-14048218/recovery/return_full_released",
+      "probe": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-recovery-h100-14048218/recovery/return_full_released/attempts/1795330839541247039-602195/items/t2_return_full/probe",
+      "identity_sha256": "277bb018fb2c67841fc3331ffd1344bcf95605d36328925865a3a913234707cd",
+      "analysis": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-completion-20261121-2252/terminal_analysis_1795331982965267822/t2_return_full",
+      "controls": {
+        "baseline_vs_noop": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        },
+        "forward_vs_repeat_forward": {
+          "observed_trace_equal": true,
+          "exported_focus_npz_equal": true,
+          "recorder_csv_bytes_equal": true,
+          "decoded_canvas_equal": true
+        }
+      },
+      "branches": {
+        "baseline": {
+          "completed_step": 7,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 5,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "noop": {
+          "completed_step": 7,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 5,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "forward": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "reverse": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        },
+        "repeat_forward": {
+          "completed_step": 6,
+          "focus_stopped": true,
+          "stop_reasons": [
+            "adaptive"
+          ],
+          "observed_followups": 4,
+          "requested_followups": 5,
+          "decoded_equal_baseline": true
+        }
+      },
+      "forward_fewer_steps_identical_output": true
+    }
+  },
+  "tokenizer_sha256": "9f318ac4dc02f8580e3f65ff0b37286e7c3d1e5d664737bb2c8ca812b5453162",
+  "scope": "One case and seed; each probe against its own baseline. Repeated branches/steps are dependent. Canvas0 only."
+}

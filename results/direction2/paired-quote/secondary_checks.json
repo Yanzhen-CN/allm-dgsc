@@ -1,0 +1,77 @@
+{
+  "scope": "Native full-batch baseline. Null indicates no adaptive stop event before the cap. Edited traces end at focus stop. Anchor comparisons use the last common observed focus step.",
+  "processes": {
+    "process_1": {
+      "native_unchanged_batch_steps": 48,
+      "native_first_adaptive_stop_by_batch_member": [
+        20,
+        24,
+        7,
+        null
+      ],
+      "max_denoising_steps": 48,
+      "anchor": {
+        "forward": {
+          "last_common_step": 6,
+          "largest_abs_anchor_probability_delta_over_14_rows": 2.3031354601243947e-10
+        },
+        "reverse": {
+          "last_common_step": 6,
+          "largest_abs_anchor_probability_delta_over_14_rows": 1.6343748576730377e-10
+        }
+      },
+      "source_sha256": {
+        "process_1/attempts/1796221273316378554-3334515/mbpp_gate/native_events.npz": "90ab00a2e111f9e2ffc1b9ab23e995633e8a3efb3f527b7ef7d644b940060edc",
+        "process_1/paired/probe_analysis/paired_probabilities.csv": "b125388d57edcae6507ba41d47dee11a79c431386c3703f0515e17152345e6c2"
+      }
+    },
+    "process_2": {
+      "native_unchanged_batch_steps": 48,
+      "native_first_adaptive_stop_by_batch_member": [
+        null,
+        29,
+        7,
+        null
+      ],
+      "max_denoising_steps": 48,
+      "anchor": {
+        "forward": {
+          "last_common_step": 6,
+          "largest_abs_anchor_probability_delta_over_14_rows": 7.66056995615827e-10
+        },
+        "reverse": {
+          "last_common_step": 6,
+          "largest_abs_anchor_probability_delta_over_14_rows": 7.782030908565218e-09
+        }
+      },
+      "source_sha256": {
+        "process_2/attempts/1796222350219135219-3347236/mbpp_gate/native_events.npz": "351846947cb4b680b2f9b883d6e40c3b83c5cbb6f45d1d61122e197f30e4a087",
+        "process_2/paired/probe_analysis/paired_probabilities.csv": "1b02e83c334e124d0e5993ca435805d0ae769fe535d12549a95c1d89e4bfd9bd"
+      }
+    },
+    "process_3": {
+      "native_unchanged_batch_steps": 48,
+      "native_first_adaptive_stop_by_batch_member": [
+        null,
+        29,
+        7,
+        null
+      ],
+      "max_denoising_steps": 48,
+      "anchor": {
+        "forward": {
+          "last_common_step": 6,
+          "largest_abs_anchor_probability_delta_over_14_rows": 7.66056995615827e-10
+        },
+        "reverse": {
+          "last_common_step": 6,
+          "largest_abs_anchor_probability_delta_over_14_rows": 7.782030908565218e-09
+        }
+      },
+      "source_sha256": {
+        "process_3/attempts/1796223378079100630-3359559/mbpp_gate/native_events.npz": "351846947cb4b680b2f9b883d6e40c3b83c5cbb6f45d1d61122e197f30e4a087",
+        "process_3/paired/probe_analysis/paired_probabilities.csv": "1b02e83c334e124d0e5993ca435805d0ae769fe535d12549a95c1d89e4bfd9bd"
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "full_breakpoint_equal": false,
+  "breakpoint_components": {
+    "step": true,
+    "state": false,
+    "cache": false,
+    "full_attention_mask": true,
+    "positions": true,
+    "attention": true,
+    "sliding": true,
+    "initial_rng": true,
+    "initial_done": true,
+    "trace": false,
+    "recorder": false,
+    "edits": true
+  },
+  "state_leaves": {
+    "['canvas']": false,
+    "['done']": true,
+    "['rng']": true,
+    "['sc_embeddings']": false,
+    "['sc_logits']": false
+  },
+  "cache_leaves": 120,
+  "different_cache_leaves": 58,
+  "focus_stops": [
+    6,
+    6
+  ],
+  "batch_steps": [
+    48,
+    48
+  ],
+  "final_canvas0_token_differences_by_member": [
+    208,
+    172,
+    244,
+    243
+  ],
+  "all_native_events_equal": false,
+  "event_fields": {
+    "canvas": {
+      "same_shape": true,
+      "equal": true,
+      "first_difference_step": null
+    },
+    "step": {
+      "same_shape": true,
+      "equal": true,
+      "first_difference_step": null
+    },
+    "active": {
+      "same_shape": true,
+      "equal": false,
+      "first_difference_step": 22
+    },
+    "current": {
+      "same_shape": true,
+      "equal": true,
+      "first_difference_step": null
+    },
+    "target": {
+      "same_shape": true,
+      "equal": true,
+      "first_difference_step": null
+    },
+    "stop": {
+      "same_shape": true,
+      "equal": false,
+      "first_difference_step": 21
+    },
+    "before": {
+      "same_shape": true,
+      "equal": false,
+      "first_difference_step": 2
+    },
+    "sampled": {
+      "same_shape": true,
+      "equal": false,
+      "first_difference_step": 1
+    },
+    "accepted": {
+      "same_shape": true,
+      "equal": false,
+      "first_difference_step": 1
+    },
+    "after": {
+      "same_shape": true,
+      "equal": false,
+      "first_difference_step": 1
+    },
+    "entropy": {
+      "same_shape": true,
+      "equal": false,
+      "first_difference_step": 1
+    },
+    "top_ids": {
+      "same_shape": true,
+      "equal": false,
+      "first_difference_step": 1
+    },
+    "top_probs": {
+      "same_shape": true,
+      "equal": false,
+      "first_difference_step": 1
+    },
+    "top_logits": {
+      "same_shape": true,
+      "equal": false,
+      "first_difference_step": 1
+    }
+  },
+  "focus_event_fields": {
+    "active": {
+      "common_active_steps": 6,
+      "first_difference_step": null
+    },
+    "current": {
+      "common_active_steps": 6,
+      "first_difference_step": null
+    },
+    "target": {
+      "common_active_steps": 6,
+      "first_difference_step": null
+    },
+    "stop": {
+      "common_active_steps": 6,
+      "first_difference_step": null
+    },
+    "before": {
+      "common_active_steps": 6,
+      "first_difference_step": 2
+    },
+    "sampled": {
+      "common_active_steps": 6,
+      "first_difference_step": 1
+    },
+    "accepted": {
+      "common_active_steps": 6,
+      "first_difference_step": 1
+    },
+    "after": {
+      "common_active_steps": 6,
+      "first_difference_step": 1
+    },
+    "entropy": {
+      "common_active_steps": 6,
+      "first_difference_step": 1
+    },
+    "top_ids": {
+      "common_active_steps": 6,
+      "first_difference_step": 1
+    },
+    "top_probs": {
+      "common_active_steps": 6,
+      "first_difference_step": 1
+    },
+    "top_logits": {
+      "common_active_steps": 6,
+      "first_difference_step": 1
+    }
+  },
+  "matching_provenance": {
+    "batch": true,
+    "focus": true,
+    "seed": true,
+    "rendered_prompts": true,
+    "checkpoint_identity_file_sha256": true,
+    "resident_parameter_bytes": true,
+    "post_native_import_flags": true,
+    "device_uuid_model_driver": true,
+    "case_and_tokenized_inputs": true
+  },
+  "sources": [
+    {
+      "gate.json": "acb7575d18e811827c178c01312856090ac88769cc29864bbec05e16729c3f7c",
+      "prefill_2_full_identity.json": "19343ad049d7244eb596fd72baa3d4066120649d5429be507924b3296249de65",
+      "native_events.npz": "16cfd7cc3f4c0ef5eb3f51b6c526547abf0b8d54f27d1015be311bff82716267",
+      "native_tokens.npy": "726e356a130792014eefc11ca06c5fdb9154fac997ec3130816c1051804b845a"
+    },
+    {
+      "gate.json": "3e659ca6b25220afca5e33977b5c639bf34fbccb5ec96b818a8f8c6dc2bab827",
+      "prefill_2_full_identity.json": "ade5b4f5ab4b2c4503cef0bdcd098a65155743a3fb055f8a219b5ba18572441a",
+      "native_events.npz": "8159778d980768406a358a0ebb2a1bea0aeeea50c5b761f703f7935a8659d902",
+      "native_tokens.npy": "52f6bdfcde0c16d9cb3d52bf49c79bd655661dac66bc5322388cac5a277845ff"
+    }
+  ]
+}

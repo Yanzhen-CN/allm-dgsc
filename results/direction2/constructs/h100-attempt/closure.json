@@ -1,0 +1,16 @@
+{
+  "state": "DEADLINE",
+  "workers": {
+    "1": "unstarted",
+    "2": "unstarted"
+  },
+  "recorded_worker_states": {
+    "1": "unstarted",
+    "2": "unstarted"
+  },
+  "decode_diagnostics": {},
+  "verified_transfers": {},
+  "validated_units": 0,
+  "observed_branch_steps": 0,
+  "analysis": "/insomnia001/depts/edu/users/wt2358/projects/allm-dgsc/outputs/direction2-constructs-h100-20261203-211044/analysis-job-14245019"
+}

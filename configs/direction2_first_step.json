@@ -1,0 +1,22 @@
+{
+  "protocol": "direction2-first-step-v1",
+  "pilot_config": "configs/direction2_pilot.json",
+  "reference_loading": "outputs/direction2-recovery-h100-14048218/loading/loading_validation.json",
+  "original_source_files": "outputs/direction2-repro-20261201-110848/original_source_files.json",
+  "launcher": "scripts/direction2_first_step.sbatch",
+  "processes": 3,
+  "optional_order_check": false,
+  "breakpoint": 2,
+  "horizon": 5,
+  "source": 42,
+  "target": 43,
+  "tokens": [12234, 2060, 642, 107],
+  "maximum_nonzero_interventions": 0,
+  "capture_steps": [0, 1, 2],
+  "capture_positions": [20, 42, 43],
+  "hash_chunk_bytes": 8388608,
+  "worker_admission_seconds": 1800,
+  "walltime_mode": "allocation",
+  "analysis_reserve_seconds": 180,
+  "scope": "One H100 allocation, three sequential fresh processes. Original checkpoint/BF16/backend/batch/seed/sampler/stopping and required native gates. Hash restored weights; capture full-state identities after prefill and steps 1/2, all-batch prediction rows 20/42/43, native acceptance and CPU-reconstructed entropy order. Early baseline/instrumented/repeat neutrality plus unchanged four continuation controls. Post-collection compilation inspection only; do not change compilation settings. Queue waiting is allowed; no queue-age cancellation, automatic retry, new cases or nonzero interventions."
+}

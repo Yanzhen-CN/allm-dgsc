@@ -1,0 +1,29 @@
+{
+  "name": "Independent centered-dose confirmation on MBPP277",
+  "registered": "2026-12-02T15:24:31.585104-05:00",
+  "relationship": "Registered after the offline BF16 calibration and checkpoint embedding experiment, before new native outcomes. This unit is additional to the unchanged primary experiment and cannot change its eligibility, outcomes, or prompt advancement.",
+  "admission": "Only after both primary processes and any triggered holdout are complete with scientific gates passed, and the primary fixed-quote arm did not already qualify to advance. Use the same allocation and before its actual end or 20:35 EST, whichever comes first. Otherwise report deferred or not triggered.",
+  "case": "mbpp:277",
+  "step": 2,
+  "seed": 100008,
+  "focus": 2,
+  "source": 42,
+  "target": 43,
+  "token": 12234,
+  "neighbors": [
+    2060,
+    642,
+    107
+  ],
+  "batch": [
+    "mbpp:133",
+    "mbpp:464",
+    "mbpp:277",
+    "mbpp:59"
+  ],
+  "dose": "Same native relocate_rows arithmetic. Both edited rows subtract their own maximum before BF16 storage. Request one common nominal mass min(.10,.8*bilateral_capacity) in each direction, without grid fitting. Require the original preregistered physical-dose matching thresholds, active focus and .01 minimum anchor support. No replacement.",
+  "gate": "Fresh process and one load, original native four-prompt generation and GSM/MBPP parity, full prefill and fresh restored breakpoint. Compare an unchanged baseline with two separately restored physical zero-dose centered reconstructions of both SC embeddings, up to five native steps. Sham repeats must have identical full terminal state and event digest. Require exact focus sampled, accepted and canvas arrays for every observed step and identical native stopping against baseline. At step 3 require max abs difference <= 1e-6 on all twelve unedited window rows for the four watched tokens. Require maximum immediate full-vocabulary total variation <=.001 per sham row. Stop at a sham discrepancy and retain its evidence.",
+  "intervention": "If eligible and the sham passes, check both physical edited rows on-device without continuation, restore, and run the two oppositely oriented five-branch probes with repeated calibrated forward edits. Compare with validated native baseline. Undo every edit and retain all terminal state signatures and local traces.",
+  "measurement": "Same step-3 signed partial spatial-template margins and three non-anchor token reversals as primary. Report both pooled directions, per-token margins, terminal changes, native steps, and controls. One prompt in one process. A positive warrants replication only. No conditional prompts in this experiment.",
+  "absolute_gpu_deadline": "2026-12-02T20:35:00-05:00"
+}

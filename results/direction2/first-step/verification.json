@@ -1,0 +1,759 @@
+{
+  "checked_utc": "2026-12-02T12:49:15.506984+00:00",
+  "job_id": "14224524",
+  "scheduler_state": "COMPLETED",
+  "loading_status": "passed",
+  "native_generation_passed": true,
+  "hardware": "NVIDIA H100 PCIe, GPU-9664374a-8a16-f4f4-d697-955177cb0ed3, 550.54.14, 81559 MiB",
+  "workers": {
+    "process_1": {
+      "status": "passed",
+      "artifact_hashes_verified": 95,
+      "weight_load_attempts": 1,
+      "parameter_bytes": 50501973564,
+      "parameter_arrays": 605,
+      "weight_identity_sha256": "59e5ae9a69d3a77947ed8b7f89f9228b9564426e4ac5d55936802488cfcbb59d",
+      "native_gate": "passed",
+      "mbpp_gate": "passed",
+      "early_checks": {
+        "early_baseline_matches_native": true,
+        "step2_matches_original_mbpp_gate": true,
+        "instrumented_equals_baseline": true,
+        "repeat_baseline_equals_baseline": true
+      },
+      "continuation_checks": {
+        "actual_probe_baseline_matches_native": true,
+        "instrumented_equals_baseline": true,
+        "noop_equals_baseline": true,
+        "repeat_baseline_equals_baseline": true
+      },
+      "early_restoration": {
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "continuation_restoration": {
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "native_focus_stop_step": 5,
+      "branch_horizons": {
+        "baseline": {
+          "completed_step": 5,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 3
+        },
+        "instrumented": {
+          "completed_step": 5,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 3
+        },
+        "noop": {
+          "completed_step": 5,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 3
+        },
+        "repeat_baseline": {
+          "completed_step": 5,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 3
+        }
+      },
+      "compiler_inspection": "captured"
+    },
+    "process_2": {
+      "status": "passed",
+      "artifact_hashes_verified": 97,
+      "weight_load_attempts": 1,
+      "parameter_bytes": 50501973564,
+      "parameter_arrays": 605,
+      "weight_identity_sha256": "59e5ae9a69d3a77947ed8b7f89f9228b9564426e4ac5d55936802488cfcbb59d",
+      "native_gate": "passed",
+      "mbpp_gate": "passed",
+      "early_checks": {
+        "early_baseline_matches_native": true,
+        "step2_matches_original_mbpp_gate": true,
+        "instrumented_equals_baseline": true,
+        "repeat_baseline_equals_baseline": true
+      },
+      "continuation_checks": {
+        "actual_probe_baseline_matches_native": true,
+        "instrumented_equals_baseline": true,
+        "noop_equals_baseline": true,
+        "repeat_baseline_equals_baseline": true
+      },
+      "early_restoration": {
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "continuation_restoration": {
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "native_focus_stop_step": 7,
+      "branch_horizons": {
+        "baseline": {
+          "completed_step": 7,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 5
+        },
+        "instrumented": {
+          "completed_step": 7,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 5
+        },
+        "noop": {
+          "completed_step": 7,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 5
+        },
+        "repeat_baseline": {
+          "completed_step": 7,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 5
+        }
+      },
+      "compiler_inspection": "captured"
+    },
+    "process_3": {
+      "status": "passed",
+      "artifact_hashes_verified": 95,
+      "weight_load_attempts": 1,
+      "parameter_bytes": 50501973564,
+      "parameter_arrays": 605,
+      "weight_identity_sha256": "59e5ae9a69d3a77947ed8b7f89f9228b9564426e4ac5d55936802488cfcbb59d",
+      "native_gate": "passed",
+      "mbpp_gate": "passed",
+      "early_checks": {
+        "early_baseline_matches_native": true,
+        "step2_matches_original_mbpp_gate": true,
+        "instrumented_equals_baseline": true,
+        "repeat_baseline_equals_baseline": true
+      },
+      "continuation_checks": {
+        "actual_probe_baseline_matches_native": true,
+        "instrumented_equals_baseline": true,
+        "noop_equals_baseline": true,
+        "repeat_baseline_equals_baseline": true
+      },
+      "early_restoration": {
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "continuation_restoration": {
+        "restored_state": true,
+        "restored_cache": true,
+        "restored_trace": true
+      },
+      "native_focus_stop_step": 5,
+      "branch_horizons": {
+        "baseline": {
+          "completed_step": 5,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 3
+        },
+        "instrumented": {
+          "completed_step": 5,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 3
+        },
+        "noop": {
+          "completed_step": 5,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 3
+        },
+        "repeat_baseline": {
+          "completed_step": 5,
+          "focus_stopped": true,
+          "stop_reason": "adaptive",
+          "observed_followups": 3
+        }
+      },
+      "compiler_inspection": "captured"
+    }
+  },
+  "pairs": [
+    {
+      "first": "process_1",
+      "second": "process_2",
+      "inputs_equal": true,
+      "weights_equal": true,
+      "earliest_saved_divergence": "post_prefill",
+      "stages": [
+        {
+          "step": 0,
+          "equal": false,
+          "changed": {
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ]
+          }
+        },
+        {
+          "step": 1,
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['canvas']/sha256",
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['accepted']/sha256",
+              "/leaves/[0]['after']/sha256",
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256"
+            ],
+            "recorder": [
+              "/leaves/['final_canvas'][2]/sha256"
+            ]
+          }
+        },
+        {
+          "step": 2,
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['canvas']/sha256",
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['accepted']/sha256",
+              "/leaves/[0]['after']/sha256",
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256",
+              "/leaves/[1]['accepted']/sha256",
+              "/leaves/[1]['after']/sha256",
+              "/leaves/[1]['before']/sha256",
+              "/leaves/[1]['entropy']/sha256",
+              "/leaves/[1]['sampled']/sha256",
+              "/leaves/[1]['top_ids']/sha256",
+              "/leaves/[1]['top_logits']/sha256",
+              "/leaves/[1]['top_probs']/sha256"
+            ],
+            "recorder": [
+              "/leaves/['final_canvas'][2]/sha256",
+              "/leaves/['final_canvas'][3]/sha256"
+            ]
+          }
+        }
+      ],
+      "first_event_difference": {
+        "completed_step": 1,
+        "field": "accepted",
+        "equal": false,
+        "unequal": 2,
+        "first_indices": [
+          [
+            2,
+            18
+          ],
+          [
+            2,
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "first": "process_1",
+      "second": "process_3",
+      "inputs_equal": true,
+      "weights_equal": true,
+      "earliest_saved_divergence": "native_step_1",
+      "stages": [
+        {
+          "step": 0,
+          "equal": true,
+          "changed": {}
+        },
+        {
+          "step": 1,
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256"
+            ]
+          }
+        },
+        {
+          "step": 2,
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['canvas']/sha256",
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256",
+              "/leaves/[1]['accepted']/sha256",
+              "/leaves/[1]['after']/sha256",
+              "/leaves/[1]['entropy']/sha256",
+              "/leaves/[1]['sampled']/sha256",
+              "/leaves/[1]['top_ids']/sha256",
+              "/leaves/[1]['top_logits']/sha256",
+              "/leaves/[1]['top_probs']/sha256"
+            ],
+            "recorder": [
+              "/leaves/['final_canvas'][3]/sha256"
+            ]
+          }
+        }
+      ],
+      "first_event_difference": {
+        "completed_step": 1,
+        "field": "entropy",
+        "equal": false,
+        "unequal": 256,
+        "first_indices": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        "max_absolute_delta": 0.18068838119506836
+      }
+    },
+    {
+      "first": "process_2",
+      "second": "process_3",
+      "inputs_equal": true,
+      "weights_equal": true,
+      "earliest_saved_divergence": "post_prefill",
+      "stages": [
+        {
+          "step": 0,
+          "equal": false,
+          "changed": {
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ]
+          }
+        },
+        {
+          "step": 1,
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['canvas']/sha256",
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['accepted']/sha256",
+              "/leaves/[0]['after']/sha256",
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256"
+            ],
+            "recorder": [
+              "/leaves/['final_canvas'][2]/sha256"
+            ]
+          }
+        },
+        {
+          "step": 2,
+          "equal": false,
+          "changed": {
+            "state": [
+              "/leaves/['canvas']/sha256",
+              "/leaves/['sc_embeddings']/sha256",
+              "/leaves/['sc_logits']/sha256"
+            ],
+            "cache": [
+              "/leaves/['layer_10']['k']/sha256",
+              "/leaves/['layer_10']['v']/sha256",
+              "/leaves/['layer_11']['k']/sha256",
+              "/leaves/['layer_11']['v']/sha256",
+              "/leaves/['layer_12']['k']/sha256",
+              "/leaves/['layer_12']['v']/sha256",
+              "/leaves/['layer_13']['k']/sha256",
+              "/leaves/['layer_13']['v']/sha256",
+              "/leaves/['layer_14']['k']/sha256",
+              "/leaves/['layer_14']['v']/sha256",
+              "/leaves/['layer_15']['k']/sha256",
+              "/leaves/['layer_15']['v']/sha256",
+              "/leaves/['layer_16']['k']/sha256",
+              "/leaves/['layer_16']['v']/sha256",
+              "/leaves/['layer_17']['k']/sha256",
+              "/leaves/['layer_17']['v']/sha256",
+              "/leaves/['layer_18']['k']/sha256",
+              "/leaves/['layer_18']['v']/sha256",
+              "/leaves/['layer_19']['k']/sha256",
+              "/leaves/['layer_19']['v']/sha256",
+              "/leaves/['layer_20']['k']/sha256",
+              "/leaves/['layer_20']['v']/sha256",
+              "/leaves/['layer_21']['k']/sha256",
+              "/leaves/['layer_21']['v']/sha256",
+              "/leaves/['layer_22']['k']/sha256",
+              "/leaves/['layer_22']['v']/sha256",
+              "/leaves/['layer_23']['k']/sha256",
+              "/leaves/['layer_23']['v']/sha256",
+              "/leaves/['layer_24']['k']/sha256",
+              "/leaves/['layer_24']['v']/sha256",
+              "/leaves/['layer_25']['k']/sha256",
+              "/leaves/['layer_25']['v']/sha256",
+              "/leaves/['layer_26']['k']/sha256",
+              "/leaves/['layer_26']['v']/sha256",
+              "/leaves/['layer_27']['k']/sha256",
+              "/leaves/['layer_27']['v']/sha256",
+              "/leaves/['layer_28']['k']/sha256",
+              "/leaves/['layer_28']['v']/sha256",
+              "/leaves/['layer_29']['k']/sha256",
+              "/leaves/['layer_29']['v']/sha256",
+              "/leaves/['layer_8']['k']/sha256",
+              "/leaves/['layer_8']['v']/sha256",
+              "/leaves/['layer_9']['k']/sha256",
+              "/leaves/['layer_9']['v']/sha256"
+            ],
+            "trace": [
+              "/leaves/[0]['accepted']/sha256",
+              "/leaves/[0]['after']/sha256",
+              "/leaves/[0]['entropy']/sha256",
+              "/leaves/[0]['sampled']/sha256",
+              "/leaves/[0]['top_ids']/sha256",
+              "/leaves/[0]['top_logits']/sha256",
+              "/leaves/[0]['top_probs']/sha256",
+              "/leaves/[1]['accepted']/sha256",
+              "/leaves/[1]['after']/sha256",
+              "/leaves/[1]['before']/sha256",
+              "/leaves/[1]['entropy']/sha256",
+              "/leaves/[1]['sampled']/sha256",
+              "/leaves/[1]['top_ids']/sha256",
+              "/leaves/[1]['top_logits']/sha256",
+              "/leaves/[1]['top_probs']/sha256"
+            ],
+            "recorder": [
+              "/leaves/['final_canvas'][2]/sha256"
+            ]
+          }
+        }
+      ],
+      "first_event_difference": {
+        "completed_step": 1,
+        "field": "accepted",
+        "equal": false,
+        "unequal": 2,
+        "first_indices": [
+          [
+            2,
+            18
+          ],
+          [
+            2,
+            20
+          ]
+        ]
+      }
+    }
+  ],
+  "raw_records_preserved": true,
+  "report_artifact_hashes_verified": true,
+  "restored_weights_equal": true,
+  "interpretation": "Execution and within-process controls passed. Cross-process drift is observed before intervention, including post-prefill state differences despite identical restored parameter hashes. This localizes differences; it does not identify a hardware/compiler/loader root cause."
+}

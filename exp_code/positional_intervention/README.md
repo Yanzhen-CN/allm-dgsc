@@ -11,14 +11,14 @@ manual relocation alone does not demonstrate coordinated model behavior.
 | --- | --- |
 | `../common/canvas_debugger.py` | Native while-loop, saved states and step traces; checkpoint-validated in Direction 1. |
 | `../semantic_intervention/debug_console.py` | Resident model; load/save/restore/inspect/step/export and content edits. |
-| `intervention.py` | Probability-transfer prototype; not integrated into this branch's console. |
+| `intervention.py` | Probability-transfer prototype for fixed trajectories. |
+| `resident_position.py` and `run_batch.py` | Positional SC edits, paired native continuations and unattended collection. |
 | `metrics.py` | Probability centroid helper. |
 
-The teammate's implementation is in [PR #1](https://github.com/Yanzhen-CN/allm-dgsc/pull/1),
-not yet merged. His [pilot report](https://github.com/Twy343/allm-dgsc/blob/main/docs/DIRECTION2_RESULTS.md)
-records five validated single-token configurations, one skip and no persistent
-positional following. Raw evidence is distributed separately; no whole-equation
-result is claimed here. Do not overwrite that work with the older prototype.
+The MBPP277 pilot completed five single-token configurations and recorded one
+eligibility skip. The prepared conditional experiment ran two clipping prompts
+in two fresh workers. All four full edits lost the shifted block at the first
+native step. [Pilot results](../../docs/DIRECTION2_RESULTS.md) · [Whole-conditional results](../../docs/DIRECTION2_CONSTRUCTS_RESULTS.md)
 
 ## Transfer definition
 
@@ -55,15 +55,15 @@ actual-checkpoint no-op identity, repeated-fork identity and intervention isolat
 Keep the native while-loop backend; the old independently JITed fixed-step runner
 has previously diverged from native generation.
 
-## Start the shared debugger
+## Start the positional debugger
 
 In the configured allm environment, on an existing GPU allocation:
 
 ```bash
-python -m exp_code.semantic_intervention.debug_console --run-config configs/debugger_run.json --checkpoint /path/to/diffusiongemma-26B-A4B-it --verify --idle-seconds 0 --output outputs/position-session-01
+python -m exp_code.positional_intervention.debug_console --run-config configs/debugger_run.json --checkpoint /path/to/diffusiongemma-26B-A4B-it --verify --idle-seconds 0 --output outputs/position-session-01
 ```
 
-This starts the shared console, not the unmerged positional extension.
+The positional console adds `posmove`, `watch` and `posprobe` to the shared debugger.
 The compact config preserves original batches: GSM480 seed0/focus3;
 MBPP277 seed100008/focus2. Do not reorder members. Weights remain external.
 Keep one loaded model across branches; use new export names. GPU snapshots

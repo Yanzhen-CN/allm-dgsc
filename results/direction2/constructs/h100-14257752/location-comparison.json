@@ -1,0 +1,70 @@
+{
+  "worker_1": {
+    "clip_low": {
+      "imposed_header": 3,
+      "native_header_at_breakpoint": [],
+      "first_emitted_header": [
+        7
+      ],
+      "first_sampled_joint": [],
+      "first_emitted_joint": [],
+      "any_emitted_joint": false,
+      "any_sampled_joint": false,
+      "final_block_starts": [
+        25
+      ],
+      "stop": "adaptive",
+      "last_step": 6
+    },
+    "clip_high": {
+      "imposed_header": 3,
+      "native_header_at_breakpoint": [
+        7
+      ],
+      "first_emitted_header": [
+        7
+      ],
+      "first_sampled_joint": [],
+      "first_emitted_joint": [],
+      "any_emitted_joint": false,
+      "any_sampled_joint": false,
+      "final_block_starts": [],
+      "stop": "adaptive",
+      "last_step": 5
+    }
+  },
+  "worker_2": {
+    "clip_low": {
+      "imposed_header": 3,
+      "native_header_at_breakpoint": [],
+      "first_emitted_header": [
+        7
+      ],
+      "first_sampled_joint": [],
+      "first_emitted_joint": [],
+      "any_emitted_joint": false,
+      "any_sampled_joint": false,
+      "final_block_starts": [
+        25
+      ],
+      "stop": "adaptive",
+      "last_step": 6
+    },
+    "clip_high": {
+      "imposed_header": 3,
+      "native_header_at_breakpoint": [
+        7
+      ],
+      "first_emitted_header": [
+        7
+      ],
+      "first_sampled_joint": [],
+      "first_emitted_joint": [],
+      "any_emitted_joint": false,
+      "any_sampled_joint": false,
+      "final_block_starts": [],
+      "stop": "adaptive",
+      "last_step": 5
+    }
+  }
+}

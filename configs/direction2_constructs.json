@@ -1,0 +1,99 @@
+{
+  "protocol": "direction2-constructs-v1",
+  "started": "2026-12-03T05:12:31-05:00",
+  "gpu_deadline": "2026-12-03T11:00:00-05:00",
+  "report_deadline": "2026-12-03T11:12:31-05:00",
+  "seed": 100008,
+  "workers": 2,
+  "horizon": 8,
+  "cases": [
+    {
+      "id": "squared_positive",
+      "prompt": "Write only a short Python function squared_positive(values). Return the squares of the strictly positive integers in values, using a single list comprehension. Choose a short loop variable, n or v, and use it consistently in the expression and the predicate. Show the function in one Python code fence. No tests or explanation."
+    },
+    {
+      "id": "double_even",
+      "prompt": "Write only the Python function double_even(items). Use a list comprehension to double each even integer. Choose a short one-letter loop name, x or n, and use it consistently in the expression and the parity check. Show the function in one Python code fence. No tests or explanation."
+    },
+    {
+      "id": "clip_low",
+      "prompt": "Write a short Python function clip_low(x) that returns x clipped below at zero. First set y = x. Use an if statement with an indented assignment to y, and then return y. A scratch assignment to an unused local can appear before or after the if. Give just the function in a Python code fence."
+    },
+    {
+      "id": "clip_high",
+      "prompt": "Write a short Python function clip_high(x, limit) that returns x clipped above at limit. First set y = x. Use an if statement with an indented assignment to y, and then return y. A scratch assignment to an unused local can appear before or after the if. Give just the function in a Python code fence."
+    }
+  ],
+  "identifier": {
+    "steps": [
+      2,
+      3,
+      4
+    ],
+    "max_cases": 2,
+    "min_probability": 0.01,
+    "capacity_fraction": 0.8,
+    "ceiling": 0.1,
+    "relative_target_tolerance": 0.1,
+    "relative_between_tolerance": 0.05,
+    "absolute_floor": 0.0005,
+    "sham_tv": 0.001,
+    "sham_watch_tolerance": 0.000001,
+    "branches": [
+      "baseline",
+      "sham",
+      "toward_alternative",
+      "toward_original",
+      "repeat_alternative"
+    ],
+    "selection": "Screen unedited first-canvas AST with existing role feasibility procedure across all four prompts in listed order and steps in ascending order. For earliest eligible step choose highest score then signature. Workers may only measure two cases chosen in process one. In process two remap the same function, identifier pair and binding role to the same first two source-order uses, same step, newly token-aligned in that process. No replacement.",
+    "dose": "SC-only one binding row. Transfer equal nominal probability mass within the row between all bare/leading-space one-token variants of the two identifiers. Preserve within-family proportions. Center logits before native BF16 cast. Validate realized gains and losses in both directions before advancing.",
+    "endpoint": "At first untouched model prediction compute mean change in alternative-minus-original probability over the two uses minus the mean over the two equally distant mirrors. Expected positive toward alternative, negative toward original. Require both signs on two prompts in both processes and report final identifier text and all horizons separately."
+  },
+  "sequence": {
+    "step": 2,
+    "members": [
+      2,
+      3
+    ],
+    "offset": 0,
+    "branches": [
+      "scaffold",
+      "self_copy",
+      "block_only",
+      "declaration_only",
+      "keyword_and_declaration",
+      "block_and_declaration",
+      "repeat_combined"
+    ],
+    "declaration": "    dummy = 0\n",
+    "placeholder": "    spare = 0\n",
+    "fixtures": [
+      {
+        "name": "clip_low",
+        "prefix": "```python\ndef clip_low(x):\n    y = x\n",
+        "block": "    if y < 0:\n        y = 0\n",
+        "suffix": "    return y\n```",
+        "tests": [
+          "assert clip_low(-3) == 0",
+          "assert clip_low(0) == 0",
+          "assert clip_low(7) == 7"
+        ]
+      },
+      {
+        "name": "clip_high",
+        "prefix": "```python\ndef clip_high(x, limit):\n    y = x\n",
+        "block": "    if y > limit:\n        y = limit\n",
+        "suffix": "    return y\n```",
+        "tests": [
+          "assert clip_high(5, 2) == 2",
+          "assert clip_high(1, 2) == 1",
+          "assert clip_high(-3, -5) == -5"
+        ]
+      }
+    ],
+    "design": "At active native step 2 impose the same fenced code prefix at canvas row zero across scaffold arms, leaving the remaining native canvas and all SC/RNG/cache unchanged. The source is the entire syntactically complete conditional including indentation, body and terminating newline. A dispensable inert assignment follows it and reserves exactly the displacement. Copy the source from one pre-edit snapshot to destination six native tokens to the right, simultaneously writing the equal-width dummy declaration to the vacated prefix. Destination-only and prefix-only are separate disjoint writes; their standalone text can be malformed. The keyword comparator copies only 'if' to its shifted row together with the identical filler. Never reimpose after the edit. Compare with unchanged native generation as context and common scaffold as causal control.",
+    "endpoint": "Full exact block at shifted absolute token rows and full declaration at its vacated rows at next native prediction and last observed canvas. Score exact source and destination matches and token agreement separately. Also parse first matching function, score ordering of equivalent if AST and inert declaration independently of token offset. Compare combined against scaffold, each component and keyword-plus-declaration. Report whole focus canvas sample/acceptance, changed positions outside union, and terminal tests on complete allowed functions. A strict viability signal requires intact block and declaration at target after one model step in both fixtures and both processes, above scaffold and keyword arm; native-stop survival separate."
+  },
+  "limits": "One native checkpoint load per fresh process, two sequential processes on the same assigned GPUs, original native MBPP smoke, GSM parity and MBPP parity before custom four-prompt native parity. Eight continuation steps maximum, stop earlier at native focus stop. Distinguish stop/censor and imposed edits/model outputs. Do not pool steps, directions or processes as independent prompts."
+}
