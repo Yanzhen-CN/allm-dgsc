@@ -6,6 +6,8 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
+import subprocess
+from collections import Counter
 
 from scripts.review_dynamic_revision import review
 
@@ -20,6 +22,9 @@ def main():
     parser.add_argument('run', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--case', action='append', required=True)
+    parser.add_argument('--include-execution-source',action='store_true')
+    parser.add_argument('--execution-source-record',type=Path,
+                        help='Runtime reload record for cases executed after an idle source reload')
     args=parser.parse_args()
     rows, summary=review(args.run)
     rows=[r for r in rows if r['scenario'] in args.case]
@@ -32,9 +37,12 @@ def main():
     journal=json.loads((args.run/'completed_conditions.json').read_text(encoding='utf-8'))
     selected={k:v for k,v in journal.items() if any(v['record']['branch']==r['branch'] for r in rows)}
     source_mapping={}
+    counts=Counter(r['condition'] for r in rows)
     for row in rows:
         source=args.run/row['branch']
-        target=dest/'branches'/row['condition']
+        label=(row['condition'] if counts[row['condition']]==1 else
+               f"{row['scenario']}-step{row['breakpoint']}-{row['condition']}")
+        target=dest/'branches'/label
         if target.exists():
             raise ValueError('Condition names must be unique in this archive')
         target.mkdir(parents=True)
@@ -63,6 +71,29 @@ def main():
             for metadata in p.glob('*.json'):
                 q=dest/'attempts'/p.name/metadata.name;q.parent.mkdir(parents=True,exist_ok=True)
                 shutil.copyfile(metadata,q)
+    if args.include_execution_source:
+        source_record=args.execution_source_record or args.run/'session.json'
+        if not source_record.resolve().is_relative_to(args.run.resolve()):
+            raise ValueError('Execution source record must belong to this run')
+        session=json.loads(source_record.read_text(encoding='utf-8'))
+        paths=['exp_code/common/canvas_debugger.py','exp_code/common/sc_sampler.py',
+               'exp_code/baselines/scoring.py']
+        paths.extend('exp_code/dynamic_revision/'+name+'.py' for name in
+                     ('agent_world','known_cases','run','context','conditions','rules','journal','budget','protocol'))
+        identities={}
+        for path in paths:
+            expected=session['source_files_sha256'].get(path)
+            if expected is None:continue
+            revisions=subprocess.check_output(['git','log','--format=%H','--',path]).decode().splitlines()
+            for revision in revisions:
+                data=subprocess.check_output(['git','show',revision+':'+path])
+                if hashlib.sha256(data).hexdigest()==expected:
+                    q=dest/'execution_source'/path;q.parent.mkdir(parents=True,exist_ok=True);q.write_bytes(data)
+                    identities[q.relative_to(dest).as_posix()]=dict(original_path=path,
+                        git_revision=revision,sha256=expected,runtime_source_record=source_record.name)
+                    break
+            else:raise ValueError('No matching committed execution source: '+path)
+        write_json(dest/'execution_sources.json',identities)
     write_json(dest/'selected_journal.json',selected)
     write_json(dest/'source_mapping.json',source_mapping)
     write_json(dest/'review_scope.json',dict(selected_cases=args.case,

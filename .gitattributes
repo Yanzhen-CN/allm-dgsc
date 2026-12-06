@@ -2,3 +2,5 @@
 results/direction3_context_updates/round1/** -text -whitespace
 results/direction3_context_updates/reversal/** -text -whitespace
 results/direction3_context_updates/sc_controls/** -text -whitespace
+results/direction3_context_updates/environment_initial/** -text -whitespace
+results/direction3_context_updates/agent_boundaries/** -text -whitespace

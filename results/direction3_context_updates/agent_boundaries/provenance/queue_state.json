@@ -1,0 +1,31 @@
+{
+  "outcomes": {
+    "gsm480_alternating_context": "completed",
+    "agent_delivery_road_closure": "completed",
+    "agent_delivery_sc_boundary": "completed",
+    "agent_delivery_late_boundary": "completed",
+    "agent_delivery_open_reset_control": "completed",
+    "agent_delivery_explicit_notice": "completed"
+  },
+  "pending": {
+    "gsm480_alternating_context": [],
+    "agent_delivery_road_closure": [],
+    "agent_delivery_sc_boundary": [],
+    "agent_delivery_late_boundary": [],
+    "agent_delivery_open_reset_control": [],
+    "agent_delivery_explicit_notice": []
+  },
+  "blocked": false,
+  "deferred": false,
+  "budget": {
+    "deadline_epoch": 1796526231.0,
+    "reserve_seconds": 180,
+    "remaining_seconds": 8937.437340021133,
+    "estimates": {
+      "source_gate": 309.91630085231736,
+      "target_gate": 287.2601761543192,
+      "step": 8.127212002174929,
+      "branch": 92.89658351708204
+    }
+  }
+}

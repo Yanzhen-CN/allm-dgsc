@@ -1,0 +1,69 @@
+{
+  "case_id": "agent:delivery-P7",
+  "seed": 300000,
+  "actual_total_steps": 4,
+  "canvases": 1,
+  "steps_per_canvas": "[4]",
+  "stop_reasons": "[\"adaptive\"]",
+  "steps_csv": "agent-delivery-P7_steps.csv",
+  "tokens_csv": "agent-delivery-P7_tokens.csv",
+  "decoded_canvas": "<|channel>thought\n<channel|>{\n  \"package\": \"P7\",\n  \"route\": [\"S\", \"A\", \"G\"],\n  \"actions\": [\n    [\"move\", \"A\"],\n    [\"move\", \"G\"],\n    [\"deliver\", \"P7\"]\n  ]\n}<turn|>",
+  "scope": "canvas0",
+  "edits": [
+    {
+      "kind": "prefix_context_update",
+      "mode": "active",
+      "sc_policy": "reset",
+      "after_source_step": 3,
+      "first_affected_step": 4,
+      "source_canvas_sha256": "2c255897fd019810a8dd672939f941e3ae0c5c1e773d5648ac5d338af56a4fc6",
+      "target_prefix_kv_sha256": "59e62bb3c963655abc3576a16cc61b1ce6c91ae66af972bf2d7c4aaced7c4ff6",
+      "positions": [
+        166,
+        166,
+        166,
+        214
+      ],
+      "schedule": "preserved original step/RNG",
+      "note": "Prefix rebuilt; canvas is not edited by the context update.",
+      "context_label": "new"
+    }
+  ],
+  "focus_adaptive_stop": true,
+  "stop_reason": "adaptive",
+  "semantic_score": {
+    "correct": false,
+    "parseable": true,
+    "answer": "S>A>G",
+    "required_field_accuracy": 0.0,
+    "unaffected_field_accuracy": 1.0,
+    "details": {
+      "parseable": true,
+      "correct": false,
+      "answer": "S>A>G",
+      "required_field_accuracy": 0.0,
+      "unaffected_field_accuracy": 1.0,
+      "status": "blocked_move",
+      "tool_trace": [
+        {
+          "index": 0,
+          "tool": "move",
+          "argument": "A",
+          "before": "S",
+          "after": "A",
+          "result": "ok"
+        },
+        {
+          "index": 1,
+          "tool": "move",
+          "argument": "G",
+          "before": "A",
+          "result": "blocked"
+        }
+      ],
+      "minimum_cost": 4
+    },
+    "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+  },
+  "semantic_output_view": "Native EOS-masked view; raw canvas and token traces are preserved."
+}

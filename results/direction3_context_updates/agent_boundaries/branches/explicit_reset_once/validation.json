@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "complete": true,
+  "state_sha256": "0d86683efafeee36d699654018126bcbe9f219cb29e60bd2bab3e0b89ac9202f",
+  "delivery": {
+    "requested_pulses": 0,
+    "applied_pulses": 0,
+    "final_context": "new",
+    "requested_context_switches": 0,
+    "applied_context_switches": [],
+    "context_schedule_complete": true,
+    "continuation_scope": "focus_adaptive_stop",
+    "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+  },
+  "same_context_equivalence": null
+}

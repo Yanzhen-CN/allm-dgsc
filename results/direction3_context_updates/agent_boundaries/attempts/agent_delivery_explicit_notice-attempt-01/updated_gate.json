@@ -1,0 +1,21 @@
+{
+  "native_canvas_equal": true,
+  "restored_state_and_trace_equal": true,
+  "state_trace_sha256": "fbe790fdae74fb38c15d0d9f7e6b8dd5976fb920126ac76763b2c2a0349415e1",
+  "status": "passed",
+  "output_view": {
+    "raw_difference_per_batch": [
+      212,
+      222,
+      211,
+      191
+    ],
+    "output_difference_per_batch": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "comparison": "Exact first-canvas native output after upstream EOS masking; raw debugger state is preserved."
+  }
+}

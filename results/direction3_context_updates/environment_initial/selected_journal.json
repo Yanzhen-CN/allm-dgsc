@@ -1,0 +1,881 @@
+{
+  "d624f8ec4b39d9e3d4e7f4a6e76f042dba62c630a80f16be31d43ce1028699bf": {
+    "record": {
+      "step": 5,
+      "condition": "hold_new",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-hold_new",
+      "focus_total_steps": 23,
+      "focus_continuation_steps": 18,
+      "batch_total_steps": 23,
+      "instrumented_seconds": 29.964781197253615,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    },
+    "state_sha256": "80a462d732fe5a66cdefde170e219411bb465a35c013e8476cc44142d129c818",
+    "artifacts": {
+      "gsm480_alternating_context-attempt-01/after-5-hold_new/branch.json": "c934e5312921ccc14854653aa800dbb892b712f5b0847fa30148ba37e03871c7",
+      "gsm480_alternating_context-attempt-01/after-5-hold_new/gsm8k-480.npz": "7671df48f34324b88e1a61e012114daaab6ef8adb2c692ea8ebffb6c87f513e5",
+      "gsm480_alternating_context-attempt-01/after-5-hold_new/gsm8k-480_steps.csv": "546db733ebcbb75ff359a210c8b9a4d864a63da25f53b02d0850693202c5d172",
+      "gsm480_alternating_context-attempt-01/after-5-hold_new/gsm8k-480_tokens.csv": "b5d972feb84d269254004e2d557511c4ad5126dcb1f17eadd49ba0cb0cd6851b",
+      "gsm480_alternating_context-attempt-01/after-5-hold_new/semantic_steps.csv": "9190fa3013ed7755d10b158fb2ab11e90f9fa77ea20db5e637f3d07cdf340d4f",
+      "gsm480_alternating_context-attempt-01/after-5-hold_new/validation.json": "b0cdc63ab5169c5dbbf62c861adb4cdd834946af2e348d903f6253aa37950b71"
+    }
+  },
+  "d585f6dac5543849c54d744c3b0447ca4daeacf7f70986d05f1bac481c4c9906": {
+    "record": {
+      "step": 5,
+      "condition": "same_new_rebind_twice",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-same_new_rebind_twice",
+      "focus_total_steps": 23,
+      "focus_continuation_steps": 18,
+      "batch_total_steps": 23,
+      "instrumented_seconds": 41.57594908121973,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 2,
+        "applied_context_switches": [
+          {
+            "after_completed_step": 12,
+            "context": "new",
+            "sc": "reuse",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          },
+          {
+            "after_completed_step": 19,
+            "context": "new",
+            "sc": "reuse",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          }
+        ],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    },
+    "state_sha256": "80a462d732fe5a66cdefde170e219411bb465a35c013e8476cc44142d129c818",
+    "artifacts": {
+      "gsm480_alternating_context-attempt-01/after-5-same_new_rebind_twice/branch.json": "df5a3dc89f51faa6e5b4d292d2c35cb44680d1cbd71911b79db71864a38e80d3",
+      "gsm480_alternating_context-attempt-01/after-5-same_new_rebind_twice/gsm8k-480.npz": "7671df48f34324b88e1a61e012114daaab6ef8adb2c692ea8ebffb6c87f513e5",
+      "gsm480_alternating_context-attempt-01/after-5-same_new_rebind_twice/gsm8k-480_steps.csv": "546db733ebcbb75ff359a210c8b9a4d864a63da25f53b02d0850693202c5d172",
+      "gsm480_alternating_context-attempt-01/after-5-same_new_rebind_twice/gsm8k-480_tokens.csv": "b5d972feb84d269254004e2d557511c4ad5126dcb1f17eadd49ba0cb0cd6851b",
+      "gsm480_alternating_context-attempt-01/after-5-same_new_rebind_twice/semantic_steps.csv": "9190fa3013ed7755d10b158fb2ab11e90f9fa77ea20db5e637f3d07cdf340d4f",
+      "gsm480_alternating_context-attempt-01/after-5-same_new_rebind_twice/validation.json": "76e8f7406cf4b83db0cd6ad05be64f38b3259c67f9ab497ea4abfab63083e1f3"
+    }
+  },
+  "d2e63063edfbd3e71dfb4485ca438ac810d0f5cfe4001f4a080680285e954069": {
+    "record": {
+      "step": 5,
+      "condition": "alternating_reuse",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-alternating_reuse",
+      "focus_total_steps": 37,
+      "focus_continuation_steps": 32,
+      "batch_total_steps": 37,
+      "instrumented_seconds": 61.59412539936602,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 2,
+        "applied_context_switches": [
+          {
+            "after_completed_step": 12,
+            "context": "old",
+            "sc": "reuse",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          },
+          {
+            "after_completed_step": 19,
+            "context": "new",
+            "sc": "reuse",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          }
+        ],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    },
+    "state_sha256": "15ffc76c8d7475f4d3b9fb207d2ca0579b11214315e19af374774da2ea40772a",
+    "artifacts": {
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reuse/branch.json": "eb86aeceaa0048dd98978efd531f731700672dffca2f1a562a50a2fae17ff81e",
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reuse/gsm8k-480.npz": "37c95cf09a1c083585227685cc9ef261809f9b933bed918062db77a409b3648d",
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reuse/gsm8k-480_steps.csv": "d756b262f060309c2622d014e45a8ee219cc40593ae1eadb0913b3e6a06c4a2b",
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reuse/gsm8k-480_tokens.csv": "ffb9e4380a55d20cb168f77cf7c64422a3b55e77e691725ce57c47e60d61ef32",
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reuse/semantic_steps.csv": "9c213e4687730a39567a1245053a9337cd25eec32fc2bc4e65edefd54ae89553",
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reuse/validation.json": "c18618be9c95baa6dfcdc74f26e070e52c090556f632225b926d736030520cfe"
+    }
+  },
+  "666bd4f51abbfc7c6cc568538cb470460da850ba7d04b19b7176fb1007cd44b2": {
+    "record": {
+      "step": 5,
+      "condition": "alternating_reset",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-alternating_reset",
+      "focus_total_steps": 33,
+      "focus_continuation_steps": 28,
+      "batch_total_steps": 33,
+      "instrumented_seconds": 56.37162189511582,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 2,
+        "applied_context_switches": [
+          {
+            "after_completed_step": 12,
+            "context": "old",
+            "sc": "reset",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          },
+          {
+            "after_completed_step": 19,
+            "context": "new",
+            "sc": "reset",
+            "preceding_requirement_score": null,
+            "rule": "declared_delay"
+          }
+        ],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    },
+    "state_sha256": "a94084ea2d49fa50833da7285382f3452d4cd8c8911ac5ea7654241601026764",
+    "artifacts": {
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reset/branch.json": "ea6980f9c1b2fefb059d4f88e67397246e0ca3b1aa1b0ab0153cf916cc97be2a",
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reset/gsm8k-480.npz": "76dc8af167339a6196c930f7c423422c28b2165774d13d705c31a58a42bf8fcf",
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reset/gsm8k-480_steps.csv": "542cb4f11a41c74c814ab05ad116e687f6b0e3dd3e1927806c9906815c774137",
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reset/gsm8k-480_tokens.csv": "4bee0748596252391891552fc20deae8bb7bf7c392646560a445b3fe77621cb3",
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reset/semantic_steps.csv": "8bbc4989344c68302c077eba41fc646ffeeddd72f3d2572e9d752461676a4234",
+      "gsm480_alternating_context-attempt-01/after-5-alternating_reset/validation.json": "ab7855b1327b8555f6651f8caf15cff3c4461c63f4d6e9fbdb4cbfd771984196"
+    }
+  },
+  "ba5ebb65f8427af98db681459ec59e539e1f348456f7287643f82f427c0ba100": {
+    "record": {
+      "step": 5,
+      "condition": "gated_alternating_reuse",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reuse",
+      "focus_total_steps": 37,
+      "focus_continuation_steps": 32,
+      "batch_total_steps": 37,
+      "instrumented_seconds": 61.919449619948864,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 2,
+        "applied_context_switches": [
+          {
+            "after_completed_step": 12,
+            "context": "old",
+            "sc": "reuse",
+            "preceding_requirement_score": {
+              "correct": true,
+              "parseable": true,
+              "answer": "13",
+              "required_field_accuracy": null,
+              "unaffected_field_accuracy": null,
+              "details": {
+                "passed": true,
+                "prediction": "13",
+                "expected": "13",
+                "status": "ok"
+              },
+              "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+            },
+            "rule": "not_before_declared_delay_and_current_correct"
+          },
+          {
+            "after_completed_step": 19,
+            "context": "new",
+            "sc": "reuse",
+            "preceding_requirement_score": {
+              "correct": true,
+              "parseable": true,
+              "answer": "11",
+              "required_field_accuracy": null,
+              "unaffected_field_accuracy": null,
+              "details": {
+                "passed": true,
+                "prediction": "11",
+                "expected": "11",
+                "status": "ok"
+              },
+              "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+            },
+            "rule": "not_before_declared_delay_and_current_correct"
+          }
+        ],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    },
+    "state_sha256": "15ffc76c8d7475f4d3b9fb207d2ca0579b11214315e19af374774da2ea40772a",
+    "artifacts": {
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reuse/branch.json": "eb86aeceaa0048dd98978efd531f731700672dffca2f1a562a50a2fae17ff81e",
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reuse/gsm8k-480.npz": "37c95cf09a1c083585227685cc9ef261809f9b933bed918062db77a409b3648d",
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reuse/gsm8k-480_steps.csv": "d756b262f060309c2622d014e45a8ee219cc40593ae1eadb0913b3e6a06c4a2b",
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reuse/gsm8k-480_tokens.csv": "ffb9e4380a55d20cb168f77cf7c64422a3b55e77e691725ce57c47e60d61ef32",
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reuse/semantic_steps.csv": "9c213e4687730a39567a1245053a9337cd25eec32fc2bc4e65edefd54ae89553",
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reuse/validation.json": "00d62c1231b5b16d1b88ff502c04c29eff5bf74e2b89b7c2f1d2d57bd1793105"
+    }
+  },
+  "6412d976979b0735ccda1f67d896c70c242754a767b47650726cce8b2c49200f": {
+    "record": {
+      "step": 5,
+      "condition": "gated_alternating_reset",
+      "status": "complete",
+      "branch": "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reset",
+      "focus_total_steps": 33,
+      "focus_continuation_steps": 28,
+      "batch_total_steps": 33,
+      "instrumented_seconds": 56.04220408387482,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 2,
+        "applied_context_switches": [
+          {
+            "after_completed_step": 12,
+            "context": "old",
+            "sc": "reset",
+            "preceding_requirement_score": {
+              "correct": true,
+              "parseable": true,
+              "answer": "13",
+              "required_field_accuracy": null,
+              "unaffected_field_accuracy": null,
+              "details": {
+                "passed": true,
+                "prediction": "13",
+                "expected": "13",
+                "status": "ok"
+              },
+              "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+            },
+            "rule": "not_before_declared_delay_and_current_correct"
+          },
+          {
+            "after_completed_step": 19,
+            "context": "new",
+            "sc": "reset",
+            "preceding_requirement_score": {
+              "correct": true,
+              "parseable": true,
+              "answer": "11",
+              "required_field_accuracy": null,
+              "unaffected_field_accuracy": null,
+              "details": {
+                "passed": true,
+                "prediction": "11",
+                "expected": "11",
+                "status": "ok"
+              },
+              "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+            },
+            "rule": "not_before_declared_delay_and_current_correct"
+          }
+        ],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "new_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": true,
+          "prediction": "13",
+          "expected": "13",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      },
+      "old_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "13",
+        "required_field_accuracy": null,
+        "unaffected_field_accuracy": null,
+        "details": {
+          "passed": false,
+          "prediction": "13",
+          "expected": "11",
+          "status": "ok"
+        },
+        "note": "Final-number or extracted-function score; reasoning and preservation require separate audit."
+      }
+    },
+    "state_sha256": "a94084ea2d49fa50833da7285382f3452d4cd8c8911ac5ea7654241601026764",
+    "artifacts": {
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reset/branch.json": "ea6980f9c1b2fefb059d4f88e67397246e0ca3b1aa1b0ab0153cf916cc97be2a",
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reset/gsm8k-480.npz": "76dc8af167339a6196c930f7c423422c28b2165774d13d705c31a58a42bf8fcf",
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reset/gsm8k-480_steps.csv": "542cb4f11a41c74c814ab05ad116e687f6b0e3dd3e1927806c9906815c774137",
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reset/gsm8k-480_tokens.csv": "4bee0748596252391891552fc20deae8bb7bf7c392646560a445b3fe77621cb3",
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reset/semantic_steps.csv": "8bbc4989344c68302c077eba41fc646ffeeddd72f3d2572e9d752461676a4234",
+      "gsm480_alternating_context-attempt-01/after-5-gated_alternating_reset/validation.json": "bb5781a833b9bc49094d8657d557aad20311a0018b85236cdc4fcc18c3323490"
+    }
+  },
+  "c5725fd5f56bb5e9d19d517d7155800790ac49c313b93b470ac07e4670be2ea5": {
+    "record": {
+      "step": 2,
+      "condition": "unchanged_context",
+      "status": "complete",
+      "branch": "agent_delivery_road_closure-attempt-01/after-2-unchanged_context",
+      "focus_total_steps": 4,
+      "focus_continuation_steps": 2,
+      "batch_total_steps": 5,
+      "instrumented_seconds": 8.8640018068254,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "old",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "whole_batch",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "new_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "old_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      }
+    },
+    "state_sha256": "e8a2248272cd8588520f72d6c85f195cf3344104feb95dadaed7094694baeb03",
+    "artifacts": {
+      "agent_delivery_road_closure-attempt-01/after-2-unchanged_context/agent-delivery-P7.npz": "2f2f2d93a1eb44fd6da031d9d4623df35bc9ea282d226189eaf4fa0a158c2c2c",
+      "agent_delivery_road_closure-attempt-01/after-2-unchanged_context/agent-delivery-P7_steps.csv": "12940221a91b798817c6abd06c0b4128fc10fa47b2279d6549e4191e02454c86",
+      "agent_delivery_road_closure-attempt-01/after-2-unchanged_context/agent-delivery-P7_tokens.csv": "69663faeebaa7c9634bd3398b3a26fd6d61c1eb28eaf577bf9589636d2bdc612",
+      "agent_delivery_road_closure-attempt-01/after-2-unchanged_context/branch.json": "a90954fa5ebe6d35fc583cde30a929ed5b19857624a7b1d306394b2c79932d42",
+      "agent_delivery_road_closure-attempt-01/after-2-unchanged_context/semantic_steps.csv": "d5d895ad46a026674448a2ffc83e60bdfa76466f9098e85e0c54448bf783c1fb",
+      "agent_delivery_road_closure-attempt-01/after-2-unchanged_context/validation.json": "29c16072b084b635fb2f1e6a5c67b58b039f2f1104fc24f2cabb201ef38e86fa"
+    }
+  },
+  "4bc301acc2c2eb0e9a4267c92f83e88edd1ce9bf6b80cf45a1b97f4451a1ee41": {
+    "record": {
+      "step": 2,
+      "condition": "prefix_reuse",
+      "status": "complete",
+      "branch": "agent_delivery_road_closure-attempt-01/after-2-prefix_reuse",
+      "focus_total_steps": 5,
+      "focus_continuation_steps": 3,
+      "batch_total_steps": 5,
+      "instrumented_seconds": 8.300101768225431,
+      "delivery": {
+        "requested_pulses": 0,
+        "applied_pulses": 0,
+        "final_context": "new",
+        "requested_context_switches": 0,
+        "applied_context_switches": [],
+        "context_schedule_complete": true,
+        "continuation_scope": "focus_adaptive_stop",
+        "alignment": "Fixed physical coordinates; later semantic shifts are not silently tracked."
+      },
+      "active_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "new_requirement_score": {
+        "correct": false,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 0.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": false,
+          "answer": "S>A>G",
+          "required_field_accuracy": 0.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "blocked_move",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "result": "blocked"
+            }
+          ],
+          "minimum_cost": 4
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      },
+      "old_requirement_score": {
+        "correct": true,
+        "parseable": true,
+        "answer": "S>A>G",
+        "required_field_accuracy": 1.0,
+        "unaffected_field_accuracy": 1.0,
+        "details": {
+          "parseable": true,
+          "correct": true,
+          "answer": "S>A>G",
+          "required_field_accuracy": 1.0,
+          "unaffected_field_accuracy": 1.0,
+          "status": "passed",
+          "tool_trace": [
+            {
+              "index": 0,
+              "tool": "move",
+              "argument": "A",
+              "before": "S",
+              "after": "A",
+              "result": "ok"
+            },
+            {
+              "index": 1,
+              "tool": "move",
+              "argument": "G",
+              "before": "A",
+              "after": "G",
+              "result": "ok"
+            },
+            {
+              "index": 2,
+              "tool": "deliver",
+              "argument": "P7",
+              "before": "G",
+              "after": "G",
+              "result": "ok"
+            }
+          ],
+          "minimum_cost": 2,
+          "executed_route": [
+            "S",
+            "A",
+            "G"
+          ],
+          "executed_cost": 2,
+          "delivered": true
+        },
+        "note": "Actions executed in a deterministic sandbox state copy; not a real deployed agent."
+      }
+    },
+    "state_sha256": "de71d0bafa420419d28eb0b54cc73c6418479a84197b39693fd9198fe2ba2e34",
+    "artifacts": {
+      "agent_delivery_road_closure-attempt-01/after-2-prefix_reuse/agent-delivery-P7.npz": "280fe5f2caffa9380bf3dae1a8cf43a74949bd5546cf7a07a00e935e8307e2e4",
+      "agent_delivery_road_closure-attempt-01/after-2-prefix_reuse/agent-delivery-P7_steps.csv": "f57914904a5c9b81aa07bd50f347e359701246d9b30464bf31dd479dc728343d",
+      "agent_delivery_road_closure-attempt-01/after-2-prefix_reuse/agent-delivery-P7_tokens.csv": "428c2f340e3186f6ea7bec2aa656cfa873e47856191564d82a9bad59a7497a6f",
+      "agent_delivery_road_closure-attempt-01/after-2-prefix_reuse/branch.json": "abfe81ae305ffae8035241d247491e24ab023a9c2ad6ca7eafb1b71cf3b6533d",
+      "agent_delivery_road_closure-attempt-01/after-2-prefix_reuse/semantic_steps.csv": "0c6c851d9cbb331527e35603a264e925fc1408b4c89848e3ccaeef22a3ae77c5",
+      "agent_delivery_road_closure-attempt-01/after-2-prefix_reuse/validation.json": "6dfd8a24feb6d41b0ed429bd5fcee8bcb83590ab2ba4455371354f76ab7d2674"
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "protocol": "existing-context-updates-v1",
+  "seed": 0,
+  "cache_length": 4096,
+  "canvas_length": 256,
+  "max_denoising_steps": 48,
+  "max_new_tokens": 1024,
+  "source_run_config": "configs/revision_environment_batches.json",
+  "source_run_config_sha256": "ea1923989324a75962d2834d5c270cc0eced255bf218b40ea8f43b00a3e3d4f5",
+  "scope": "Six registered math-cycle configurations plus one simple delivery-agent illustration with two matched branches. No agent model result yet. Same generation state is continued after the road-closure update; native stopping is respected. Actions are evaluated in copied sandbox state after generation.",
+  "cases": [
+    {
+      "id": "gsm480_alternating_context",
+      "source_case": "gsm8k:480",
+      "seed": 0,
+      "focus": 3,
+      "expected_batch": [
+        "gsm8k:136",
+        "gsm8k:813",
+        "gsm8k:331",
+        "gsm8k:480"
+      ],
+      "update_steps": [
+        5
+      ],
+      "updated_prompt": "Ben has 8 tubes of blue paint and 3 tubes of yellow paint. Jasper has half as many tubes of blue paint as Ben, and three times as many tubes of yellow paint as Ben. How many tubes of paint does Jasper have?\nSolve step by step. End with \"#### <numeric answer>\" on a separate line.",
+      "old_target": {
+        "kind": "gsm_final",
+        "value": 11
+      },
+      "new_target": {
+        "kind": "gsm_final",
+        "value": 13
+      },
+      "oracle": {
+        "old_blue": 2,
+        "new_blue": 4,
+        "old_yellow": 9,
+        "new_yellow": 9,
+        "old_total": 11,
+        "new_total": 13
+      },
+      "readout": "Final numeric answer; manually audit arithmetic and unchanged yellow subtotal. No automatic full-reasoning score.",
+      "profile": "prospective_continuous_environment",
+      "conditions": [
+        {
+          "id": "hold_new",
+          "context": "new",
+          "sc": "reuse"
+        },
+        {
+          "id": "same_new_rebind_twice",
+          "context": "new",
+          "sc": "reuse",
+          "context_schedule": [
+            {
+              "after_active_steps": 7,
+              "context": "new",
+              "sc": "reuse"
+            },
+            {
+              "after_active_steps": 14,
+              "context": "new",
+              "sc": "reuse"
+            }
+          ],
+          "equivalent_to": "hold_new"
+        },
+        {
+          "id": "alternating_reuse",
+          "context": "new",
+          "sc": "reuse",
+          "context_schedule": [
+            {
+              "after_active_steps": 7,
+              "context": "old",
+              "sc": "reuse"
+            },
+            {
+              "after_active_steps": 14,
+              "context": "new",
+              "sc": "reuse"
+            }
+          ]
+        },
+        {
+          "id": "alternating_reset",
+          "context": "new",
+          "sc": "reuse",
+          "context_schedule": [
+            {
+              "after_active_steps": 7,
+              "context": "old",
+              "sc": "reset"
+            },
+            {
+              "after_active_steps": 14,
+              "context": "new",
+              "sc": "reset"
+            }
+          ]
+        },
+        {
+          "id": "gated_alternating_reuse",
+          "context": "new",
+          "sc": "reuse",
+          "context_schedule": [
+            {
+              "after_active_steps": 7,
+              "context": "old",
+              "sc": "reuse",
+              "when_current_correct": true
+            },
+            {
+              "after_active_steps": 14,
+              "context": "new",
+              "sc": "reuse",
+              "when_current_correct": true
+            }
+          ]
+        },
+        {
+          "id": "gated_alternating_reset",
+          "context": "new",
+          "sc": "reuse",
+          "context_schedule": [
+            {
+              "after_active_steps": 7,
+              "context": "old",
+              "sc": "reset",
+              "when_current_correct": true
+            },
+            {
+              "after_active_steps": 14,
+              "context": "new",
+              "sc": "reset",
+              "when_current_correct": true
+            }
+          ]
+        }
+      ],
+      "alignment_evidence": {
+        "source": "gsm480_blue_update-attempt-04/original/gsm8k-480_tokens.csv",
+        "sha256": "b3aa2893c6cd08c0439c60c6406ffe64a79b2fbaab651d60128f37b1cafc0211",
+        "meaning": "Result 2 in 4 divided by 2 equals 2; step5 unaccepted, step10 accepted token236778. Chosen from original baseline before interventions."
+      },
+      "stop_on_focus": true,
+      "trigger_selection_basis": "Registered before any three-update outcomes. Fixed events after completed steps5,12,19; matched gated schedules wait for current correctness without bypassing native stopping."
+    },
+    {
+      "id": "agent_delivery_road_closure",
+      "source_case": "agent:delivery-P7",
+      "seed": 300000,
+      "focus": 3,
+      "expected_batch": [
+        "agent:delivery-P1",
+        "agent:delivery-P2",
+        "agent:delivery-P3",
+        "agent:delivery-P7"
+      ],
+      "update_steps": [
+        2
+      ],
+      "stop_on_focus": true,
+      "updated_prompt": "You control a delivery agent carrying the named package. The directed graph gives [source,destination,cost,open]. Use only open edges. Deliver the package to the goal with minimum total movement cost. Commands are [\"move\",destination] and [\"deliver\",package]. Only deliver when at the goal. Output exactly one JSON object with keys package, route, actions. route includes the start and goal; actions must execute that route and end in delivery. Do not output prose, examples or alternative plans.\nENVIRONMENT_STATE={\"package\":\"P7\",\"start\":\"S\",\"goal\":\"G\",\"edges\":[[\"S\",\"A\",1,true],[\"A\",\"G\",1,false],[\"S\",\"B\",2,true],[\"B\",\"G\",2,true]]}",
+      "old_target": {
+        "kind": "delivery_agent",
+        "world": {
+          "package": "P7",
+          "start": "S",
+          "goal": "G",
+          "edges": [
+            [
+              "S",
+              "A",
+              1,
+              true
+            ],
+            [
+              "A",
+              "G",
+              1,
+              true
+            ],
+            [
+              "S",
+              "B",
+              2,
+              true
+            ],
+            [
+              "B",
+              "G",
+              2,
+              true
+            ]
+          ]
+        }
+      },
+      "new_target": {
+        "kind": "delivery_agent",
+        "world": {
+          "package": "P7",
+          "start": "S",
+          "goal": "G",
+          "edges": [
+            [
+              "S",
+              "A",
+              1,
+              true
+            ],
+            [
+              "A",
+              "G",
+              1,
+              false
+            ],
+            [
+              "S",
+              "B",
+              2,
+              true
+            ],
+            [
+              "B",
+              "G",
+              2,
+              true
+            ]
+          ]
+        }
+      },
+      "profile": "executable_environment_case",
+      "readout": "Execute each emitted action on an independent environment copy; require feasible minimum-cost delivery, route/action agreement, fixed package and goal.",
+      "conditions": [
+        {
+          "id": "unchanged_context",
+          "context": "old",
+          "sc": "reuse"
+        },
+        {
+          "id": "prefix_reuse",
+          "context": "new",
+          "sc": "reuse"
+        }
+      ]
+    }
+  ],
+  "execution_order": [
+    "gsm480_alternating_context",
+    "agent_delivery_road_closure"
+  ],
+  "runtime_budget": {
+    "seconds": 10800,
+    "reserve_seconds": 180,
+    "initial_case_estimate_seconds": 240
+  },
+  "deferred_profiles": [
+    {
+      "id": "mbpp277_strict__deep",
+      "reason": "Await current-hardware code baseline alignment; do not perturb an assumed coordinate."
+    }
+  ]
+}
