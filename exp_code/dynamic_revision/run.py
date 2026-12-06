@@ -267,6 +267,23 @@ class ResearchSession(cmd.Cmd):
         return True
 
 
+def serve_resident(resident):
+    """A bad idle command must not discard the resident model object."""
+    while True:
+        try:
+            resident.cmdloop('Weights retained. Commands: status, run CASE_ID, quit. Slurm expiry still applies.')
+            return
+        except KeyboardInterrupt:
+            print('Interrupted command; model remains loaded.',flush=True)
+        except Exception:
+            resident.blocked=True
+            error=traceback.format_exc()
+            write_json(resident.output/f'command-failure-{time.time_ns()}.json',dict(
+                status='command_failed_model_retained',traceback=error,model_retained=True))
+            print(error,flush=True)
+            print('COMMAND_FAILED_MODEL_RETAINED; fix or reload at this idle boundary.',flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--plan', type=Path, default=Path('configs/dynamic_revision.json'))
@@ -360,12 +377,7 @@ def main():
     if args.batch and (pending or not all(successful)):
         raise SystemExit(1)
     if not args.batch:
-        while True:
-            try:
-                resident.cmdloop('Weights retained. Commands: status, run CASE_ID, quit. Slurm expiry still applies.')
-                break
-            except KeyboardInterrupt:
-                print('Interrupted command; model remains loaded.', flush=True)
+        serve_resident(resident)
 
 
 def digest_manifest_files(files):
